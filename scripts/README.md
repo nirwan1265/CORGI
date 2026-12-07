@@ -10,6 +10,7 @@ Run from the repository root with your environment already active and CORGI inst
 | `04_refresh_benchmark_table.py` | Verify frozen metric hashes; refresh the README table and rank figure |
 | `05_covid.py` | Fixed positive longitudinal cohort: prepare/status/run/combine |
 | `06_arabidopsis.py` | Fixed root/shoot workflow: prepare/status/run/combine |
+| `07_compare_portia_modules.py` | Audit frozen PORTIA top-100 overlap and exact ranks for the highlighted modules |
 
 ## New dataset
 
@@ -66,3 +67,16 @@ bash experiments/arabidopsis_nitrogen_2018/submit_combine.sh \
 Change partition/account to match your cluster. These scripts use the active environment inherited by Slurm. Outputs go to ignored `experiments/<study>/artifacts/` folders. Review status before combination; failed algorithms are not silently replaced. Preparation verifies the supplied source hashes and does not run algorithms.
 
 After new study runs, the retained `publish_results.py` (COVID) and `analyze_results.py` (Arabidopsis) rebuild support/rank tables from frozen outputs. Cytoscape render scripts need Cytoscape running with its REST interface. The combined root/shoot schematic can be regenerated with `python experiments/arabidopsis_nitrogen_2018/render_combined_module.py`.
+
+## Frozen PORTIA comparison
+
+The full prediction files remain outside Git. Supply the outputs from the original frozen study runs; the script verifies their hashes against the published manifests before calculating anything. It does not rerun inference or read regulatory labels.
+
+```bash
+python scripts/07_compare_portia_modules.py \
+  --roots-portia /path/to/roots/tasks/PORTIA/lists/GRN_PORTIA.csv \
+  --shoots-portia /path/to/shoots/tasks/PORTIA/lists/GRN_PORTIA.csv
+python experiments/arabidopsis_nitrogen_2018/publish_readme.py
+```
+
+The comparison tables are included in the README as expandable details. The compact evidence includes both PORTIA top-100 lists and the exact ranks of all 41 displayed CORGI module edges.

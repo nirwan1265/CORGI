@@ -1,0 +1,31 @@
+{
+  "comparison": "Frozen PORTIA versus selected CORGI modules at top 100",
+  "edge_budget": 100,
+  "preserve_direction": true,
+  "boundary_rule": "Positive scores, including all ties at position 100; neither output has a boundary tie",
+  "module_selection": "Post hoc modules selected from CORGI top-100 graphs; not an unbiased accuracy test",
+  "portia_is_acat_member": true,
+  "regulatory_labels_read": false,
+  "inference_executed": false,
+  "sources": {
+    "roots": {
+      "portia_sha256": "7f9f1d5472e29a7a6a4f85a21a127d66e62e9fbc67cff576ea8400dda17ad125",
+      "module_sha256": "1a9f04ba14641d98315078856a40a09a1c45ecbe1396844b7e206bd246afeb16",
+      "acat_top100_sha256": "ac7b6d4e5958260aafee58a9cee91403a1511e22f957f53e15fb7f1f2c1081a8",
+      "protocol_sha256": "0643a74bc2187283ea0f5a26915f639ce1954dafb145f74c487d80c0af69b052"
+    },
+    "shoots": {
+      "portia_sha256": "f00593a85ef8df6d4885347b50fb6e48b095612521d0fc8c166d66559c3df967",
+      "module_sha256": "8b0da88e3d20744c2755c92273104816f8c14bf47fba831156525c40589a3528",
+      "acat_top100_sha256": "c072089bb512fdaec2473142916e57b049ec006edbf29b7082e5bb746087ae5c",
+      "protocol_sha256": "c51d363dd40902344ac924a6c221d3491dccbee4c165f799d223c6d67c50b273"
+    }
+  },
+  "script_sha256": "fff880e7966a61c3eec189a193d0b736949f81d3fba4a3f1e903f0d0acd7ad0f",
+  "outputs": {
+    "module_edge_ranks.csv": "8d36bbc8bbc406bc99e08d90ce32f41af82a2244a478cfa2b5cf9b19042e7c59",
+    "roots_portia_top100.csv": "dde50cfd3d3d3995e0075dd09b9612e2cf464be0c76705177c06f7f169a347d6",
+    "shoots_portia_top100.csv": "9e48e3a45b1c950d5a2af73b363057762941e7dd1c99be8e1e084a73802eac31",
+    "summary.csv": "dc77504566a39bc5bbe573168c4c48493261d118b4eaf40431237c647e19c0f8"
+  }
+}
