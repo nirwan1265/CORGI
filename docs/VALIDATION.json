@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-07",
+  "tests": {
+    "passed": 162,
+    "skipped": 1,
+    "warnings": 4
+  },
+  "wheel_build": "passed with isolated PEP 517 build",
+  "wheel_install": "passed in temporary environment",
+  "synthetic_quickstart": "PEARSON + GENIE3_ET and raw ACAT; passed",
+  "frozen_benchmark_hashes": "all retained result hashes match original manifests",
+  "readme_table_rows": "all original table rows preserved",
+  "study_preparation": [
+    {
+      "study": "covid",
+      "file": "expression.csv",
+      "byte_identical": false,
+      "max_absolute_numeric_difference": 1.7763568394002505e-15,
+      "new_sha256": "1a08166b84b626ad39a2915a76020313bcf4b095524301bf0c104553a873cda5",
+      "original_sha256": "0cf654ac7cedd7a7e6c7e2dac2458ce38010ef96be3ee651f6f0d750eeaad9ec"
+    },
+    {
+      "study": "covid",
+      "file": "genes.csv",
+      "byte_identical": true,
+      "max_absolute_numeric_difference": 0.0,
+      "new_sha256": "04e1fc18572269d7225121645bc1ea1008e1e4d700af87db0bee73ebfe75508d",
+      "original_sha256": "04e1fc18572269d7225121645bc1ea1008e1e4d700af87db0bee73ebfe75508d"
+    },
+    {
+      "study": "covid",
+      "file": "observations.csv",
+      "byte_identical": true,
+      "max_absolute_numeric_difference": 0.0,
+      "new_sha256": "59e48118ade318f5c4090283887a52eba48f250c8bc8d1546a58528131928314",
+      "original_sha256": "59e48118ade318f5c4090283887a52eba48f250c8bc8d1546a58528131928314"
+    },
+    {
+      "study": "covid",
+      "file": "sample_selection.csv",
+      "byte_identical": true,
+      "max_absolute_numeric_difference": 0.0,
+      "new_sha256": "3ff01d760c05055c4484e77876dc9b9c9d17f45d2f09ad4d18be7ff7fd26ae48",
+      "original_sha256": "3ff01d760c05055c4484e77876dc9b9c9d17f45d2f09ad4d18be7ff7fd26ae48"
+    },
+    {
+      "study": "covid",
+      "file": "temporal_observations.csv",
+      "byte_identical": true,
+      "max_absolute_numeric_difference": 0.0,
+      "new_sha256": "4184683232a74e6d8ad2bbeeb461079c70d200dd87300816a12a3a454bcbacd1",
+      "original_sha256": "4184683232a74e6d8ad2bbeeb461079c70d200dd87300816a12a3a454bcbacd1"
+    },
+    {
+      "study": "covid",
+      "file": "timeseries.csv",
+      "byte_identical": false,
+      "max_absolute_numeric_difference": 1.7763568394002505e-15,
+      "new_sha256": "b61abe7d5f0b894a8be65199d6372432e23a0cc8df59cffb9378c87bfbfb5e27",
+      "original_sha256": "c71a217cb0ac2d5da9af8af76bb0569b560380d4feba437c502375cd5a973947"
+    },
+    {
+      "study": "roots",
+      "file": "expression.csv",
+      "byte_identical": false,
+      "max_absolute_numeric_difference": 5.329070518200751e-15,
+      "new_sha256": "7915ccab4822e00049fbafc01125de70796fa7d6478f08f7404b5818bc1efbab",
+      "original_sha256": "c1fe6533b0c6ef2f3015aa1f359664b8c6fa2c9c7c8b1c31f47de9e61f05c05b"
+    },
+    {
+      "study": "roots",
+      "file": "gene_selection.csv",
+      "byte_identical": true,
+      "max_absolute_numeric_difference": 0.0,
+      "new_sha256": "9b61c7a855917ce3c0ab470a1cf0c4421be31105adf4c6231758a9657480c739",
+      "original_sha256": "9b61c7a855917ce3c0ab470a1cf0c4421be31105adf4c6231758a9657480c739"
+    },
+    {
+      "study": "roots",
+      "file": "genes.csv",
+      "byte_identical": true,
+      "max_absolute_numeric_difference": 0.0,
+      "new_sha256": "aa8f1e0c259e75db57fe9e248dbdfa443ea1f6124320713054e6b643cb421c07",
+      "original_sha256": "aa8f1e0c259e75db57fe9e248dbdfa443ea1f6124320713054e6b643cb421c07"
+    },
+    {
+      "study": "roots",
+      "file": "observations.csv",
+      "byte_identical": false,
+      "max_absolute_numeric_difference": 4.440892098500626e-16,
+      "new_sha256": "590fe57ac98a364d7473724d1ab559682ed2f6ac59d5614eae0928e34af26d50",
+      "original_sha256": "4fa875b5267c7ead23791f25a2198bb9adfcbc68f657c29abdc3cfbd0290307b"
+    },
+    {
+      "study": "roots",
+      "file": "sample_selection.csv",
+      "byte_identical": true,
+      "max_absolute_numeric_difference": 0.0,
+      "new_sha256": "c58888234ca2c557b68b845829438da01a74acc8e91f8c2e790109d6e7c8e90e",
+      "original_sha256": "c58888234ca2c557b68b845829438da01a74acc8e91f8c2e790109d6e7c8e90e"
+    },
+    {
+      "study": "roots",
+      "file": "temporal_observations.csv",
+      "byte_identical": true,
+      "max_absolute_numeric_difference": 0.0,
+      "new_sha256": "b07d22d9d79c39cce10015c967211c0eb9f3b1c8273be3a24d7ea4dc0c818123",
+      "original_sha256": "b07d22d9d79c39cce10015c967211c0eb9f3b1c8273be3a24d7ea4dc0c818123"
+    },
+    {
+      "study": "roots",
+      "file": "timeseries.csv",
+      "byte_identical": false,
+      "max_absolute_numeric_difference": 5.329070518200751e-15,
+      "new_sha256": "9da293ed2d2e69dbbc1f23726a8d8203d0ef8f1e203ec7ae4dba3659cf115e00",
+      "original_sha256": "48621d9aa207579f8882d0fb174dcd602491deec1ce806d761199fa56b368787"
+    },
+    {
+      "study": "shoots",
+      "file": "expression.csv",
+      "byte_identical": false,
+      "max_absolute_numeric_difference": 5.329070518200751e-15,
+      "new_sha256": "9050f4dcb0de6043350069de6f46708c273c7bfb5a418316f9241c8a103e0d1d",
+      "original_sha256": "d80b7b5e779c0822c45595dc7112e4ad75688287669f1ec1e30c546dc6fc04c7"
+    },
+    {
+      "study": "shoots",
+      "file": "gene_selection.csv",
+      "byte_identical": true,
+      "max_absolute_numeric_difference": 0.0,
+      "new_sha256": "de1ee8d71afc2a70c2e698a131040eefd3cc989bb9d12cafe51fa0fd1a1a006c",
+      "original_sha256": "de1ee8d71afc2a70c2e698a131040eefd3cc989bb9d12cafe51fa0fd1a1a006c"
+    },
+    {
+      "study": "shoots",
+      "file": "genes.csv",
+      "byte_identical": true,
+      "max_absolute_numeric_difference": 0.0,
+      "new_sha256": "d2afb94562058e37ecc4f9acaec156a65052cc6c2f86e11c4d83f9df7a71d297",
+      "original_sha256": "d2afb94562058e37ecc4f9acaec156a65052cc6c2f86e11c4d83f9df7a71d297"
+    },
+    {
+      "study": "shoots",
+      "file": "observations.csv",
+      "byte_identical": false,
+      "max_absolute_numeric_difference": 1.1102230246251565e-16,
+      "new_sha256": "851032c09609bfa71309f673de6bcfa981a94837440fceb2e93958033b40ca67",
+      "original_sha256": "562867f06bd3d09d4c9b72af5e69f22c96c021f5bcd3a18e477f47456e0a6559"
+    },
+    {
+      "study": "shoots",
+      "file": "sample_selection.csv",
+      "byte_identical": true,
+      "max_absolute_numeric_difference": 0.0,
+      "new_sha256": "fa6a040c0229f8ca6a90f7cafb9b9d8369acf36d154d472e4a70b8f1d2285a7a",
+      "original_sha256": "fa6a040c0229f8ca6a90f7cafb9b9d8369acf36d154d472e4a70b8f1d2285a7a"
+    },
+    {
+      "study": "shoots",
+      "file": "temporal_observations.csv",
+      "byte_identical": true,
+      "max_absolute_numeric_difference": 0.0,
+      "new_sha256": "877028885a4542ea3ad1ec107da78e7ffd2094023d589a7eb1156f94a8ab2fee",
+      "original_sha256": "877028885a4542ea3ad1ec107da78e7ffd2094023d589a7eb1156f94a8ab2fee"
+    },
+    {
+      "study": "shoots",
+      "file": "timeseries.csv",
+      "byte_identical": false,
+      "max_absolute_numeric_difference": 5.329070518200751e-15,
+      "new_sha256": "f883ae0d693e4ec9a10495863ae660917389bd880682c621237a516dbdb83b0b",
+      "original_sha256": "9ac7cb8574bafbb7516c8870f5d411b733d16269dfdfe16d0e5c5f9d84e2e3dc"
+    }
+  ],
+  "study_preparation_tolerance": {
+    "rtol": 1e-12,
+    "atol": 1e-12
+  },
+  "scope": "No study inference or benchmark training rerun. Tiny cross-platform floating-point differences are recorded, not claimed bit-identical. Full historical output arrays are not included."
+}

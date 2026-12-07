@@ -1,0 +1,1797 @@
+{
+  "source_repository": "https://github.com/nirwan1265/GraphNeuralNetwork",
+  "source_commit": "4f2e2afe73a4756fd2e1f15f262b30a869f1c0f1",
+  "date": "2026-12-07",
+  "files": [
+    {
+      "source": "CORGI/corgi/__init__.py",
+      "destination": "corgi/__init__.py",
+      "sha256": "d60e67252223461d22a285cda20d9c909d742d008428d996991e1872924b4585"
+    },
+    {
+      "source": "CORGI/corgi/api.py",
+      "destination": "corgi/api.py",
+      "sha256": "6acd39a06c37e41586f95c5a8282455a9282843912fd2cba019fee59b1b648d9"
+    },
+    {
+      "source": "CORGI/corgi/cli.py",
+      "destination": "corgi/cli.py",
+      "sha256": "72adb4609bff4a271436c3faa1b80b28765a5a1bd1541e0af244d00d5228869d"
+    },
+    {
+      "source": "CORGI/corgi/config.py",
+      "destination": "corgi/config.py",
+      "sha256": "24f6c889670b31633fe9b3bcce053bf84ff4e72ace40ac6d2009f2cd6058806a"
+    },
+    {
+      "source": "CORGI/corgi/data/__init__.py",
+      "destination": "corgi/data/__init__.py",
+      "sha256": "06c1662dadc0cbf61301a292adcda616de870e0cec0c9f3e48fdf02da4e7e90f"
+    },
+    {
+      "source": "CORGI/corgi/data/dream4.py",
+      "destination": "corgi/data/dream4.py",
+      "sha256": "68355802242d9d356052b6cd5429a680ab1dde2570e7f6f0adb203111264ed22"
+    },
+    {
+      "source": "CORGI/corgi/data/dream5.py",
+      "destination": "corgi/data/dream5.py",
+      "sha256": "eebbbfe9f045cdab723b4717e53d4650f5318c5d930ae292bf141d12cbdda1f4"
+    },
+    {
+      "source": "CORGI/corgi/data/loaders.py",
+      "destination": "corgi/data/loaders.py",
+      "sha256": "8d8b6464af06d5b18d042dcc794cd8958fa89c2ae4dec8f9b763b9c2a576d389"
+    },
+    {
+      "source": "CORGI/corgi/evaluation/__init__.py",
+      "destination": "corgi/evaluation/__init__.py",
+      "sha256": "06c1662dadc0cbf61301a292adcda616de870e0cec0c9f3e48fdf02da4e7e90f"
+    },
+    {
+      "source": "CORGI/corgi/evaluation/metrics.py",
+      "destination": "corgi/evaluation/metrics.py",
+      "sha256": "9601950c5d39910af69e32a8f0b5cf1fda8fde9026ca7f0ef61519e2014cfff6"
+    },
+    {
+      "source": "CORGI/corgi/features/__init__.py",
+      "destination": "corgi/features/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "CORGI/corgi/features/expression.py",
+      "destination": "corgi/features/expression.py",
+      "sha256": "1513ffd5bbc63d37f75f7b6459a768503eb5773b9a6ee01fa31defd0bde4780f"
+    },
+    {
+      "source": "CORGI/corgi/features/sequence.py",
+      "destination": "corgi/features/sequence.py",
+      "sha256": "be57729927aeb13a0e6ea0c5b7a5df7a079f49fdeb0a272d80451bc562460a73"
+    },
+    {
+      "source": "CORGI/corgi/fusion/__init__.py",
+      "destination": "corgi/fusion/__init__.py",
+      "sha256": "06c1662dadc0cbf61301a292adcda616de870e0cec0c9f3e48fdf02da4e7e90f"
+    },
+    {
+      "source": "CORGI/corgi/fusion/combine.py",
+      "destination": "corgi/fusion/combine.py",
+      "sha256": "0045bd48f413f29eee07916d8faa017bb85f66100c8e6773b9eff6c4d622bd07"
+    },
+    {
+      "source": "CORGI/corgi/inference/__init__.py",
+      "destination": "corgi/inference/__init__.py",
+      "sha256": "06c1662dadc0cbf61301a292adcda616de870e0cec0c9f3e48fdf02da4e7e90f"
+    },
+    {
+      "source": "CORGI/corgi/inference/base.py",
+      "destination": "corgi/inference/base.py",
+      "sha256": "be8de042781bae433ac4f45723ef8855444beb41a3c165bce33680657d7ac7ec"
+    },
+    {
+      "source": "CORGI/corgi/inference/native/__init__.py",
+      "destination": "corgi/inference/native/__init__.py",
+      "sha256": "bd6b1d4564345e36e3bb06e54f29f10909c037d0862e8dae0798f390c7827ce0"
+    },
+    {
+      "source": "CORGI/corgi/inference/native/_io.py",
+      "destination": "corgi/inference/native/_io.py",
+      "sha256": "76fd794a64ae74426a64e62d4a2de520c488f8407f179c24748b13ea8fd877df"
+    },
+    {
+      "source": "CORGI/corgi/inference/native/conditional.py",
+      "destination": "corgi/inference/native/conditional.py",
+      "sha256": "7cb45ccfd6fdb2759195069ef95d2fc4adc57efed7230d6a5a720c50284040b2"
+    },
+    {
+      "source": "CORGI/corgi/inference/native/correlation.py",
+      "destination": "corgi/inference/native/correlation.py",
+      "sha256": "1dabcba878eb94dee0cf8cf026e81781661835eddde41b5204036e1427a6ccd0"
+    },
+    {
+      "source": "CORGI/corgi/inference/native/dynamics.py",
+      "destination": "corgi/inference/native/dynamics.py",
+      "sha256": "abb416737cbdfa55c5696ce3c8cdc2be86d008b4f290810df92c09c1dde97e5c"
+    },
+    {
+      "source": "CORGI/corgi/inference/native/graphical.py",
+      "destination": "corgi/inference/native/graphical.py",
+      "sha256": "7090678fb3b98d1e6c3fcf04b6d34202ecaf05ce20e9978028eb3efe7a3a0956"
+    },
+    {
+      "source": "CORGI/corgi/inference/native/information.py",
+      "destination": "corgi/inference/native/information.py",
+      "sha256": "99f8a0ed6863552dcc7340288799bc2ac953a013e800c0406cb9c38c1facc4aa"
+    },
+    {
+      "source": "CORGI/corgi/inference/native/narromi.py",
+      "destination": "corgi/inference/native/narromi.py",
+      "sha256": "1690cb71ade4b30836f85656e9bf9a578712dad2783310fcb4be0ab361bbc5a2"
+    },
+    {
+      "source": "CORGI/corgi/inference/native/perturbation.py",
+      "destination": "corgi/inference/native/perturbation.py",
+      "sha256": "bb188d9f42df70e540ce0ac9a12ae7966d0e5da2841ecfe06e5aa91b302f8304"
+    },
+    {
+      "source": "CORGI/corgi/inference/native/regression.py",
+      "destination": "corgi/inference/native/regression.py",
+      "sha256": "949e0f8421e4ec6e2c34d0384d57c5a0e71d1636cb68d110fec30cc28c19c643"
+    },
+    {
+      "source": "CORGI/corgi/inference/native/rtpstar.py",
+      "destination": "corgi/inference/native/rtpstar.py",
+      "sha256": "96e862b40ef08c8f55dfdc20c327edf4855a582d3f801d570c3db786a8a73ad4"
+    },
+    {
+      "source": "CORGI/corgi/inference/native/specs.py",
+      "destination": "corgi/inference/native/specs.py",
+      "sha256": "6787c0ad5422598fc8b29c8d1ca9766855e8abff66517c364663807e81de2f23"
+    },
+    {
+      "source": "CORGI/corgi/inference/native/stability.py",
+      "destination": "corgi/inference/native/stability.py",
+      "sha256": "75cfa90d4f015389639d857a7ad27754781bab5ef402351750595a0f36c44b13"
+    },
+    {
+      "source": "CORGI/corgi/inference/native/trees.py",
+      "destination": "corgi/inference/native/trees.py",
+      "sha256": "943179e2a8d9ec1ec9f844549e1b49d6d1c464469d48bf32646521861c3b826d"
+    },
+    {
+      "source": "CORGI/corgi/inference/runners.py",
+      "destination": "corgi/inference/runners.py",
+      "sha256": "a4eb488157f2f7d0d0e5c555721478defc6d9dab5d15646f7f34506812e7f0c8"
+    },
+    {
+      "source": "CORGI/corgi/inference/scripts/python/.gitkeep",
+      "destination": "corgi/inference/scripts/python/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "CORGI/corgi/inference/scripts/python/DYNGENIE3.py",
+      "destination": "corgi/inference/scripts/python/DYNGENIE3.py",
+      "sha256": "db3b3af3af41b04e045da3c887b8d038eefa75039e986ca87bf31bf16d8a0de7"
+    },
+    {
+      "source": "CORGI/corgi/inference/scripts/python/GENIE3.py",
+      "destination": "corgi/inference/scripts/python/GENIE3.py",
+      "sha256": "001c8b7a7e209f4b833e2a9e2e2fb42c3f11167690258bb79a91680caf18cc9a"
+    },
+    {
+      "source": "CORGI/corgi/inference/scripts/python/INFERELATOR.py",
+      "destination": "corgi/inference/scripts/python/INFERELATOR.py",
+      "sha256": "4b256360b3847bf6f15c0dae370066c3d86580e095e50b14c16f56e4761a9a8b"
+    },
+    {
+      "source": "CORGI/corgi/inference/scripts/python/SWING.py",
+      "destination": "corgi/inference/scripts/python/SWING.py",
+      "sha256": "8c261285ee0addab8e7dba42bad5ae3090a93239b47f10eb24e033e7b0919c9f"
+    },
+    {
+      "source": "CORGI/corgi/inference/scripts/python/native.py",
+      "destination": "corgi/inference/scripts/python/native.py",
+      "sha256": "b072f41d988cf93354839c69219793a3a17f6e182de69af99a484e3c385d61bf"
+    },
+    {
+      "source": "CORGI/corgi/inference/scripts/r/.gitkeep",
+      "destination": "corgi/inference/scripts/r/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "CORGI/corgi/inference/scripts/r/ARACNE.R",
+      "destination": "corgi/inference/scripts/r/ARACNE.R",
+      "sha256": "a50ebe8c457405fb9da600c84a7aa0af34b374337977cc37518c9790e420f3be"
+    },
+    {
+      "source": "CORGI/corgi/inference/scripts/r/BC3NET.R",
+      "destination": "corgi/inference/scripts/r/BC3NET.R",
+      "sha256": "785edfc55bbce985ee30646e86d9fd42fc7cc5557339d1055c224c8aa33c9741"
+    },
+    {
+      "source": "CORGI/corgi/inference/scripts/r/BNLEARN.R",
+      "destination": "corgi/inference/scripts/r/BNLEARN.R",
+      "sha256": "dae42104b65adf1f0dd676fe8fc7ea961f0f962b97b7d88d5287fe521f6d733e"
+    },
+    {
+      "source": "CORGI/corgi/inference/scripts/r/C3NET.R",
+      "destination": "corgi/inference/scripts/r/C3NET.R",
+      "sha256": "c09e2be1d83973319bd3ca34ffd2c41a36f201db598577b1324f8c3e01b3fe50"
+    },
+    {
+      "source": "CORGI/corgi/inference/scripts/r/CLR.R",
+      "destination": "corgi/inference/scripts/r/CLR.R",
+      "sha256": "a062ff2cbf9db51dcf61cc5c849a27a37ca1a7ec61bc1fd5d183238d4a5e19a1"
+    },
+    {
+      "source": "CORGI/corgi/inference/scripts/r/DYNUGENE.R",
+      "destination": "corgi/inference/scripts/r/DYNUGENE.R",
+      "sha256": "e07eb3c84726890f6077a882d5f86e703e89dc3243248a874c6b27a70a5e62a7"
+    },
+    {
+      "source": "CORGI/corgi/inference/scripts/r/G1DBN.R",
+      "destination": "corgi/inference/scripts/r/G1DBN.R",
+      "sha256": "072eb958a557bf92767f94fb0dbb87e8abf15725fa17af765cfc55f69cf7a584"
+    },
+    {
+      "source": "CORGI/corgi/inference/scripts/r/GENENET.R",
+      "destination": "corgi/inference/scripts/r/GENENET.R",
+      "sha256": "c3cf9c6cbd30aecb6bf78bd04dde59066c9d552213937be56b511d3e68842235"
+    },
+    {
+      "source": "CORGI/corgi/inference/scripts/r/GRENITS.R",
+      "destination": "corgi/inference/scripts/r/GRENITS.R",
+      "sha256": "dddcb9ce461cff283e04d285d0f1086f702dc546c6ed0fdb141799d330f3b9b0"
+    },
+    {
+      "source": "CORGI/corgi/inference/scripts/r/KBOOST.R",
+      "destination": "corgi/inference/scripts/r/KBOOST.R",
+      "sha256": "89bff5585d9189adf57d87b468787a4b9b70398ac9da88f0a282ffa18508b278"
+    },
+    {
+      "source": "CORGI/corgi/inference/scripts/r/LEAP.R",
+      "destination": "corgi/inference/scripts/r/LEAP.R",
+      "sha256": "cd44a95f2017df10450788a3f266bbe9e01a47037666c530de31b3bb72942cc8"
+    },
+    {
+      "source": "CORGI/corgi/inference/scripts/r/MRNET.R",
+      "destination": "corgi/inference/scripts/r/MRNET.R",
+      "sha256": "594b8e25c23b55ca306965205ea6ab6fbb49b25025c35bf23a8acf6a49b902b9"
+    },
+    {
+      "source": "CORGI/corgi/inference/scripts/r/MRNETB.R",
+      "destination": "corgi/inference/scripts/r/MRNETB.R",
+      "sha256": "068067036d61ca46a0bed8a3a82fce70fdc444c551eb08e5038573727d1593dc"
+    },
+    {
+      "source": "CORGI/corgi/inference/scripts/r/NETWORKBMA.R",
+      "destination": "corgi/inference/scripts/r/NETWORKBMA.R",
+      "sha256": "99c2c444956b85b14b1b0723e74e98684d6ca7465d7e631c4fd49da641fcc884"
+    },
+    {
+      "source": "CORGI/corgi/inference/scripts/r/PCIT.R",
+      "destination": "corgi/inference/scripts/r/PCIT.R",
+      "sha256": "8cd24d8c3a41189cd179c2cfae5329cd1ad1c052ab998797a8b79bdfa1e3bd99"
+    },
+    {
+      "source": "CORGI/corgi/inference/scripts/r/PPCOR.R",
+      "destination": "corgi/inference/scripts/r/PPCOR.R",
+      "sha256": "ee7248987e11846a23b98e02b84b6e30bacd0b538ac3259b07ac06ef9fe8d3ec"
+    },
+    {
+      "source": "CORGI/corgi/inference/scripts/r/SCANBMA.R",
+      "destination": "corgi/inference/scripts/r/SCANBMA.R",
+      "sha256": "72855c1870e779eb63bb8ed897548ad7d6a1667b5ed82f97ccce20cbfb29ea65"
+    },
+    {
+      "source": "CORGI/corgi/inference/scripts/r/TDARACNE.R",
+      "destination": "corgi/inference/scripts/r/TDARACNE.R",
+      "sha256": "73598468ce57170ccf0199e812031d23c9dde096eab1ab711f1270e3b782a00b"
+    },
+    {
+      "source": "CORGI/corgi/inference/scripts/r/TIGRESS.R",
+      "destination": "corgi/inference/scripts/r/TIGRESS.R",
+      "sha256": "097fc0472d96bc194680c4db7eb83b6f6f5e3ccdca21020e895acdf669e1e988"
+    },
+    {
+      "source": "CORGI/corgi/inference/scripts/r/_corgi_common.R",
+      "destination": "corgi/inference/scripts/r/_corgi_common.R",
+      "sha256": "69fe8c86cc1020f2a8d2459a9c266d6825a79fb00f7416e53e633f1e98042c3e"
+    },
+    {
+      "source": "CORGI/corgi/inference/scripts/r/_leap_input.R",
+      "destination": "corgi/inference/scripts/r/_leap_input.R",
+      "sha256": "51aa628e762cabf1e62aae5e10ee3d62bbe6cd4398011759ef9dbc127342acf9"
+    },
+    {
+      "source": "CORGI/corgi/inference/scripts/r/_minet_core.R",
+      "destination": "corgi/inference/scripts/r/_minet_core.R",
+      "sha256": "4ef68dc3db35da160f294ed90a94c73692b556fa59c220020675d8ba279c7f52"
+    },
+    {
+      "source": "CORGI/corgi/inference/vendor.py",
+      "destination": "corgi/inference/vendor.py",
+      "sha256": "4d2b23b888af6ded9898831353c59b752b898b450928b2b5c9576b3b0d6ab364"
+    },
+    {
+      "source": "CORGI/corgi/models/__init__.py",
+      "destination": "corgi/models/__init__.py",
+      "sha256": "06c1662dadc0cbf61301a292adcda616de870e0cec0c9f3e48fdf02da4e7e90f"
+    },
+    {
+      "source": "CORGI/corgi/models/decoders.py",
+      "destination": "corgi/models/decoders.py",
+      "sha256": "5afc7dbd751458fd9373e845a09fb025455616d14e219bd8fb18de1497d43189"
+    },
+    {
+      "source": "CORGI/corgi/models/encoders.py",
+      "destination": "corgi/models/encoders.py",
+      "sha256": "606e05b652242bd00112470bcfa9ac6d12fa4dd00c942549bd14d64d7e375795"
+    },
+    {
+      "source": "CORGI/corgi/models/relational.py",
+      "destination": "corgi/models/relational.py",
+      "sha256": "91cddac5e05bf46f1ee9738aae1552e2c59cb438f74b3c3ae1813bdb0a9638d0"
+    },
+    {
+      "source": "CORGI/corgi/params.py",
+      "destination": "corgi/params.py",
+      "sha256": "57d8d52a885cb4072eb7a846d26c0242df806137e62fe86cb1bfc140769a7b82"
+    },
+    {
+      "source": "CORGI/corgi/pipeline.py",
+      "destination": "corgi/pipeline.py",
+      "sha256": "bf7af95d54d9e4c7a9a2b8762585a30e76883e6154781b22d3029a582b355eed"
+    },
+    {
+      "source": "CORGI/corgi/postprocessing/__init__.py",
+      "destination": "corgi/postprocessing/__init__.py",
+      "sha256": "06c1662dadc0cbf61301a292adcda616de870e0cec0c9f3e48fdf02da4e7e90f"
+    },
+    {
+      "source": "CORGI/corgi/postprocessing/tukey.py",
+      "destination": "corgi/postprocessing/tukey.py",
+      "sha256": "0e0987ae758c4ce8a3486f93dae3a9f197e1523dff91ad18af7934acefd1507c"
+    },
+    {
+      "source": "CORGI/corgi/registry.py",
+      "destination": "corgi/registry.py",
+      "sha256": "6c225f70cab66f273d5aa9b6be2eb1324e1b60b91b620793dd40c4d2babee226"
+    },
+    {
+      "source": "CORGI/corgi/selection.py",
+      "destination": "corgi/selection.py",
+      "sha256": "acae6f3c21906f99493889eca232f1ca2750ba9f341786b3f03c3fbcff73b40a"
+    },
+    {
+      "source": "CORGI/corgi/steps.py",
+      "destination": "corgi/steps.py",
+      "sha256": "014752b5ecedf1413511b292883bf19ef7b6fe9a56c30d7ff47f635d6e4bd09b"
+    },
+    {
+      "source": "CORGI/corgi/topology/__init__.py",
+      "destination": "corgi/topology/__init__.py",
+      "sha256": "06c1662dadc0cbf61301a292adcda616de870e0cec0c9f3e48fdf02da4e7e90f"
+    },
+    {
+      "source": "CORGI/corgi/topology/threshold.py",
+      "destination": "corgi/topology/threshold.py",
+      "sha256": "b8d986757b3e98fd55025b6053a9045403b9eb0a80c43624c96d7fe06a63e84f"
+    },
+    {
+      "source": "CORGI/corgi/training/__init__.py",
+      "destination": "corgi/training/__init__.py",
+      "sha256": "06c1662dadc0cbf61301a292adcda616de870e0cec0c9f3e48fdf02da4e7e90f"
+    },
+    {
+      "source": "CORGI/corgi/training/train.py",
+      "destination": "corgi/training/train.py",
+      "sha256": "be1b55bebce0919d3d68ce228a70f0efd1669b90813f118c530ba4a3f90ae611"
+    },
+    {
+      "source": "CORGI/corgi/tuning/__init__.py",
+      "destination": "corgi/tuning/__init__.py",
+      "sha256": "e6db558d4f0c79e421fbe33c39926f2091abbe4db168530927465bc57a20cb94"
+    },
+    {
+      "source": "CORGI/corgi/tuning/heldout.py",
+      "destination": "corgi/tuning/heldout.py",
+      "sha256": "e87f9ea18a649a7b906342ddc0160a8d04f5e09a75f7fd5bddf4051a405c23c5"
+    },
+    {
+      "source": "CORGI/tests/__init__.py",
+      "destination": "tests/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "CORGI/tests/_literal_pc_matlab.py",
+      "destination": "tests/_literal_pc_matlab.py",
+      "sha256": "a19ad28cd52332f32595d7ac6b8e3327b2d697141dc625a30b86339ac9acf814"
+    },
+    {
+      "source": "CORGI/tests/conftest.py",
+      "destination": "tests/conftest.py",
+      "sha256": "63e2f46a4a64b42eae4bbb4fe9a140555dbd019a898e01405bdff768711464fd"
+    },
+    {
+      "source": "CORGI/tests/test_arabidopsis_nitrogen_inputs.py",
+      "destination": "tests/test_arabidopsis_nitrogen_inputs.py",
+      "sha256": "d2faac116c3ef8d76f8c2163160617abe3ac521996ca29e58374c983b13c8e70"
+    },
+    {
+      "source": "CORGI/tests/test_conditional.py",
+      "destination": "tests/test_conditional.py",
+      "sha256": "47941b92acbba5cde4d36fbd862666fd16a9fb3b18f219025e9a867be1eb1155"
+    },
+    {
+      "source": "CORGI/tests/test_covid_longitudinal.py",
+      "destination": "tests/test_covid_longitudinal.py",
+      "sha256": "1d7b564f6ec871d9329baa9ff026aa46f5ef7fe4f0f0d8175c9414c0b58a8e8b"
+    },
+    {
+      "source": "CORGI/tests/test_data_selection.py",
+      "destination": "tests/test_data_selection.py",
+      "sha256": "8cf2056f78c01da1619debd54c99c3d21fe0f108587dcabf43960f0f5955c0c8"
+    },
+    {
+      "source": "CORGI/tests/test_expression_weighted.py",
+      "destination": "tests/test_expression_weighted.py",
+      "sha256": "d62b9112c5e793405d648b0520ba05e033a97501608261d9feeeab4c6184825a"
+    },
+    {
+      "source": "CORGI/tests/test_fusion.py",
+      "destination": "tests/test_fusion.py",
+      "sha256": "ae9af09ddcea1d7156b5bcbf68621143c8cd8e760a005495e7850524df53b553"
+    },
+    {
+      "source": "CORGI/tests/test_joint.py",
+      "destination": "tests/test_joint.py",
+      "sha256": "99eba2d34a64886edcf9fa4b5eabd936a33ad6baa953e6f657ef941f16a0fba7"
+    },
+    {
+      "source": "CORGI/tests/test_loaders.py",
+      "destination": "tests/test_loaders.py",
+      "sha256": "40eaf8608d016eab0444ca7185fd204eff67cea7c69f966f904a835e9bf9f85d"
+    },
+    {
+      "source": "CORGI/tests/test_matched_members.py",
+      "destination": "tests/test_matched_members.py",
+      "sha256": "25d24e0b29050ea8fdc8c91d1296798eeedfed09ca323f316684f1635405a3c5"
+    },
+    {
+      "source": "CORGI/tests/test_metrics.py",
+      "destination": "tests/test_metrics.py",
+      "sha256": "e24304ea512e7c34e5a28140ebcef1150f57951c4b86519a6334385d41730933"
+    },
+    {
+      "source": "CORGI/tests/test_narromi.py",
+      "destination": "tests/test_narromi.py",
+      "sha256": "d0819b7fb20fa5a2a29ecd5ce1100b69db4bb190d91822003c6393e96019c83d"
+    },
+    {
+      "source": "CORGI/tests/test_native.py",
+      "destination": "tests/test_native.py",
+      "sha256": "123aa3c53f6cd5e1026a95ced85a1a50fc7474522d73253c7471f287c46dede8"
+    },
+    {
+      "source": "CORGI/tests/test_params.py",
+      "destination": "tests/test_params.py",
+      "sha256": "690043602cf5407244accc5cb7295e27e34817f7e7902a28b1f207035d6ea2f9"
+    },
+    {
+      "source": "CORGI/tests/test_registry.py",
+      "destination": "tests/test_registry.py",
+      "sha256": "666586715893af268d2801f48046cf253a1ea35677a2197f362a8864bbc11633"
+    },
+    {
+      "source": "CORGI/tests/test_rtpstar.py",
+      "destination": "tests/test_rtpstar.py",
+      "sha256": "3ee2c6d3ae6073aea0ea9b22e4349ef133a1a534213adcc38525ba07b62854ee"
+    },
+    {
+      "source": "CORGI/tests/test_steps.py",
+      "destination": "tests/test_steps.py",
+      "sha256": "75e4d841bdb36e20ef8479b2839daddf30e6ac255fc8898eeb278ee36c003581"
+    },
+    {
+      "source": "CORGI/tests/test_topology.py",
+      "destination": "tests/test_topology.py",
+      "sha256": "770ee72caa3cce31a977067f373ff88aee73c5b80543de3237d2271b7bd08a44"
+    },
+    {
+      "source": "CORGI/tests/test_tuning.py",
+      "destination": "tests/test_tuning.py",
+      "sha256": "6fb2179e7d5fb4a4f0118e970523c032c54579f77840e7d70434cb3d3fa91f4a"
+    },
+    {
+      "source": "CORGI/pyproject.toml",
+      "destination": "pyproject.toml",
+      "sha256": "2b1ca8eafe17ebc73ba27006df12c3f709329cb4fe7efa2e947989071b4e3644"
+    },
+    {
+      "source": "CORGI/LICENSE",
+      "destination": "LICENSE",
+      "sha256": "c497a98f64b3eb0b6a6ee3d1790ba0623d5343d27f43f4d0884a988d689998a5"
+    },
+    {
+      "source": "CORGI/THIRD_PARTY_NOTICES.md",
+      "destination": "THIRD_PARTY_NOTICES.md",
+      "sha256": "fbbc0e860fc9f3720a053917795b7a3fde220c8da9d2e638fc16dcaf20793ff6"
+    },
+    {
+      "source": "CORGI/docs/DATA_TYPE_SELECTION.md",
+      "destination": "docs/DATA_TYPE_SELECTION.md",
+      "sha256": "56e55c2cf0c8a2064c811ff85bd96c56fa4b9f56f3e50f06f9f5852e31d90694"
+    },
+    {
+      "source": "CORGI/docs/figures/benchmark_rank_sums.png",
+      "destination": "docs/figures/benchmark_rank_sums.png",
+      "sha256": "c51847c8cd3caeeb8714197f5aca322cee3cc4526f70d74a6bf6842e4e75238b"
+    },
+    {
+      "source": "CORGI/hpc/environment.yml",
+      "destination": "hpc/environment.yml",
+      "sha256": "90422c757c80733083eb12c485dd3ca83f871f7a97be4d14f1654f221658fb9d"
+    },
+    {
+      "source": "CORGI/hpc/install_r_extras.R",
+      "destination": "hpc/install_r_extras.R",
+      "sha256": "b1f4297f00b3e72a503c25a170a90aae1e05bf20941124bc9919adfeda889de1"
+    },
+    {
+      "source": "CORGI/hpc/combine_variants.py",
+      "destination": "hpc/combine_variants.py",
+      "sha256": "84997232b8f40a18312af59f919f1737845c4ec6fc31745f970a31541b2b08a9"
+    },
+    {
+      "source": "CORGI/hpc/make_jobs.py",
+      "destination": "hpc/make_jobs.py",
+      "sha256": "d3301d4e2dbbb5712576b97499af1f6416ca10068a02c3ddc65a052c13df91ec"
+    },
+    {
+      "source": "CORGI/hpc/score_benchmarks.py",
+      "destination": "hpc/score_benchmarks.py",
+      "sha256": "1e30c9b5f008d42e9c4344576bfd5fac2f52979669b89411b4a1878ce5134028"
+    },
+    {
+      "source": "CORGI/benchmarks/dream4_mf100_1/expression.csv",
+      "destination": "data/benchmarks/dream4_mf100_1/expression.csv",
+      "sha256": "0cb36b2dc4fb4e34daf7f2349ee3e1698f3fdb4ce90ddf2ffd005ccdf5c2739e"
+    },
+    {
+      "source": "CORGI/benchmarks/dream4_mf100_1/gold.tsv",
+      "destination": "data/benchmarks/dream4_mf100_1/gold.tsv",
+      "sha256": "1f9cfd35a1cb9ec7e3fa46fee6d8cf8e7979a4c1d6d0a10ce85388be66bf26a0"
+    },
+    {
+      "source": "CORGI/benchmarks/dream4_mf100_1/meta.json",
+      "destination": "data/benchmarks/dream4_mf100_1/meta.json",
+      "sha256": "749b8cb75bbd91723a260a77b5d0308b873277ae91f3f0a88c3d6d61e53df11b"
+    },
+    {
+      "source": "CORGI/benchmarks/dream4_mf100_2/expression.csv",
+      "destination": "data/benchmarks/dream4_mf100_2/expression.csv",
+      "sha256": "e835b388d0b73ac699c5a66c40ac16d7499a7736b4eec2a8bfa733541dd45c55"
+    },
+    {
+      "source": "CORGI/benchmarks/dream4_mf100_2/gold.tsv",
+      "destination": "data/benchmarks/dream4_mf100_2/gold.tsv",
+      "sha256": "7644c5cea64cb7d2e433915cda6bb51ba8d0b3c929f86126256aae5062f1a5c1"
+    },
+    {
+      "source": "CORGI/benchmarks/dream4_mf100_2/meta.json",
+      "destination": "data/benchmarks/dream4_mf100_2/meta.json",
+      "sha256": "be277d23833db820ccc9d3c2815aeeb37d59435c92528486b7c2cc22d1e7c8e2"
+    },
+    {
+      "source": "CORGI/benchmarks/dream4_mf100_3/expression.csv",
+      "destination": "data/benchmarks/dream4_mf100_3/expression.csv",
+      "sha256": "fadad821605b7016ae1ac0af0814f75f4c830214561df065d3dc76892f0336a4"
+    },
+    {
+      "source": "CORGI/benchmarks/dream4_mf100_3/gold.tsv",
+      "destination": "data/benchmarks/dream4_mf100_3/gold.tsv",
+      "sha256": "bf3b3857ec284064b4f8b6ed99f15ef14bc33affdd0bbfda4dc8a06d4580573f"
+    },
+    {
+      "source": "CORGI/benchmarks/dream4_mf100_3/meta.json",
+      "destination": "data/benchmarks/dream4_mf100_3/meta.json",
+      "sha256": "0e67a5d434aa3e2ac71165c68c7ef37e8c1ad5ced50f92b81eea4c056808b47a"
+    },
+    {
+      "source": "CORGI/benchmarks/dream4_mf100_4/expression.csv",
+      "destination": "data/benchmarks/dream4_mf100_4/expression.csv",
+      "sha256": "81b96dd80cdde58e5f4ee5257b37bfe39978b06b1cb2e15ceaee2a414c8536ce"
+    },
+    {
+      "source": "CORGI/benchmarks/dream4_mf100_4/gold.tsv",
+      "destination": "data/benchmarks/dream4_mf100_4/gold.tsv",
+      "sha256": "8d11ff98f7f406c1cd9b0882b16d97fe831a6eec73f4ac8a0d6e63543e3e3784"
+    },
+    {
+      "source": "CORGI/benchmarks/dream4_mf100_4/meta.json",
+      "destination": "data/benchmarks/dream4_mf100_4/meta.json",
+      "sha256": "9becdaafc46192a011974c26221f99ab921144334570f8ef611b2aba18acd264"
+    },
+    {
+      "source": "CORGI/benchmarks/dream4_mf100_5/expression.csv",
+      "destination": "data/benchmarks/dream4_mf100_5/expression.csv",
+      "sha256": "bde03f3a89f028367e88e2f287534ae0cbab75fd0b1c365c7efcf076d85e139a"
+    },
+    {
+      "source": "CORGI/benchmarks/dream4_mf100_5/gold.tsv",
+      "destination": "data/benchmarks/dream4_mf100_5/gold.tsv",
+      "sha256": "000fecfa3a34c13f740adbfd0909064fa48591b63d26c748026d13b21e4b1799"
+    },
+    {
+      "source": "CORGI/benchmarks/dream4_mf100_5/meta.json",
+      "destination": "data/benchmarks/dream4_mf100_5/meta.json",
+      "sha256": "0677b66a4378d99d52334110463b262e5b3fd0c2b5ad18993960ae271748280b"
+    },
+    {
+      "source": "CORGI/benchmarks/dream4_ts10_1/expression.csv",
+      "destination": "data/benchmarks/dream4_ts10_1/expression.csv",
+      "sha256": "09a0ede54f126e936998cd964175a4c8f9b8ffb40e514a8f6b8f1672938bf2c4"
+    },
+    {
+      "source": "CORGI/benchmarks/dream4_ts10_1/gold.csv",
+      "destination": "data/benchmarks/dream4_ts10_1/gold.csv",
+      "sha256": "a898f5fe652cd92b7fba08a3cc44beba638d57a0bd1655f0625340a92f0a48dc"
+    },
+    {
+      "source": "CORGI/benchmarks/dream4_ts10_1/meta.json",
+      "destination": "data/benchmarks/dream4_ts10_1/meta.json",
+      "sha256": "e96b5b4d23466ec6aa3b6d77ba9c0c76800bc70ee6e9d60102ff945887084af9"
+    },
+    {
+      "source": "CORGI/benchmarks/dream4_ts10_1/timeseries.csv",
+      "destination": "data/benchmarks/dream4_ts10_1/timeseries.csv",
+      "sha256": "6033f9935ea332adc8db6c6dc87797a32b6e2689383e8dd134e374f5012d89a7"
+    },
+    {
+      "source": "CORGI/benchmarks/dream4_ts10_2/expression.csv",
+      "destination": "data/benchmarks/dream4_ts10_2/expression.csv",
+      "sha256": "ddfdd20747f6eabe08d2ead55afe570b318d13862c15c81d75593b8d56efd40b"
+    },
+    {
+      "source": "CORGI/benchmarks/dream4_ts10_2/gold.csv",
+      "destination": "data/benchmarks/dream4_ts10_2/gold.csv",
+      "sha256": "34ff9459940c1dd55ec6a11ca2b77c5cece5cce9b8dbab76f095648ea344697e"
+    },
+    {
+      "source": "CORGI/benchmarks/dream4_ts10_2/meta.json",
+      "destination": "data/benchmarks/dream4_ts10_2/meta.json",
+      "sha256": "6b2b61aba26bdfe4bb577e6793c0c2be8d16a45d7be97e1e1c2717a5ccbc6dce"
+    },
+    {
+      "source": "CORGI/benchmarks/dream4_ts10_2/timeseries.csv",
+      "destination": "data/benchmarks/dream4_ts10_2/timeseries.csv",
+      "sha256": "4c08e56a7eb91f583f3b85f95c654f76541e85193609428af33a59dd5640f19d"
+    },
+    {
+      "source": "CORGI/benchmarks/dream4_ts10_3/expression.csv",
+      "destination": "data/benchmarks/dream4_ts10_3/expression.csv",
+      "sha256": "bb23fa29a475f01dbf87d97e3004a009c3cffa6b889842a5c171cc1ce5b3ca6c"
+    },
+    {
+      "source": "CORGI/benchmarks/dream4_ts10_3/gold.csv",
+      "destination": "data/benchmarks/dream4_ts10_3/gold.csv",
+      "sha256": "63abed47c1a17758fba59f4300b9f63299ac1906424387fd98b470ecad46effb"
+    },
+    {
+      "source": "CORGI/benchmarks/dream4_ts10_3/meta.json",
+      "destination": "data/benchmarks/dream4_ts10_3/meta.json",
+      "sha256": "c5e64651188bb4541bc9907f01b428917f4a2327755b929f491ffe46f081d787"
+    },
+    {
+      "source": "CORGI/benchmarks/dream4_ts10_3/timeseries.csv",
+      "destination": "data/benchmarks/dream4_ts10_3/timeseries.csv",
+      "sha256": "9a2f949f6bf54ffcde96252ba7020c323f1841a3c5cc7c81d6886c2bc4638e04"
+    },
+    {
+      "source": "CORGI/benchmarks/dream4_ts10_4/expression.csv",
+      "destination": "data/benchmarks/dream4_ts10_4/expression.csv",
+      "sha256": "0c1bfad15f99517224f17da16136467734679f2b910a37b3a37c5a501cc83f70"
+    },
+    {
+      "source": "CORGI/benchmarks/dream4_ts10_4/gold.csv",
+      "destination": "data/benchmarks/dream4_ts10_4/gold.csv",
+      "sha256": "085eb8718a0af618c96f61a106bb58d1fc707e48e766cd1f502f007a80cfff2c"
+    },
+    {
+      "source": "CORGI/benchmarks/dream4_ts10_4/meta.json",
+      "destination": "data/benchmarks/dream4_ts10_4/meta.json",
+      "sha256": "b7c90098fd913441f5d694ccdcb192900d41adf55c136b0852df909fadef8fa3"
+    },
+    {
+      "source": "CORGI/benchmarks/dream4_ts10_4/timeseries.csv",
+      "destination": "data/benchmarks/dream4_ts10_4/timeseries.csv",
+      "sha256": "b5b428c2d423dbcdab41b2c053a867ede9e5b9cf76b929038729e4ce8518336e"
+    },
+    {
+      "source": "CORGI/benchmarks/dream4_ts10_5/expression.csv",
+      "destination": "data/benchmarks/dream4_ts10_5/expression.csv",
+      "sha256": "af1fe34d0182224bba56aacf27638ae142daf716d6719620cbcec715ea5e3d30"
+    },
+    {
+      "source": "CORGI/benchmarks/dream4_ts10_5/gold.csv",
+      "destination": "data/benchmarks/dream4_ts10_5/gold.csv",
+      "sha256": "130f85f54aa589387b073b20e1ac3a086f1c647e71cac16a65bb6e8e71b00d82"
+    },
+    {
+      "source": "CORGI/benchmarks/dream4_ts10_5/meta.json",
+      "destination": "data/benchmarks/dream4_ts10_5/meta.json",
+      "sha256": "93d25e68a876b711f81de851535fc94a0422bfa13640a72ecab08e2546108fa3"
+    },
+    {
+      "source": "CORGI/benchmarks/dream4_ts10_5/timeseries.csv",
+      "destination": "data/benchmarks/dream4_ts10_5/timeseries.csv",
+      "sha256": "b2e3c2f6cb271f136847fef8cd1e9d54a48feb8451cd7c6f4df09357fbd21bbb"
+    },
+    {
+      "source": "CORGI/benchmarks/dream5_net1_insilico/expression.csv",
+      "destination": "data/benchmarks/dream5_net1_insilico/expression.csv",
+      "sha256": "e51fa17d87e6004bdad22b0bcb5e87c22d31c292ca0e5617c445c5eb89e0a48e"
+    },
+    {
+      "source": "CORGI/benchmarks/dream5_net1_insilico/gold.tsv",
+      "destination": "data/benchmarks/dream5_net1_insilico/gold.tsv",
+      "sha256": "2b5b808846e553e229723cb50f0be324f0250e722965665978aeda6c7fc12703"
+    },
+    {
+      "source": "CORGI/benchmarks/dream5_net1_insilico/meta.json",
+      "destination": "data/benchmarks/dream5_net1_insilico/meta.json",
+      "sha256": "3b70df8b49c26e8b0e99ba2f6316b33eefa9beff6d5ebbd9438e62fcc1d58542"
+    },
+    {
+      "source": "CORGI/benchmarks/dream5_net1_insilico/regulators.txt",
+      "destination": "data/benchmarks/dream5_net1_insilico/regulators.txt",
+      "sha256": "ce9ab43c396fbdb0a02091127b895b71689295bff8bc167f25a1b55d92b77478"
+    },
+    {
+      "source": "CORGI/benchmarks/dream5_net3_ecoli/expression.csv",
+      "destination": "data/benchmarks/dream5_net3_ecoli/expression.csv",
+      "sha256": "e61ca355c806f46ab478ff0655fd9f8599ca86a9df767069a5f33a46c174ba0f"
+    },
+    {
+      "source": "CORGI/benchmarks/dream5_net3_ecoli/gold.tsv",
+      "destination": "data/benchmarks/dream5_net3_ecoli/gold.tsv",
+      "sha256": "657c9d413e24279466df6ed3219c12c42b59068b0d4d92b28ed4f1e078ba78d3"
+    },
+    {
+      "source": "CORGI/benchmarks/dream5_net3_ecoli/meta.json",
+      "destination": "data/benchmarks/dream5_net3_ecoli/meta.json",
+      "sha256": "524a03426c63bbe86d2723e0a3d87a776158c470be5523c93630d93e366f1992"
+    },
+    {
+      "source": "CORGI/benchmarks/dream5_net3_ecoli/regulators.txt",
+      "destination": "data/benchmarks/dream5_net3_ecoli/regulators.txt",
+      "sha256": "69dff62d76c1cf5cb45ecfa4301734b8c4885bd8cdbc0d1d1a824fab7ab8cd5b"
+    },
+    {
+      "source": "CORGI/benchmarks/dream5_net4_yeast/expression.csv",
+      "destination": "data/benchmarks/dream5_net4_yeast/expression.csv",
+      "sha256": "bd1faa40c34128cca8ad353468664feed9846d3911b487c1eab876692593fbfd"
+    },
+    {
+      "source": "CORGI/benchmarks/dream5_net4_yeast/gold.tsv",
+      "destination": "data/benchmarks/dream5_net4_yeast/gold.tsv",
+      "sha256": "8a2dfa1278c062e73b6b4511d0d84b055f3982e467e92a48467b05574ea9a0a0"
+    },
+    {
+      "source": "CORGI/benchmarks/dream5_net4_yeast/meta.json",
+      "destination": "data/benchmarks/dream5_net4_yeast/meta.json",
+      "sha256": "a489999257dd6cd01affcb031224ba862b8a14bd665bb1440599e20a33c246f0"
+    },
+    {
+      "source": "CORGI/benchmarks/dream5_net4_yeast/regulators.txt",
+      "destination": "data/benchmarks/dream5_net4_yeast/regulators.txt",
+      "sha256": "5f5f488db34dee0e895b3eba31ee73d8aa7c0c37c297bcd2331270407196523d"
+    },
+    {
+      "source": "CORGI/experiments/covid_positive_longitudinal_2026-12/.gitignore",
+      "destination": "experiments/covid_positive_longitudinal_2026-12/.gitignore",
+      "sha256": "2a911e37aae3b2dd409ac49b05e575096de85740b21e355b900f3426afb66ff6"
+    },
+    {
+      "source": "CORGI/experiments/covid_positive_longitudinal_2026-12/README.md",
+      "destination": "experiments/covid_positive_longitudinal_2026-12/README.md",
+      "sha256": "d3f5dbec12e27f839d7dba36b37adbc4db5348c7e908b9266f1e797bbd9fdca7"
+    },
+    {
+      "source": "CORGI/experiments/covid_positive_longitudinal_2026-12/combine.sbatch",
+      "destination": "experiments/covid_positive_longitudinal_2026-12/combine.sbatch",
+      "sha256": "5c5cb8e0048533ecbbeaa46593dd366a4586d4c816ea08e4f683fa667b6ab5f0"
+    },
+    {
+      "source": "CORGI/experiments/covid_positive_longitudinal_2026-12/gene_mapping.csv",
+      "destination": "experiments/covid_positive_longitudinal_2026-12/gene_mapping.csv",
+      "sha256": "04e1fc18572269d7225121645bc1ea1008e1e4d700af87db0bee73ebfe75508d"
+    },
+    {
+      "source": "CORGI/experiments/covid_positive_longitudinal_2026-12/input_provenance.json",
+      "destination": "experiments/covid_positive_longitudinal_2026-12/input_provenance.json",
+      "sha256": "7cea3a29960fcaaea3c0d8b989ebe9d3e115274bd57945c97b8e5b0d5efd6f41"
+    },
+    {
+      "source": "CORGI/experiments/covid_positive_longitudinal_2026-12/pipeline.py",
+      "destination": "experiments/covid_positive_longitudinal_2026-12/pipeline.py",
+      "sha256": "fec1ecf0a14f5716183494b6020abe6a10e0735665929c12553638817b61045f"
+    },
+    {
+      "source": "CORGI/experiments/covid_positive_longitudinal_2026-12/publish_results.py",
+      "destination": "experiments/covid_positive_longitudinal_2026-12/publish_results.py",
+      "sha256": "cfcf4d6014eac5204db335a405a7b1e56d10878dea10a05f53db3d9c53ba3bfc"
+    },
+    {
+      "source": "CORGI/experiments/covid_positive_longitudinal_2026-12/published/README.md",
+      "destination": "experiments/covid_positive_longitudinal_2026-12/published/README.md",
+      "sha256": "236bf6b8c0c7de30486ab02a357eeb520602691819ce94ba7b6cc1cb1448c6e0"
+    },
+    {
+      "source": "CORGI/experiments/covid_positive_longitudinal_2026-12/published/support_manifest.json",
+      "destination": "experiments/covid_positive_longitudinal_2026-12/published/support_manifest.json",
+      "sha256": "e2bb7e9c6683757cd2de6ffb2a1b218c076049ff69cc83ea989ae7a019a03f9e"
+    },
+    {
+      "source": "CORGI/experiments/covid_positive_longitudinal_2026-12/published/top10_algorithm_ranks.csv",
+      "destination": "experiments/covid_positive_longitudinal_2026-12/published/top10_algorithm_ranks.csv",
+      "sha256": "cf504fea0476bc1bee3860a40e4d45a139fe21756bb577d53d951c4133c9ed50"
+    },
+    {
+      "source": "CORGI/experiments/covid_positive_longitudinal_2026-12/published/top10_algorithm_support.csv",
+      "destination": "experiments/covid_positive_longitudinal_2026-12/published/top10_algorithm_support.csv",
+      "sha256": "695ad5fa5cc30ba3f6bb649549c7ca2f407dd1c0807c30eecefe41b62f926168"
+    },
+    {
+      "source": "CORGI/experiments/covid_positive_longitudinal_2026-12/published/top50_cytoscape.png",
+      "destination": "experiments/covid_positive_longitudinal_2026-12/published/top50_cytoscape.png",
+      "sha256": "177ab1c07da53c4b61ba9b80197a6af01d861774b88711fc927dbc58e23e6327"
+    },
+    {
+      "source": "CORGI/experiments/covid_positive_longitudinal_2026-12/published/top50_edges.csv",
+      "destination": "experiments/covid_positive_longitudinal_2026-12/published/top50_edges.csv",
+      "sha256": "e414af6f04756fdedea2ec6ecc952c7eeecec5b6d85bffa5f676b3e495720da9"
+    },
+    {
+      "source": "CORGI/experiments/covid_positive_longitudinal_2026-12/run.sbatch",
+      "destination": "experiments/covid_positive_longitudinal_2026-12/run.sbatch",
+      "sha256": "df712cf1d6b35a0fe4866e8cc9ac5c4fd897cddd09078ba028dacad38c158e25"
+    },
+    {
+      "source": "CORGI/experiments/covid_positive_longitudinal_2026-12/submit.sh",
+      "destination": "experiments/covid_positive_longitudinal_2026-12/submit.sh",
+      "sha256": "a8b23ac411bf10593081e9e0c0dee6b7fa5a3ec45425ebc099b8dc8c1388eb7a"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/.gitignore",
+      "destination": "experiments/arabidopsis_nitrogen_2018/.gitignore",
+      "sha256": "2a911e37aae3b2dd409ac49b05e575096de85740b21e355b900f3426afb66ff6"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/README.md",
+      "destination": "experiments/arabidopsis_nitrogen_2018/README.md",
+      "sha256": "7d566a52b502f36ceb52b6a57ed67c27e74a6f24b577c0172181b35393c36a44"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/analyze_results.py",
+      "destination": "experiments/arabidopsis_nitrogen_2018/analyze_results.py",
+      "sha256": "de796def201e8a928995d62eab323792a6df5e585106d34c696a0cb59b67da5c"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/combine.sbatch",
+      "destination": "experiments/arabidopsis_nitrogen_2018/combine.sbatch",
+      "sha256": "416e8c1ee28fcbcacfafe17e297f62ddd61e5d9606c0ea8dd829e4d98e125922"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/input_provenance.json",
+      "destination": "experiments/arabidopsis_nitrogen_2018/input_provenance.json",
+      "sha256": "34e30a232187edc1287ccec3e8d4c0f8c29d348b8633667eb9f7cd4bddd768f0"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/input_validation.json",
+      "destination": "experiments/arabidopsis_nitrogen_2018/input_validation.json",
+      "sha256": "7f7a7c42d05d79097fb24205f1377256a4a1d0d0f1130272c397a97ceb619fa6"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/pipeline.py",
+      "destination": "experiments/arabidopsis_nitrogen_2018/pipeline.py",
+      "sha256": "a84b19f4b86e9498d65348cba9e70dc2a2e3b25eababdbf1bcc47a8f1b0c899c"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/publish_readme.py",
+      "destination": "experiments/arabidopsis_nitrogen_2018/publish_readme.py",
+      "sha256": "6f2f671a5cfb221330d6ff2b564a0963cc134ac73795ab79c232265f3d2fd2bf"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/CAVEATS.md",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/CAVEATS.md",
+      "sha256": "dbd62ace85986b019f384b0fea5af9eb311a1cfc7612f4ee39f370fa1555625d"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/RESULTS.md",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/RESULTS.md",
+      "sha256": "412a2d42b7b0ea7fee5646384c8f763c3443a75a971b788b5703b1e6e3c78559"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/ROOT_MODULE.md",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/ROOT_MODULE.md",
+      "sha256": "f80524f18696b01abd05e284966040bc47cd2c07c5f634ab1c15f7bb4eee0955"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/SHOOT_MODULE.md",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/SHOOT_MODULE.md",
+      "sha256": "54708c75914a97e4a8e8d4425efd7a1bc4e281d7b669e5e977b4af8374c5edf1"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/combined_nitrogen_module.pdf",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/combined_nitrogen_module.pdf",
+      "sha256": "c0c2cb55c0a1dd69a30f1628393efb7697b493ffeaea9ef03a59027b2ec497dd"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/combined_nitrogen_module.png",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/combined_nitrogen_module.png",
+      "sha256": "a6bb37c2efe5afcb7db1b221e991fe46788763513dfbb676002424e02c626777"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/combined_nitrogen_module.svg",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/combined_nitrogen_module.svg",
+      "sha256": "4c2a627ae333e4649ec4782b88c26a65b508d1e70e7dc969dd5591dd7718e99d"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/combined_nitrogen_module_edges.csv",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/combined_nitrogen_module_edges.csv",
+      "sha256": "4ef22708b26dfaee744c6acda8a878c5030f7d89764d02f751260cd3cdffdbae"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/combined_nitrogen_module_manifest.json",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/combined_nitrogen_module_manifest.json",
+      "sha256": "c45d7f1c4510bd74099b93200f40bb2fae4e6a0594501b5e5efd8edc9f4fa84a"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/cross_tissue_summary.json",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/cross_tissue_summary.json",
+      "sha256": "e0474af94c9ae10b8efed36bca6c0fb8c54c4e18cdd337db9ce686d9cdb29eec"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/nitrogen_module_style.json",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/nitrogen_module_style.json",
+      "sha256": "d7844b231fff7268098640cfcababc79e1943a3c9e47146f514ca6b8ceca828b"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/roots/module_figure_manifest.json",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/roots/module_figure_manifest.json",
+      "sha256": "40a038148f0128525edfd8762db9dd0129e280dffacf11481cd03d1a130c3580"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/roots/nitrogen_module_cytoscape.cyjs",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/roots/nitrogen_module_cytoscape.cyjs",
+      "sha256": "1bd67b14dba3989a6b8e31ca9ba52e1ec45116a82fc448a3183d782ab06a96d7"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/roots/nitrogen_module_cytoscape.png",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/roots/nitrogen_module_cytoscape.png",
+      "sha256": "34cc6947d756dcb5dfcb6dc00fe42fb081a25693bc2fe54cbb1d203418f9601c"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/roots/nitrogen_module_edges.csv",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/roots/nitrogen_module_edges.csv",
+      "sha256": "1a9f04ba14641d98315078856a40a09a1c45ecbe1396844b7e206bd246afeb16"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/roots/runtime.csv",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/roots/runtime.csv",
+      "sha256": "d9ab277737cd80db4b0bedea636df71e210130e80a0bc0ecb0d8f741032e8ebb"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/roots/summary.json",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/roots/summary.json",
+      "sha256": "31564f9e4cbe800bf4f7ea9ce939f53c32bde8e7a20685def22851666d6f54a2"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/roots/top1000_annotated.csv",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/roots/top1000_annotated.csv",
+      "sha256": "150e83d16320a09889da2625b20856dcb03e49f5fe772737202d6051335a49fa"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/roots/top100_cytoscape.cyjs",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/roots/top100_cytoscape.cyjs",
+      "sha256": "854c6298f564a159c178cd646080dde5f428f39e2ebe2e58ef0cd41ad54f7596"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/roots/top100_cytoscape.png",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/roots/top100_cytoscape.png",
+      "sha256": "f35f0506efc3441582aae76c620c56980e8f2e0a09ccc935fa9772e2e713ef16"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/roots/top100_edges.csv",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/roots/top100_edges.csv",
+      "sha256": "ac7b6d4e5958260aafee58a9cee91403a1511e22f957f53e15fb7f1f2c1081a8"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/roots/top100_figure_manifest.json",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/roots/top100_figure_manifest.json",
+      "sha256": "400977ab3169024af21c019ca90478484aee9809fb60e5783ce935f358bf7a61"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/roots/top10_algorithm_ranks.csv",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/roots/top10_algorithm_ranks.csv",
+      "sha256": "d7810ca818ae83d2920b6e39c7b63ad484ce656b8d028f7590599a1b1929d174"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/roots/top10_algorithm_support.csv",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/roots/top10_algorithm_support.csv",
+      "sha256": "dc4a7cc9ae2106f21544a60e85118e9fb24b8505d860e66663eff472d607010e"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/shoots/module_figure_manifest.json",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/shoots/module_figure_manifest.json",
+      "sha256": "eef7fd0bfffc730a8a778140418f80a3d028fa1181851a84da31625174c951ae"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/shoots/nitrogen_module_cytoscape.cyjs",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/shoots/nitrogen_module_cytoscape.cyjs",
+      "sha256": "4e1c161f797eae0e00272ad45c791411a03c3c2a63bf99d767bf735994754af2"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/shoots/nitrogen_module_cytoscape.png",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/shoots/nitrogen_module_cytoscape.png",
+      "sha256": "fa819adfcc4687c068247c5bcd62138fa003d9ee315dc071d45aed9d9ced006a"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/shoots/nitrogen_module_edges.csv",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/shoots/nitrogen_module_edges.csv",
+      "sha256": "8b0da88e3d20744c2755c92273104816f8c14bf47fba831156525c40589a3528"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/shoots/runtime.csv",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/shoots/runtime.csv",
+      "sha256": "8f1a5844b3c57ae1d48bde171b02036a7a15ed009c21341aafc8e38c4123b1dc"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/shoots/summary.json",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/shoots/summary.json",
+      "sha256": "77b0fa9fd631b508f196a82f9384447e60449c258b4ccbb33a4f7f391c69e536"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/shoots/top1000_annotated.csv",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/shoots/top1000_annotated.csv",
+      "sha256": "556ca90d5bf745f5dd8c5af763d4d78ab8efcae2b37f4f4d2de903c4b3f7eac8"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/shoots/top100_cytoscape.cyjs",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/shoots/top100_cytoscape.cyjs",
+      "sha256": "f067e8c44dc8886842ef9bd459ad3aa8d3391890d98b61053080d0a3165c76f0"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/shoots/top100_cytoscape.png",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/shoots/top100_cytoscape.png",
+      "sha256": "977b55ef695770a427b17f5ae00b1db02671b7858dbcb590b8941a66cfce9f08"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/shoots/top100_edges.csv",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/shoots/top100_edges.csv",
+      "sha256": "c072089bb512fdaec2473142916e57b049ec006edbf29b7082e5bb746087ae5c"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/shoots/top100_figure_manifest.json",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/shoots/top100_figure_manifest.json",
+      "sha256": "7c4cb68d6f24533d697d79f97cf48ecafcca2bea07e166904cbce3acf8e749f6"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/shoots/top10_algorithm_ranks.csv",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/shoots/top10_algorithm_ranks.csv",
+      "sha256": "7ae0b2013d07fbea20792f5306dadd77d7d3c6aa6f11a3341c652f55708263d3"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/shoots/top10_algorithm_support.csv",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/shoots/top10_algorithm_support.csv",
+      "sha256": "551571dc4783a6ca574a63ebe40cb7148541437a7d5b603d83678025aaa93b08"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/published/top100_cytoscape_style.json",
+      "destination": "experiments/arabidopsis_nitrogen_2018/published/top100_cytoscape_style.json",
+      "sha256": "5c3234e74d6536f3425d83d677e5ce492acba72821ef929190fcbd0801b1a285"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/render_combined_module.py",
+      "destination": "experiments/arabidopsis_nitrogen_2018/render_combined_module.py",
+      "sha256": "5a324a9cdbb69fa54d0a4a9b0d5d8889af32af1976490109aed4a78343b3f17e"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/render_cytoscape.py",
+      "destination": "experiments/arabidopsis_nitrogen_2018/render_cytoscape.py",
+      "sha256": "b77622bd26fc56338cb8cd24b62e6600e597fcfd557216cd8570518cb9d88662"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/render_nitrogen_modules.py",
+      "destination": "experiments/arabidopsis_nitrogen_2018/render_nitrogen_modules.py",
+      "sha256": "80e080bc16172f956a43efed73d079a44ff9ef15971908fdc57225ad1acd755a"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/run.sbatch",
+      "destination": "experiments/arabidopsis_nitrogen_2018/run.sbatch",
+      "sha256": "eda4965296dba218d15d03f4d111d103ccc8a440314a7cfcf5ad89a62e4b401a"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/submit.sh",
+      "destination": "experiments/arabidopsis_nitrogen_2018/submit.sh",
+      "sha256": "a3d4a0afa69bc9d2a978ce53d06dbc70e4fe6a1f2ff8b76eac66d5827d511955"
+    },
+    {
+      "source": "CORGI/experiments/arabidopsis_nitrogen_2018/submit_combine.sh",
+      "destination": "experiments/arabidopsis_nitrogen_2018/submit_combine.sh",
+      "sha256": "f0dcf4c64407949b97b42eae57f4b49a2e6544b906a794a4d7ab1acf83362775"
+    },
+    {
+      "source": "data/COVID19_data/COVID_DE_expression.csv",
+      "destination": "data/COVID19_data/COVID_DE_expression.csv",
+      "sha256": "78816ee0ead226a22be1130300a7617b98afcb4bf7be6a127f1c2c0150dafe7b"
+    },
+    {
+      "source": "data/COVID19_data/DEG.csv",
+      "destination": "data/COVID19_data/DEG.csv",
+      "sha256": "605e9a614f68daae44284e153e6fc81437b2cc8337b8b7f59fbdf15f248865ca"
+    },
+    {
+      "source": "data/COVID19_data/Supp1_mmc2.xlsx",
+      "destination": "data/COVID19_data/Supp1_mmc2.xlsx",
+      "sha256": "6e623948c8bb236a072a197ef474d393f5ef6318b5c1a13c651d4e954c4780d5"
+    },
+    {
+      "source": "data/Corruzi_2018_raw_counts_DEG/RootRawCounts.txt",
+      "destination": "data/Corruzi_2018_raw_counts_DEG/RootRawCounts.txt",
+      "sha256": "5e7ded662eb64faf6b5a4c6cce0b3a98723daf44959c104c24103939b0794c5f"
+    },
+    {
+      "source": "data/Corruzi_2018_raw_counts_DEG/ShootRawCounts.txt",
+      "destination": "data/Corruzi_2018_raw_counts_DEG/ShootRawCounts.txt",
+      "sha256": "55bed702d2de2605d8f5c61a5b649e0d2fc4c04534ff790234e5be348620363a"
+    },
+    {
+      "source": "data/Corruzi_2018_raw_counts_DEG/pnas.1721487115.sd01.xlsx",
+      "destination": "data/Corruzi_2018_raw_counts_DEG/pnas.1721487115.sd01.xlsx",
+      "sha256": "f7760066f754e28b02f87de3b75626433b3b4fa407966b78e4e166161f34d6b6"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/FROZEN_ALL.json",
+      "destination": "results/benchmarks/filtered_raw_acat/FROZEN_ALL.json",
+      "sha256": "a9d84695e90dd3951c8c6d47257f36fab64bb6413e49123b5b96335cebd94337"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/comparison.csv",
+      "destination": "results/benchmarks/filtered_raw_acat/comparison.csv",
+      "sha256": "65a3c5d56445a1923534e6c62d597d82e7c568cc65f7817c873aed459ade42b3"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/edge_changes.csv",
+      "destination": "results/benchmarks/filtered_raw_acat/edge_changes.csv",
+      "sha256": "96b8caefaaf35bfceb7804677a94a60eba91f4a92c871892f4110ea53ae7a7e9"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/evaluation.json",
+      "destination": "results/benchmarks/filtered_raw_acat/evaluation.json",
+      "sha256": "0872f6ecde0faedc83ae778d166542f527048988c4f4ebbf3d06bf093cb6703b"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/fixed_reference_rank_sums.csv",
+      "destination": "results/benchmarks/filtered_raw_acat/fixed_reference_rank_sums.csv",
+      "sha256": "19346d15e9f0b8517ec36f1f54d6ead0dfe4244b3b4bfffcc8727693e5a3c0ba"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/fixed_reference_ranks.csv",
+      "destination": "results/benchmarks/filtered_raw_acat/fixed_reference_ranks.csv",
+      "sha256": "487ebc5880e2a1ffd85210b70dcd450deef4d5f2501878a88f67bbab2f79eb5e"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/original_individuals_rank_sums.csv",
+      "destination": "results/benchmarks/filtered_raw_acat/original_individuals_rank_sums.csv",
+      "sha256": "91cc2a35f42f18c84dcaf81db25c0a74d2ae58a87a0df96995cee5f36955a7f9"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/original_individuals_ranks.csv",
+      "destination": "results/benchmarks/filtered_raw_acat/original_individuals_ranks.csv",
+      "sha256": "10c5271ff972c7a4607300795390d5c7b81ce35d246d224b45a9a24c70dba327"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/primary_rank_sums.csv",
+      "destination": "results/benchmarks/filtered_raw_acat/primary_rank_sums.csv",
+      "sha256": "ccb9aa9079b1ef7ee29fdeef7a5c0a5f3d386517d92d6ad4f5a1bca4736cfa56"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/primary_ranks.csv",
+      "destination": "results/benchmarks/filtered_raw_acat/primary_ranks.csv",
+      "sha256": "9a549653c86c794011f3127124813652d3985f0eb5aee0dbfe1242b50fc7e80d"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/protocol.json",
+      "destination": "results/benchmarks/filtered_raw_acat/protocol.json",
+      "sha256": "7e622f505d970257a93591c1de0195af13cd124821e03c488f2c6b1827820801"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream4_mf100_1/filtered.members.txt",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream4_mf100_1/filtered.members.txt",
+      "sha256": "cdf6d39a9089689c5c3e650b4137a68280b123ee08a19535cc3994adbed6b992"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream4_mf100_1/frozen.json",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream4_mf100_1/frozen.json",
+      "sha256": "bfe48aa541fc7fab31cf47ed19c87ba517f6cbc269481ed4bb703a3b14b27b2f"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream4_mf100_1/original.members.txt",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream4_mf100_1/original.members.txt",
+      "sha256": "09ea127eeb9a1d7b5d9178003a364445898caf446a10fe539b8b116eca5e744a"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream4_mf100_2/filtered.members.txt",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream4_mf100_2/filtered.members.txt",
+      "sha256": "cdf6d39a9089689c5c3e650b4137a68280b123ee08a19535cc3994adbed6b992"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream4_mf100_2/frozen.json",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream4_mf100_2/frozen.json",
+      "sha256": "6ccff69abeddaaadfcf8cfcbd1578ccab7ace648b0241153a225f446c6feb4ca"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream4_mf100_2/original.members.txt",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream4_mf100_2/original.members.txt",
+      "sha256": "09ea127eeb9a1d7b5d9178003a364445898caf446a10fe539b8b116eca5e744a"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream4_mf100_3/filtered.members.txt",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream4_mf100_3/filtered.members.txt",
+      "sha256": "cdf6d39a9089689c5c3e650b4137a68280b123ee08a19535cc3994adbed6b992"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream4_mf100_3/frozen.json",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream4_mf100_3/frozen.json",
+      "sha256": "186c3bcbe5d61eaa4b1d8cee2180cff8b23c4ea7bfdbebb2be6d08299eaa58ae"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream4_mf100_3/original.members.txt",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream4_mf100_3/original.members.txt",
+      "sha256": "09ea127eeb9a1d7b5d9178003a364445898caf446a10fe539b8b116eca5e744a"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream4_mf100_4/filtered.members.txt",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream4_mf100_4/filtered.members.txt",
+      "sha256": "cdf6d39a9089689c5c3e650b4137a68280b123ee08a19535cc3994adbed6b992"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream4_mf100_4/frozen.json",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream4_mf100_4/frozen.json",
+      "sha256": "817f13e9f29322c958e12756958660c38c6710b07cfdbc58df5ecf97fd35f96f"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream4_mf100_4/original.members.txt",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream4_mf100_4/original.members.txt",
+      "sha256": "09ea127eeb9a1d7b5d9178003a364445898caf446a10fe539b8b116eca5e744a"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream4_mf100_5/filtered.members.txt",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream4_mf100_5/filtered.members.txt",
+      "sha256": "cdf6d39a9089689c5c3e650b4137a68280b123ee08a19535cc3994adbed6b992"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream4_mf100_5/frozen.json",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream4_mf100_5/frozen.json",
+      "sha256": "f47fca74f0e1bc3ede257993a03a4cc584d77039c8564b5d6b2e73ad3fb27f22"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream4_mf100_5/original.members.txt",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream4_mf100_5/original.members.txt",
+      "sha256": "09ea127eeb9a1d7b5d9178003a364445898caf446a10fe539b8b116eca5e744a"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream4_ts10_1/filtered.members.txt",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream4_ts10_1/filtered.members.txt",
+      "sha256": "05edced5b1e147fd11544e2e1591478e51e150b3b7a74eca9e914841e33951b0"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream4_ts10_1/frozen.json",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream4_ts10_1/frozen.json",
+      "sha256": "307b74b78c791ff8acebc96d464b31737ba925eec638ed97d2d1c85d185fb7d6"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream4_ts10_1/original.members.txt",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream4_ts10_1/original.members.txt",
+      "sha256": "d54c4376a8a2eb352e9c725d949d73757eed4705619120d33a24e285372a9353"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream4_ts10_2/filtered.members.txt",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream4_ts10_2/filtered.members.txt",
+      "sha256": "05edced5b1e147fd11544e2e1591478e51e150b3b7a74eca9e914841e33951b0"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream4_ts10_2/frozen.json",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream4_ts10_2/frozen.json",
+      "sha256": "b5531eccd5aed0a94a50b75339fbdc203a132e97c17384e437dfa61b1ddc1441"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream4_ts10_2/original.members.txt",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream4_ts10_2/original.members.txt",
+      "sha256": "d54c4376a8a2eb352e9c725d949d73757eed4705619120d33a24e285372a9353"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream4_ts10_3/filtered.members.txt",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream4_ts10_3/filtered.members.txt",
+      "sha256": "20ad8cea01344f4d4135fb5324d732dc9f6346ad4a7d9ae6c94c1f457a9bf0f5"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream4_ts10_3/frozen.json",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream4_ts10_3/frozen.json",
+      "sha256": "29e8215596d231709a31b34e120ce92a8de7c28248ad846bc009c8917b097b5d"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream4_ts10_3/original.members.txt",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream4_ts10_3/original.members.txt",
+      "sha256": "fbb76120c40ec147ea9b1ef2e9f47a0c03fa6348e1d043faca0739714d730561"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream4_ts10_4/filtered.members.txt",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream4_ts10_4/filtered.members.txt",
+      "sha256": "20ad8cea01344f4d4135fb5324d732dc9f6346ad4a7d9ae6c94c1f457a9bf0f5"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream4_ts10_4/frozen.json",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream4_ts10_4/frozen.json",
+      "sha256": "95207d2dbf8e155107aa2f52033a2a1d055643f44b416751bae68280a79e53ea"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream4_ts10_4/original.members.txt",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream4_ts10_4/original.members.txt",
+      "sha256": "fbb76120c40ec147ea9b1ef2e9f47a0c03fa6348e1d043faca0739714d730561"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream4_ts10_5/filtered.members.txt",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream4_ts10_5/filtered.members.txt",
+      "sha256": "05edced5b1e147fd11544e2e1591478e51e150b3b7a74eca9e914841e33951b0"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream4_ts10_5/frozen.json",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream4_ts10_5/frozen.json",
+      "sha256": "be0a991f1f8c59e615c3532ba96b9254a6799eac904c9e8c17cff3198e919858"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream4_ts10_5/original.members.txt",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream4_ts10_5/original.members.txt",
+      "sha256": "d54c4376a8a2eb352e9c725d949d73757eed4705619120d33a24e285372a9353"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream5_net1_insilico/filtered.members.txt",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream5_net1_insilico/filtered.members.txt",
+      "sha256": "6ebd1ae1eb45d0b04e2a18f3050f78c79382aeb64072716d539696a55fb909d7"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream5_net1_insilico/frozen.json",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream5_net1_insilico/frozen.json",
+      "sha256": "e3e97ba9046e39d13628a8c4541e344bb7134fd9bdbcde6e2dd78b4a78b3d197"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream5_net1_insilico/original.members.txt",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream5_net1_insilico/original.members.txt",
+      "sha256": "9f5bf3d9e5eb3c768ca3c37f66a794b76cc9e4a40a91ee32c830f038e553f91a"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream5_net3_ecoli/filtered.members.txt",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream5_net3_ecoli/filtered.members.txt",
+      "sha256": "98bf76a7a07120893b5ecd9ae188d12d739dc063dee2f7ea1a172ed7e32fa9c7"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream5_net3_ecoli/frozen.json",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream5_net3_ecoli/frozen.json",
+      "sha256": "d1545ea95213129bca338ecefaa45024c3469f01e49984503359f848a803c4ee"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream5_net3_ecoli/original.members.txt",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream5_net3_ecoli/original.members.txt",
+      "sha256": "1f87ea59715cffb9deef452ee3c34c39f29a282e629c77f0ad72928ef5564e1d"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream5_net4_yeast/filtered.members.txt",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream5_net4_yeast/filtered.members.txt",
+      "sha256": "dbbe928ccabeab1e7ae110557795647a248bf0bc422ec4ad4fcacbaba74526d5"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream5_net4_yeast/frozen.json",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream5_net4_yeast/frozen.json",
+      "sha256": "6c3480d4c310f6db3a4cbea240a8aca8e433add34401279005de7164c93dd6d5"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/records/dream5_net4_yeast/original.members.txt",
+      "destination": "results/benchmarks/filtered_raw_acat/records/dream5_net4_yeast/original.members.txt",
+      "sha256": "2e2f73852bc89189942cf7ca3fcc78ec5c3c21b74a01e1e12c6ca7be60fe31a5"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/results.csv",
+      "destination": "results/benchmarks/filtered_raw_acat/results.csv",
+      "sha256": "af01ea8289468744ec5129654b81754b26b7ad6fb70f8da69546ef70c5e5b7f8"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/validation.json",
+      "destination": "results/benchmarks/filtered_raw_acat/validation.json",
+      "sha256": "6539d43411f56d4cb03e0bee883ad399e154d4bfaa6541ce9e0a975e51850538"
+    },
+    {
+      "source": "CORGI/experiments/filtered_acat_2026-12/TABLES.md",
+      "destination": "results/benchmarks/filtered_raw_acat/TABLES.md",
+      "sha256": "302ddb250e6574bd5a94b292c02ff10aeaaadb277d9780d3b8ad737aa3cbec0f"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/FROZEN_ALL.json",
+      "destination": "results/benchmarks/filtered_gcn_acat/FROZEN_ALL.json",
+      "sha256": "51764282bf7facc1c6cf1df5b4997a152f9b247fdaf79b46af3853958c3e2d12"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/comparison.csv",
+      "destination": "results/benchmarks/filtered_gcn_acat/comparison.csv",
+      "sha256": "938f013c9e38f698fd775e648c775acbdfcd77dd9fdce98213a51474c934d1b1"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/edge_changes.csv",
+      "destination": "results/benchmarks/filtered_gcn_acat/edge_changes.csv",
+      "sha256": "1ee4e5fed3363831fd706fd54aaf7260767798c7b1aea6b46e690bff22f71e97"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/evaluation.json",
+      "destination": "results/benchmarks/filtered_gcn_acat/evaluation.json",
+      "sha256": "b811665b3726f6964c51cf9a3c67c5fe32efacbbbce14bcb88630f9cbee16d55"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/fixed_reference_rank_sums.csv",
+      "destination": "results/benchmarks/filtered_gcn_acat/fixed_reference_rank_sums.csv",
+      "sha256": "4e7f248d8270d8ad61da2082468b85a74a2ebbf4d52384bc7e2d4d72c267b956"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/fixed_reference_ranks.csv",
+      "destination": "results/benchmarks/filtered_gcn_acat/fixed_reference_ranks.csv",
+      "sha256": "88d83fba925d798a27e05b90c2eecaf6aee33301224fbb531694129ad0a4de53"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/protocol.json",
+      "destination": "results/benchmarks/filtered_gcn_acat/protocol.json",
+      "sha256": "51ccf018e6a7cf25316e7da38cf168c5ccd84da67dfbafdcd79083d5e795fa85"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/rank_sums.csv",
+      "destination": "results/benchmarks/filtered_gcn_acat/rank_sums.csv",
+      "sha256": "4f20498306ed2a8e38aa525434cb13742a2528a5a7f1f8d50dc329c6f0ee7d72"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/ranks.csv",
+      "destination": "results/benchmarks/filtered_gcn_acat/ranks.csv",
+      "sha256": "7253e309a16c6de4ba80e496a2e5b6e1bff1cf339b23b7f2b36d90f15c0e8843"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/records/dream4_mf100_1/frozen.json",
+      "destination": "results/benchmarks/filtered_gcn_acat/records/dream4_mf100_1/frozen.json",
+      "sha256": "15d2478e1cd723fbf8c32f4d4c199cce187910323b05b90088abd6df0a02e450"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/records/dream4_mf100_1/members.txt",
+      "destination": "results/benchmarks/filtered_gcn_acat/records/dream4_mf100_1/members.txt",
+      "sha256": "cdf6d39a9089689c5c3e650b4137a68280b123ee08a19535cc3994adbed6b992"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/records/dream4_mf100_2/frozen.json",
+      "destination": "results/benchmarks/filtered_gcn_acat/records/dream4_mf100_2/frozen.json",
+      "sha256": "5b31606da0e6243ed34212fde07c2be6b88b52b4dec8685031206bcb19e9326c"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/records/dream4_mf100_2/members.txt",
+      "destination": "results/benchmarks/filtered_gcn_acat/records/dream4_mf100_2/members.txt",
+      "sha256": "cdf6d39a9089689c5c3e650b4137a68280b123ee08a19535cc3994adbed6b992"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/records/dream4_mf100_3/frozen.json",
+      "destination": "results/benchmarks/filtered_gcn_acat/records/dream4_mf100_3/frozen.json",
+      "sha256": "02c6dc6822a0b80f7ef5758f76439fc36741c4ba2ba6174ae4e5634fabc2bee6"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/records/dream4_mf100_3/members.txt",
+      "destination": "results/benchmarks/filtered_gcn_acat/records/dream4_mf100_3/members.txt",
+      "sha256": "cdf6d39a9089689c5c3e650b4137a68280b123ee08a19535cc3994adbed6b992"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/records/dream4_mf100_4/frozen.json",
+      "destination": "results/benchmarks/filtered_gcn_acat/records/dream4_mf100_4/frozen.json",
+      "sha256": "cb387169fc8d56d23120fcce81f1737b9cd0eb55d27f8ee5d7d15aa03f46fcb1"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/records/dream4_mf100_4/members.txt",
+      "destination": "results/benchmarks/filtered_gcn_acat/records/dream4_mf100_4/members.txt",
+      "sha256": "cdf6d39a9089689c5c3e650b4137a68280b123ee08a19535cc3994adbed6b992"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/records/dream4_mf100_5/frozen.json",
+      "destination": "results/benchmarks/filtered_gcn_acat/records/dream4_mf100_5/frozen.json",
+      "sha256": "7c51851c721dc367e5f1d4077f8ed96e76512831479e3945fd69b195f6db2ce1"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/records/dream4_mf100_5/members.txt",
+      "destination": "results/benchmarks/filtered_gcn_acat/records/dream4_mf100_5/members.txt",
+      "sha256": "cdf6d39a9089689c5c3e650b4137a68280b123ee08a19535cc3994adbed6b992"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/records/dream4_ts10_1/frozen.json",
+      "destination": "results/benchmarks/filtered_gcn_acat/records/dream4_ts10_1/frozen.json",
+      "sha256": "d4dd331b201350a4ed856ad78205e88a66abcd18377b3f68ced075730461715e"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/records/dream4_ts10_1/members.txt",
+      "destination": "results/benchmarks/filtered_gcn_acat/records/dream4_ts10_1/members.txt",
+      "sha256": "05edced5b1e147fd11544e2e1591478e51e150b3b7a74eca9e914841e33951b0"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/records/dream4_ts10_2/frozen.json",
+      "destination": "results/benchmarks/filtered_gcn_acat/records/dream4_ts10_2/frozen.json",
+      "sha256": "274e1b261fbd115d08fda6a71ceab244162a95a097af9c50f91d801fb202083b"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/records/dream4_ts10_2/members.txt",
+      "destination": "results/benchmarks/filtered_gcn_acat/records/dream4_ts10_2/members.txt",
+      "sha256": "05edced5b1e147fd11544e2e1591478e51e150b3b7a74eca9e914841e33951b0"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/records/dream4_ts10_3/frozen.json",
+      "destination": "results/benchmarks/filtered_gcn_acat/records/dream4_ts10_3/frozen.json",
+      "sha256": "4f08e4c12c463d8ecec562a38cf00c1772d1d1f1519f34597f87485366583f90"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/records/dream4_ts10_3/members.txt",
+      "destination": "results/benchmarks/filtered_gcn_acat/records/dream4_ts10_3/members.txt",
+      "sha256": "20ad8cea01344f4d4135fb5324d732dc9f6346ad4a7d9ae6c94c1f457a9bf0f5"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/records/dream4_ts10_4/frozen.json",
+      "destination": "results/benchmarks/filtered_gcn_acat/records/dream4_ts10_4/frozen.json",
+      "sha256": "bf7ccde8c97f9f7716beaeafb2eb9d741aee07b5028a399f91c4e487b5526dbc"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/records/dream4_ts10_4/members.txt",
+      "destination": "results/benchmarks/filtered_gcn_acat/records/dream4_ts10_4/members.txt",
+      "sha256": "20ad8cea01344f4d4135fb5324d732dc9f6346ad4a7d9ae6c94c1f457a9bf0f5"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/records/dream4_ts10_5/frozen.json",
+      "destination": "results/benchmarks/filtered_gcn_acat/records/dream4_ts10_5/frozen.json",
+      "sha256": "0dc1a7831b107b5a0257b3b15935e736684b23b8738bc735107289b4ac08a6e4"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/records/dream4_ts10_5/members.txt",
+      "destination": "results/benchmarks/filtered_gcn_acat/records/dream4_ts10_5/members.txt",
+      "sha256": "05edced5b1e147fd11544e2e1591478e51e150b3b7a74eca9e914841e33951b0"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/records/dream5_net1_insilico/frozen.json",
+      "destination": "results/benchmarks/filtered_gcn_acat/records/dream5_net1_insilico/frozen.json",
+      "sha256": "d51caf13a0de826f68e2c212b8a9462f4fd67a3ff270daa42d109293537fd19e"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/records/dream5_net1_insilico/members.txt",
+      "destination": "results/benchmarks/filtered_gcn_acat/records/dream5_net1_insilico/members.txt",
+      "sha256": "6ebd1ae1eb45d0b04e2a18f3050f78c79382aeb64072716d539696a55fb909d7"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/records/dream5_net3_ecoli/frozen.json",
+      "destination": "results/benchmarks/filtered_gcn_acat/records/dream5_net3_ecoli/frozen.json",
+      "sha256": "049e6084f8d2bec629acc898db2f2b1d9a531c5b1a1aef0eb3c18edd676c5a0d"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/records/dream5_net3_ecoli/members.txt",
+      "destination": "results/benchmarks/filtered_gcn_acat/records/dream5_net3_ecoli/members.txt",
+      "sha256": "98bf76a7a07120893b5ecd9ae188d12d739dc063dee2f7ea1a172ed7e32fa9c7"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/records/dream5_net4_yeast/frozen.json",
+      "destination": "results/benchmarks/filtered_gcn_acat/records/dream5_net4_yeast/frozen.json",
+      "sha256": "c26b2a0b16b03379cde60f74b55b5c5c071d60bd50d62113c6ffef218df1453d"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/records/dream5_net4_yeast/members.txt",
+      "destination": "results/benchmarks/filtered_gcn_acat/records/dream5_net4_yeast/members.txt",
+      "sha256": "dbbe928ccabeab1e7ae110557795647a248bf0bc422ec4ad4fcacbaba74526d5"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/results.csv",
+      "destination": "results/benchmarks/filtered_gcn_acat/results.csv",
+      "sha256": "15af6f9cd0bc99d8855d20a2b40b47cc7fd6aae57711ce83919fb0637755bc94"
+    },
+    {
+      "source": "CORGI/experiments/filtered_gcn_acat_2026-12/TABLES.md",
+      "destination": "results/benchmarks/filtered_gcn_acat/TABLES.md",
+      "sha256": "86ed40daec3558c7d5f449a92b7b274eac0f2c3d885d404350ced337818b7cef"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/FROZEN_ALL.json",
+      "destination": "results/benchmarks/family_weighted_acat/FROZEN_ALL.json",
+      "sha256": "6ea0ea7cb5707b287bbd6a23ebde4098fc5af5c4e59d491215a85b1c9746373f"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/comparison.csv",
+      "destination": "results/benchmarks/family_weighted_acat/comparison.csv",
+      "sha256": "e3a225d01ce1ebe831e0963ce2c97cef8f07d4891bc5aa5870aa4740b4bd2fb1"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/edge_changes.csv",
+      "destination": "results/benchmarks/family_weighted_acat/edge_changes.csv",
+      "sha256": "9434a23f1c058a3084ae7a3ab05e445f1e727dbb5faaa8049a2449ebe625c209"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/evaluation.json",
+      "destination": "results/benchmarks/family_weighted_acat/evaluation.json",
+      "sha256": "c07344f51efd42008187375ec4d5bebbbea7b26bc58caf0fa783367a73888ac2"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/families.json",
+      "destination": "results/benchmarks/family_weighted_acat/families.json",
+      "sha256": "392aff4dfbaddef6a296b418a803638fcfa53434244f11f7b9051a69b1ac2214"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/fixed_reference_rank_sums.csv",
+      "destination": "results/benchmarks/family_weighted_acat/fixed_reference_rank_sums.csv",
+      "sha256": "d2cb3fc56a1c05d77cc3863e36eac4c3e98eb493c1d3242dcdc511676d32d17b"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/fixed_reference_ranks.csv",
+      "destination": "results/benchmarks/family_weighted_acat/fixed_reference_ranks.csv",
+      "sha256": "5ddf5358dd35a0bf2e5c8e88d993b179dad75a15cd6c46ea588ef69a911bf597"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/protocol.json",
+      "destination": "results/benchmarks/family_weighted_acat/protocol.json",
+      "sha256": "dda82198b1ede4d4463b4c3e2f15207b984152e78a66f173d813642d2d5fa442"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/rank_sums.csv",
+      "destination": "results/benchmarks/family_weighted_acat/rank_sums.csv",
+      "sha256": "175a7ba9c1e14585726e79320288b8f6c418a6a23e9858f3f9e73e523c7ccfa6"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/ranks.csv",
+      "destination": "results/benchmarks/family_weighted_acat/ranks.csv",
+      "sha256": "1376e5d73342b4bc96101b024251badcda622f0d619d77c2a8889e3988d97fa2"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/records/dream4_mf100_1/frozen.json",
+      "destination": "results/benchmarks/family_weighted_acat/records/dream4_mf100_1/frozen.json",
+      "sha256": "716c453a4cbc2023a070b395cd03fa1df1e8950ff72dad8e10be152602b375eb"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/records/dream4_mf100_1/members.csv",
+      "destination": "results/benchmarks/family_weighted_acat/records/dream4_mf100_1/members.csv",
+      "sha256": "fd55954fc9c7186a13338bc4642c9aa64c75d1e574451621e4ae072d4f4928e9"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/records/dream4_mf100_2/frozen.json",
+      "destination": "results/benchmarks/family_weighted_acat/records/dream4_mf100_2/frozen.json",
+      "sha256": "2a1748e8698f74cfdabbb5851ed9d2a6503593919167ccc8397162b652936af6"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/records/dream4_mf100_2/members.csv",
+      "destination": "results/benchmarks/family_weighted_acat/records/dream4_mf100_2/members.csv",
+      "sha256": "fd55954fc9c7186a13338bc4642c9aa64c75d1e574451621e4ae072d4f4928e9"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/records/dream4_mf100_3/frozen.json",
+      "destination": "results/benchmarks/family_weighted_acat/records/dream4_mf100_3/frozen.json",
+      "sha256": "4bfa4dbf2a1e0ea550ccf06a322cc973c0c7bff4b7ec3ef84de6033200c1e150"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/records/dream4_mf100_3/members.csv",
+      "destination": "results/benchmarks/family_weighted_acat/records/dream4_mf100_3/members.csv",
+      "sha256": "fd55954fc9c7186a13338bc4642c9aa64c75d1e574451621e4ae072d4f4928e9"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/records/dream4_mf100_4/frozen.json",
+      "destination": "results/benchmarks/family_weighted_acat/records/dream4_mf100_4/frozen.json",
+      "sha256": "5e27e2761b7a5a013749bee664c5150200b492779c0ef6d25761c747ebbe18a3"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/records/dream4_mf100_4/members.csv",
+      "destination": "results/benchmarks/family_weighted_acat/records/dream4_mf100_4/members.csv",
+      "sha256": "fd55954fc9c7186a13338bc4642c9aa64c75d1e574451621e4ae072d4f4928e9"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/records/dream4_mf100_5/frozen.json",
+      "destination": "results/benchmarks/family_weighted_acat/records/dream4_mf100_5/frozen.json",
+      "sha256": "758d9a2a4fc82a19c1f1deb90df72b302fca280db9a7eff635f094571415d963"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/records/dream4_mf100_5/members.csv",
+      "destination": "results/benchmarks/family_weighted_acat/records/dream4_mf100_5/members.csv",
+      "sha256": "fd55954fc9c7186a13338bc4642c9aa64c75d1e574451621e4ae072d4f4928e9"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/records/dream4_ts10_1/frozen.json",
+      "destination": "results/benchmarks/family_weighted_acat/records/dream4_ts10_1/frozen.json",
+      "sha256": "57e421a52241a4274f4d04816828104727c44fddde48325f78887873e15f30c7"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/records/dream4_ts10_1/members.csv",
+      "destination": "results/benchmarks/family_weighted_acat/records/dream4_ts10_1/members.csv",
+      "sha256": "bb9e025793cd8dd30ad8a16945fca681e2f0bd861d562fd8ff8781da504c6ad1"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/records/dream4_ts10_2/frozen.json",
+      "destination": "results/benchmarks/family_weighted_acat/records/dream4_ts10_2/frozen.json",
+      "sha256": "a25a844e4b3b0c0955931c060c38dfa415b123b0de018a825b75b4c2a66b5b6a"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/records/dream4_ts10_2/members.csv",
+      "destination": "results/benchmarks/family_weighted_acat/records/dream4_ts10_2/members.csv",
+      "sha256": "bb9e025793cd8dd30ad8a16945fca681e2f0bd861d562fd8ff8781da504c6ad1"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/records/dream4_ts10_3/frozen.json",
+      "destination": "results/benchmarks/family_weighted_acat/records/dream4_ts10_3/frozen.json",
+      "sha256": "11cfe25046a7be38c3907dedf859edb8784e4a5058c6e5030e37fdf44a40fe39"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/records/dream4_ts10_3/members.csv",
+      "destination": "results/benchmarks/family_weighted_acat/records/dream4_ts10_3/members.csv",
+      "sha256": "ee68bec140c071f181e852aa906542d7aa5b5de4e7352e53147eea88a5c4dac6"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/records/dream4_ts10_4/frozen.json",
+      "destination": "results/benchmarks/family_weighted_acat/records/dream4_ts10_4/frozen.json",
+      "sha256": "3c046c6c6876fcd04c21a325b72a5e9d61d80868ade67e63469ceeea8b5c4376"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/records/dream4_ts10_4/members.csv",
+      "destination": "results/benchmarks/family_weighted_acat/records/dream4_ts10_4/members.csv",
+      "sha256": "ee68bec140c071f181e852aa906542d7aa5b5de4e7352e53147eea88a5c4dac6"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/records/dream4_ts10_5/frozen.json",
+      "destination": "results/benchmarks/family_weighted_acat/records/dream4_ts10_5/frozen.json",
+      "sha256": "d1dab0ff3ae224fbb3a2c5a36ceaaf160ecf9781f738e05ef2ade6d5a532e03d"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/records/dream4_ts10_5/members.csv",
+      "destination": "results/benchmarks/family_weighted_acat/records/dream4_ts10_5/members.csv",
+      "sha256": "bb9e025793cd8dd30ad8a16945fca681e2f0bd861d562fd8ff8781da504c6ad1"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/records/dream5_net1_insilico/frozen.json",
+      "destination": "results/benchmarks/family_weighted_acat/records/dream5_net1_insilico/frozen.json",
+      "sha256": "09a1505206709c6ecdb7b638dbe0ea379f18fda8ff3a5dbd96cbb2e39f175048"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/records/dream5_net1_insilico/members.csv",
+      "destination": "results/benchmarks/family_weighted_acat/records/dream5_net1_insilico/members.csv",
+      "sha256": "4bbc9202748a5fa318beceabfd0f3f54bfd5b7b27f83aa977f2b870700a1ba3d"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/records/dream5_net3_ecoli/frozen.json",
+      "destination": "results/benchmarks/family_weighted_acat/records/dream5_net3_ecoli/frozen.json",
+      "sha256": "684e2f116d0dfd6bc1eb57b95eb0689b009e4455972e16a9ad4c1527f1eb1ef2"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/records/dream5_net3_ecoli/members.csv",
+      "destination": "results/benchmarks/family_weighted_acat/records/dream5_net3_ecoli/members.csv",
+      "sha256": "6fd2ee22e973e7d0c8272467438f6e595e1570be6596294daef92c533650fea5"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/records/dream5_net4_yeast/frozen.json",
+      "destination": "results/benchmarks/family_weighted_acat/records/dream5_net4_yeast/frozen.json",
+      "sha256": "b895df0029de99c2b5c1d874b4999b85b75890fe0ef5e3c3ae1deed3b59b6c09"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/records/dream5_net4_yeast/members.csv",
+      "destination": "results/benchmarks/family_weighted_acat/records/dream5_net4_yeast/members.csv",
+      "sha256": "c8e4ecc937591da79690e34ec25ee798f896a5be575a5b487a4b05e639c7102d"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/results.csv",
+      "destination": "results/benchmarks/family_weighted_acat/results.csv",
+      "sha256": "9bb823e3e09a5adb344aa81a4d6bf69e99fcfe1ee2a8c97ac93dead5edfbd99a"
+    },
+    {
+      "source": "CORGI/experiments/family_acat_2026-12/TABLES.md",
+      "destination": "results/benchmarks/family_weighted_acat/TABLES.md",
+      "sha256": "14eb9372afaabb48e45c6989e2a53bd970ab2ebe26ea39a8e72cb3b38b1e76fe"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "corgi-grn"
+version = "0.1.0"
+description = "CORGI: Cauchy-cOmbined Relational Graph Inference of gene regulatory networks"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Nirwan Tandukar", email = "tandukar.nirwan@gmail.com" }]
+keywords = ["gene regulatory network", "graph neural network", "bioinformatics"]
+
+dependencies = [
+    "numpy>=1.23",
+    "scipy>=1.9",
+    "pandas>=1.5",
+    "scikit-learn>=1.2",
+    "joblib>=1.2",
+    "torch>=2.0",
+    "torch-geometric>=2.4",
+    "pyyaml>=6.0",
+    "portia-grn>=0.0.21",     # PORTIA; numpy/scipy/scikit-learn only
+]
+
+[project.optional-dependencies]
+# Python-runtime algorithms that can share CORGI's interpreter.
+#
+# arboreto is deliberately NOT here. It requires dask+distributed and calls
+# LocalCluster(diagnostics_port=...), removed from modern distributed; pinning
+# back to dask 2023 pulls numpy<2 (numpy.compat), which conflicts with the
+# numpy 2.x torch needs. GENIE3/GRNBOOST2 are implemented natively on
+# scikit-learn instead - same algorithm, no dependency conflict.
+inference = ["inferelator>=0.6", "xgboost>=1.6"]   # INFERELATOR; GRNBOOST2 as in GENECI
+dev = ["pytest>=7.0", "pytest-cov", "build"]
+analysis = ["openpyxl>=3.0.10", "matplotlib>=3.6", "networkx>=2.8", "requests>=2.28"]
+
+[project.urls]
+Homepage = "https://github.com/nirwan1265/CORGI"
+Repository = "https://github.com/nirwan1265/CORGI"
+Issues = "https://github.com/nirwan1265/CORGI/issues"
+
+[project.scripts]
+corgi = "corgi.cli:main"
+multigcn = "corgi.cli:main"
+
+[tool.setuptools]
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md", "licenses/*"]
+
+[tool.setuptools.packages.find]
+include = ["corgi*"]
+
+[tool.setuptools.package-data]
+corgi = ["inference/scripts/**/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

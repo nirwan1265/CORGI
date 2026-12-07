@@ -1,0 +1,28 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+.DS_Store
+.Rhistory
+.venv/
+.env
+/logs/
+/jobs/
+/runs/
+/corgi_out/
+/corgi_output/
+**/artifacts/
+# Optional upstream sources are installed separately, not redistributed here.
+corgi/inference/scripts/r/MEOMI.R
+corgi/inference/scripts/r/MEOMI_src/
+corgi/inference/scripts/r/functions.R
+corgi/inference/scripts/python/NONLINEARODES.py
+# Manuscript and large archives do not belong in this package repository.
+/manuscript/
+/Paper/
+/main.tex
+/ref.bib
+lists.zip
