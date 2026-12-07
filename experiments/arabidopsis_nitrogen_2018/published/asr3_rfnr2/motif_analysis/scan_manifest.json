@@ -1,0 +1,62 @@
+{
+  "protocol_sha256": "2bde19664420207758da6dbb2daf2dc8c016b2e60f069ed61160e07e02b16952",
+  "python": "3.11.8",
+  "pymemesuite": "0.1.0-a4",
+  "motif": "ASR3",
+  "width": 9,
+  "scan_span_1based": [
+    10808397,
+    10811188
+  ],
+  "unique_basepairs": 2792,
+  "tests_per_background": 5568,
+  "primary_background": {
+    "A": 0.3206322393420914,
+    "C": 0.17936776065790855,
+    "G": 0.17936776065790855,
+    "T": 0.3206322393420914
+  },
+  "primary_criterion": "BH adjusted p<=0.05 across all unique candidate start/strand tests",
+  "sequence_crosscheck": "Independent Ensembl REST locus equals FTP chromosome extraction",
+  "scanner_boundary_check": "Append N sentinel to compensate pymemesuite final-window omission; assert every expected real start/strand is returned exactly once",
+  "strand_check": "Every candidate score and p-value reproduced on reverse-complement input after genomic coordinate conversion, for both backgrounds",
+  "caveat": "Archived ASR3 profile MA1733.2 removed from JASPAR2026; no assumption about the reason",
+  "files": {
+    "protocol.json": {
+      "bytes": 3519,
+      "sha256": "2bde19664420207758da6dbb2daf2dc8c016b2e60f069ed61160e07e02b16952"
+    },
+    "motif.json": {
+      "bytes": 827,
+      "sha256": "50c455461ae1ea94fd603691d317ce73489806e303a90ee1a1069962b65ef6c4"
+    },
+    "motif.meme": {
+      "bytes": 593,
+      "sha256": "b16bdc1386a18b9c0fd1f02a39b2ac92874013a1738929bf027b97a146a17940"
+    },
+    "chr1.fa.gz": {
+      "bytes": 9211107,
+      "sha256": "e89fd92115593134f98eb55ce29562c5d63c6a8a816e035f26b59336073688a5"
+    },
+    "locus_crosscheck.fa": {
+      "bytes": 2880,
+      "sha256": "41719ecca09ee686d84fa4cf4a1802f33b7190012d046fe80285061af96b97ad"
+    },
+    "aae14_annotation.json": {
+      "bytes": 9860,
+      "sha256": "61dddc57442ebc8a5a9696510b6287c5fa08c34a254510038017a701958dd78f"
+    },
+    "SAA1_peak.fa": {
+      "bytes": 287,
+      "sha256": "27b965af22b4e424a903127ed5e9fb6e34ff529381b444cb6a70a30f5aff453e"
+    },
+    "AT3G25510_peak.fa": {
+      "bytes": 439,
+      "sha256": "45d95d97acf2d81337ce6343ec647f58c6fb12f205cfc40ac02e558a947498b5"
+    },
+    "scan_motifs.py": {
+      "bytes": 8014,
+      "sha256": "f44f832cd5383d47366803559439c07736500524a75899091ce5b34b2889011c"
+    }
+  }
+}

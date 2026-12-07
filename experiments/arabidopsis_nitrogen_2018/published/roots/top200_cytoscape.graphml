@@ -1,0 +1,2467 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+  <key id="n0" for="node" attr.name="name" attr.type="string" />
+  <key id="n1" for="node" attr.name="gene_id" attr.type="string" />
+  <key id="n2" for="node" attr.name="symbol" attr.type="string" />
+  <key id="n3" for="node" attr.name="is_asr3_rfnr2" attr.type="boolean" />
+  <key id="e0" for="edge" attr.name="acat_rank" attr.type="int" />
+  <key id="e1" for="edge" attr.name="acat_rank_score" attr.type="double" />
+  <key id="e2" for="edge" attr.name="top10" attr.type="boolean" />
+  <key id="e3" for="edge" attr.name="interaction" attr.type="string" />
+  <graph id="roots_filtered_raw_acat_top200" edgedefault="directed">
+    <node id="AT1G03610">
+      <data key="n0">AT1G03610</data>
+      <data key="n1">AT1G03610</data>
+      <data key="n2">AT1G03610</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G04820">
+      <data key="n0">TUA4</data>
+      <data key="n1">AT1G04820</data>
+      <data key="n2">TUA4</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G04945">
+      <data key="n0">AT1G04945</data>
+      <data key="n1">AT1G04945</data>
+      <data key="n2">AT1G04945</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G08090">
+      <data key="n0">NRT2:1</data>
+      <data key="n1">AT1G08090</data>
+      <data key="n2">NRT2:1</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G08510">
+      <data key="n0">FATB</data>
+      <data key="n1">AT1G08510</data>
+      <data key="n2">FATB</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G10110">
+      <data key="n0">AT1G10110</data>
+      <data key="n1">AT1G10110</data>
+      <data key="n2">AT1G10110</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G10510">
+      <data key="n0">emb2004</data>
+      <data key="n1">AT1G10510</data>
+      <data key="n2">emb2004</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G13300">
+      <data key="n0">HRS1</data>
+      <data key="n1">AT1G13300</data>
+      <data key="n2">HRS1</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G14480">
+      <data key="n0">AT1G14480</data>
+      <data key="n1">AT1G14480</data>
+      <data key="n2">AT1G14480</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G15610">
+      <data key="n0">AT1G15610</data>
+      <data key="n1">AT1G15610</data>
+      <data key="n2">AT1G15610</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G15620">
+      <data key="n0">AT1G15620</data>
+      <data key="n1">AT1G15620</data>
+      <data key="n2">AT1G15620</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G16170">
+      <data key="n0">AT1G16170</data>
+      <data key="n1">AT1G16170</data>
+      <data key="n2">AT1G16170</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G17170">
+      <data key="n0">GSTU24</data>
+      <data key="n1">AT1G17170</data>
+      <data key="n2">GSTU24</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G18850">
+      <data key="n0">AT1G18850</data>
+      <data key="n1">AT1G18850</data>
+      <data key="n2">AT1G18850</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G21000">
+      <data key="n0">AT1G21000</data>
+      <data key="n1">AT1G21000</data>
+      <data key="n2">AT1G21000</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G22410">
+      <data key="n0">AT1G22410</data>
+      <data key="n1">AT1G22410</data>
+      <data key="n2">AT1G22410</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G24290">
+      <data key="n0">AT1G24290</data>
+      <data key="n1">AT1G24290</data>
+      <data key="n2">AT1G24290</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G25550">
+      <data key="n0">AT1G25550</data>
+      <data key="n1">AT1G25550</data>
+      <data key="n2">AT1G25550</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G26530">
+      <data key="n0">AT1G26530</data>
+      <data key="n1">AT1G26530</data>
+      <data key="n2">AT1G26530</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G27980">
+      <data key="n0">DPL1</data>
+      <data key="n1">AT1G27980</data>
+      <data key="n2">DPL1</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G28570">
+      <data key="n0">AT1G28570</data>
+      <data key="n1">AT1G28570</data>
+      <data key="n2">AT1G28570</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G29940">
+      <data key="n0">NRPA2</data>
+      <data key="n1">AT1G29940</data>
+      <data key="n2">NRPA2</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G30270">
+      <data key="n0">CIPK23</data>
+      <data key="n1">AT1G30270</data>
+      <data key="n2">CIPK23</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G30510">
+      <data key="n0">RFNR2</data>
+      <data key="n1">AT1G30510</data>
+      <data key="n2">RFNR2</data>
+      <data key="n3">true</data>
+    </node>
+    <node id="AT1G30720">
+      <data key="n0">AT1G30720</data>
+      <data key="n1">AT1G30720</data>
+      <data key="n2">AT1G30720</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G32510">
+      <data key="n0">NAC011</data>
+      <data key="n1">AT1G32510</data>
+      <data key="n2">NAC011</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G32920">
+      <data key="n0">AT1G32920</data>
+      <data key="n1">AT1G32920</data>
+      <data key="n2">AT1G32920</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G33055">
+      <data key="n0">AT1G33055</data>
+      <data key="n1">AT1G33055</data>
+      <data key="n2">AT1G33055</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G43710">
+      <data key="n0">EMB1075</data>
+      <data key="n1">AT1G43710</data>
+      <data key="n2">EMB1075</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G43765">
+      <data key="n0">AT1G43765</data>
+      <data key="n1">AT1G43765</data>
+      <data key="n2">AT1G43765</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G45015">
+      <data key="n0">AT1G45015</data>
+      <data key="n1">AT1G45015</data>
+      <data key="n2">AT1G45015</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G48920">
+      <data key="n0">NUC-L1</data>
+      <data key="n1">AT1G48920</data>
+      <data key="n2">NUC-L1</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G51680">
+      <data key="n0">4CL1</data>
+      <data key="n1">AT1G51680</data>
+      <data key="n2">4CL1</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G53542">
+      <data key="n0">AT1G53542</data>
+      <data key="n1">AT1G53542</data>
+      <data key="n2">AT1G53542</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G56230">
+      <data key="n0">AT1G56230</data>
+      <data key="n1">AT1G56230</data>
+      <data key="n2">AT1G56230</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G58320">
+      <data key="n0">AT1G58320</data>
+      <data key="n1">AT1G58320</data>
+      <data key="n2">AT1G58320</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G60640">
+      <data key="n0">AT1G60640</data>
+      <data key="n1">AT1G60640</data>
+      <data key="n2">AT1G60640</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G61740">
+      <data key="n0">AT1G61740</data>
+      <data key="n1">AT1G61740</data>
+      <data key="n2">AT1G61740</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G64065">
+      <data key="n0">AT1G64065</data>
+      <data key="n1">AT1G64065</data>
+      <data key="n2">AT1G64065</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G64190">
+      <data key="n0">AT1G64190</data>
+      <data key="n1">AT1G64190</data>
+      <data key="n2">AT1G64190</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G66140">
+      <data key="n0">ZFP4</data>
+      <data key="n1">AT1G66140</data>
+      <data key="n2">ZFP4</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G70290">
+      <data key="n0">TPS8</data>
+      <data key="n1">AT1G70290</data>
+      <data key="n2">TPS8</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G70410">
+      <data key="n0">BCA4</data>
+      <data key="n1">AT1G70410</data>
+      <data key="n2">BCA4</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G70430">
+      <data key="n0">AT1G70430</data>
+      <data key="n1">AT1G70430</data>
+      <data key="n2">AT1G70430</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G70780">
+      <data key="n0">AT1G70780</data>
+      <data key="n1">AT1G70780</data>
+      <data key="n2">AT1G70780</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G72220">
+      <data key="n0">AT1G72220</data>
+      <data key="n1">AT1G72220</data>
+      <data key="n2">AT1G72220</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G72360">
+      <data key="n0">ERF73</data>
+      <data key="n1">AT1G72360</data>
+      <data key="n2">ERF73</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G72440">
+      <data key="n0">EDA25</data>
+      <data key="n1">AT1G72440</data>
+      <data key="n2">EDA25</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G73340">
+      <data key="n0">AT1G73340</data>
+      <data key="n1">AT1G73340</data>
+      <data key="n2">AT1G73340</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G76650">
+      <data key="n0">CML38</data>
+      <data key="n1">AT1G76650</data>
+      <data key="n2">CML38</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G78050">
+      <data key="n0">PGM</data>
+      <data key="n1">AT1G78050</data>
+      <data key="n2">PGM</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G80130">
+      <data key="n0">AT1G80130</data>
+      <data key="n1">AT1G80130</data>
+      <data key="n2">AT1G80130</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT1G80380">
+      <data key="n0">AT1G80380</data>
+      <data key="n1">AT1G80380</data>
+      <data key="n2">AT1G80380</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT2G01600">
+      <data key="n0">AT2G01600</data>
+      <data key="n1">AT2G01600</data>
+      <data key="n2">AT2G01600</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT2G05765">
+      <data key="n0">AT2G05765</data>
+      <data key="n1">AT2G05765</data>
+      <data key="n2">AT2G05765</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT2G14247">
+      <data key="n0">AT2G14247</data>
+      <data key="n1">AT2G14247</data>
+      <data key="n2">AT2G14247</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT2G15620">
+      <data key="n0">NIR1</data>
+      <data key="n1">AT2G15620</data>
+      <data key="n2">NIR1</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT2G15910">
+      <data key="n0">AT2G15910</data>
+      <data key="n1">AT2G15910</data>
+      <data key="n2">AT2G15910</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT2G17250">
+      <data key="n0">EMB2762</data>
+      <data key="n1">AT2G17250</data>
+      <data key="n2">EMB2762</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT2G17700">
+      <data key="n0">STY8</data>
+      <data key="n1">AT2G17700</data>
+      <data key="n2">STY8</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT2G21210">
+      <data key="n0">AT2G21210</data>
+      <data key="n1">AT2G21210</data>
+      <data key="n2">AT2G21210</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT2G26150">
+      <data key="n0">HSFA2</data>
+      <data key="n1">AT2G26150</data>
+      <data key="n2">HSFA2</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT2G26650">
+      <data key="n0">KT1</data>
+      <data key="n1">AT2G26650</data>
+      <data key="n2">KT1</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT2G26980">
+      <data key="n0">CIPK3</data>
+      <data key="n1">AT2G26980</data>
+      <data key="n2">CIPK3</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT2G27510">
+      <data key="n0">FD3</data>
+      <data key="n1">AT2G27510</data>
+      <data key="n2">FD3</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT2G31081">
+      <data key="n0">CLE4</data>
+      <data key="n1">AT2G31081</data>
+      <data key="n2">CLE4</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT2G33550">
+      <data key="n0">AT2G33550</data>
+      <data key="n1">AT2G33550</data>
+      <data key="n2">AT2G33550</data>
+      <data key="n3">true</data>
+    </node>
+    <node id="AT2G36320">
+      <data key="n0">AT2G36320</data>
+      <data key="n1">AT2G36320</data>
+      <data key="n2">AT2G36320</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT2G36530">
+      <data key="n0">LOS2</data>
+      <data key="n1">AT2G36530</data>
+      <data key="n2">LOS2</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT2G36880">
+      <data key="n0">MAT3</data>
+      <data key="n1">AT2G36880</data>
+      <data key="n2">MAT3</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT2G37150">
+      <data key="n0">AT2G37150</data>
+      <data key="n1">AT2G37150</data>
+      <data key="n2">AT2G37150</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT2G38860">
+      <data key="n0">YLS5</data>
+      <data key="n1">AT2G38860</data>
+      <data key="n2">YLS5</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT2G41090">
+      <data key="n0">AT2G41090</data>
+      <data key="n1">AT2G41090</data>
+      <data key="n2">AT2G41090</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT2G42490">
+      <data key="n0">AT2G42490</data>
+      <data key="n1">AT2G42490</data>
+      <data key="n2">AT2G42490</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT2G43430">
+      <data key="n0">GLX2-1</data>
+      <data key="n1">AT2G43430</data>
+      <data key="n2">GLX2-1</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT2G44510">
+      <data key="n0">AT2G44510</data>
+      <data key="n1">AT2G44510</data>
+      <data key="n2">AT2G44510</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT2G46192">
+      <data key="n0">AT2G46192</data>
+      <data key="n1">AT2G46192</data>
+      <data key="n2">AT2G46192</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT2G48080">
+      <data key="n0">AT2G48080</data>
+      <data key="n1">AT2G48080</data>
+      <data key="n2">AT2G48080</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G02230">
+      <data key="n0">RGP1</data>
+      <data key="n1">AT3G02230</data>
+      <data key="n2">RGP1</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G02360">
+      <data key="n0">AT3G02360</data>
+      <data key="n1">AT3G02360</data>
+      <data key="n2">AT3G02360</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G03040">
+      <data key="n0">AT3G03040</data>
+      <data key="n1">AT3G03040</data>
+      <data key="n2">AT3G03040</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G03780">
+      <data key="n0">MS2</data>
+      <data key="n1">AT3G03780</data>
+      <data key="n2">MS2</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G06780">
+      <data key="n0">AT3G06780</data>
+      <data key="n1">AT3G06780</data>
+      <data key="n2">AT3G06780</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G07050">
+      <data key="n0">NSN1</data>
+      <data key="n1">AT3G07050</data>
+      <data key="n2">NSN1</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G07090">
+      <data key="n0">AT3G07090</data>
+      <data key="n1">AT3G07090</data>
+      <data key="n2">AT3G07090</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G09440">
+      <data key="n0">AT3G09440</data>
+      <data key="n1">AT3G09440</data>
+      <data key="n2">AT3G09440</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G09810">
+      <data key="n0">IDH-VI</data>
+      <data key="n1">AT3G09810</data>
+      <data key="n2">IDH-VI</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G12230">
+      <data key="n0">scpl14</data>
+      <data key="n1">AT3G12230</data>
+      <data key="n2">scpl14</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G14260">
+      <data key="n0">AT3G14260</data>
+      <data key="n1">AT3G14260</data>
+      <data key="n2">AT3G14260</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G15080">
+      <data key="n0">AT3G15080</data>
+      <data key="n1">AT3G15080</data>
+      <data key="n2">AT3G15080</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G16810">
+      <data key="n0">PUM24</data>
+      <data key="n1">AT3G16810</data>
+      <data key="n2">PUM24</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G16870">
+      <data key="n0">GATA17</data>
+      <data key="n1">AT3G16870</data>
+      <data key="n2">GATA17</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G17690">
+      <data key="n0">CNGC19</data>
+      <data key="n1">AT3G17690</data>
+      <data key="n2">CNGC19</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G17970">
+      <data key="n0">TOC64-III</data>
+      <data key="n1">AT3G17970</data>
+      <data key="n2">TOC64-III</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G18600">
+      <data key="n0">AT3G18600</data>
+      <data key="n1">AT3G18600</data>
+      <data key="n2">AT3G18600</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G19030">
+      <data key="n0">AT3G19030</data>
+      <data key="n1">AT3G19030</data>
+      <data key="n2">AT3G19030</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G22800">
+      <data key="n0">AT3G22800</data>
+      <data key="n1">AT3G22800</data>
+      <data key="n2">AT3G22800</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G22942">
+      <data key="n0">AGG2</data>
+      <data key="n1">AT3G22942</data>
+      <data key="n2">AGG2</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G23400">
+      <data key="n0">FIB4</data>
+      <data key="n1">AT3G23400</data>
+      <data key="n2">FIB4</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G23620">
+      <data key="n0">AT3G23620</data>
+      <data key="n1">AT3G23620</data>
+      <data key="n2">AT3G23620</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G26090">
+      <data key="n0">RGS1</data>
+      <data key="n1">AT3G26090</data>
+      <data key="n2">RGS1</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G29310">
+      <data key="n0">AT3G29310</data>
+      <data key="n1">AT3G29310</data>
+      <data key="n2">AT3G29310</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G47348">
+      <data key="n0">AT3G47348</data>
+      <data key="n1">AT3G47348</data>
+      <data key="n2">AT3G47348</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G47470">
+      <data key="n0">LHCA4</data>
+      <data key="n1">AT3G47470</data>
+      <data key="n2">LHCA4</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G47520">
+      <data key="n0">MDH</data>
+      <data key="n1">AT3G47520</data>
+      <data key="n2">MDH</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G47730">
+      <data key="n0">ABCA2</data>
+      <data key="n1">AT3G47730</data>
+      <data key="n2">ABCA2</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G47780">
+      <data key="n0">ABCA7</data>
+      <data key="n1">AT3G47780</data>
+      <data key="n2">ABCA7</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G47980">
+      <data key="n0">AT3G47980</data>
+      <data key="n1">AT3G47980</data>
+      <data key="n2">AT3G47980</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G48100">
+      <data key="n0">RR5</data>
+      <data key="n1">AT3G48100</data>
+      <data key="n2">RR5</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G48430">
+      <data key="n0">REF6</data>
+      <data key="n1">AT3G48430</data>
+      <data key="n2">REF6</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G48990">
+      <data key="n0">AAE3</data>
+      <data key="n1">AT3G48990</data>
+      <data key="n2">AAE3</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G49940">
+      <data key="n0">LBD38</data>
+      <data key="n1">AT3G49940</data>
+      <data key="n2">LBD38</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G50190">
+      <data key="n0">AT3G50190</data>
+      <data key="n1">AT3G50190</data>
+      <data key="n2">AT3G50190</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G50200">
+      <data key="n0">AT3G50200</data>
+      <data key="n1">AT3G50200</data>
+      <data key="n2">AT3G50200</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G52670">
+      <data key="n0">AT3G52670</data>
+      <data key="n1">AT3G52670</data>
+      <data key="n2">AT3G52670</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G52930">
+      <data key="n0">FBA8</data>
+      <data key="n1">AT3G52930</data>
+      <data key="n2">FBA8</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G57450">
+      <data key="n0">AT3G57450</data>
+      <data key="n1">AT3G57450</data>
+      <data key="n2">AT3G57450</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G57660">
+      <data key="n0">NRPA1</data>
+      <data key="n1">AT3G57660</data>
+      <data key="n2">NRPA1</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G60750">
+      <data key="n0">AT3G60750</data>
+      <data key="n1">AT3G60750</data>
+      <data key="n2">AT3G60750</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT3G63110">
+      <data key="n0">IPT3</data>
+      <data key="n1">AT3G63110</data>
+      <data key="n2">IPT3</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT4G00416">
+      <data key="n0">MBD3</data>
+      <data key="n1">AT4G00416</data>
+      <data key="n2">MBD3</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT4G01560">
+      <data key="n0">MEE49</data>
+      <data key="n1">AT4G01560</data>
+      <data key="n2">MEE49</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT4G05050">
+      <data key="n0">UBQ11</data>
+      <data key="n1">AT4G05050</data>
+      <data key="n2">UBQ11</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT4G05390">
+      <data key="n0">RFNR1</data>
+      <data key="n1">AT4G05390</data>
+      <data key="n2">RFNR1</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT4G05410">
+      <data key="n0">YAO</data>
+      <data key="n1">AT4G05410</data>
+      <data key="n2">YAO</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT4G07960">
+      <data key="n0">CSLC12</data>
+      <data key="n1">AT4G07960</data>
+      <data key="n2">CSLC12</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT4G09620">
+      <data key="n0">AT4G09620</data>
+      <data key="n1">AT4G09620</data>
+      <data key="n2">AT4G09620</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT4G10270">
+      <data key="n0">AT4G10270</data>
+      <data key="n1">AT4G10270</data>
+      <data key="n2">AT4G10270</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT4G10340">
+      <data key="n0">LHCB5</data>
+      <data key="n1">AT4G10340</data>
+      <data key="n2">LHCB5</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT4G12120">
+      <data key="n0">SEC1B</data>
+      <data key="n1">AT4G12120</data>
+      <data key="n2">SEC1B</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT4G13940">
+      <data key="n0">HOG1</data>
+      <data key="n1">AT4G13940</data>
+      <data key="n2">HOG1</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT4G14103">
+      <data key="n0">AT4G14103</data>
+      <data key="n1">AT4G14103</data>
+      <data key="n2">AT4G14103</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT4G14390">
+      <data key="n0">AT4G14390</data>
+      <data key="n1">AT4G14390</data>
+      <data key="n2">AT4G14390</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT4G14960">
+      <data key="n0">TUA6</data>
+      <data key="n1">AT4G14960</data>
+      <data key="n2">TUA6</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT4G17900">
+      <data key="n0">AT4G17900</data>
+      <data key="n1">AT4G17900</data>
+      <data key="n2">AT4G17900</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT4G18195">
+      <data key="n0">PUP8</data>
+      <data key="n1">AT4G18195</data>
+      <data key="n2">PUP8</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT4G19520">
+      <data key="n0">AT4G19520</data>
+      <data key="n1">AT4G19520</data>
+      <data key="n2">AT4G19520</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT4G22380">
+      <data key="n0">AT4G22380</data>
+      <data key="n1">AT4G22380</data>
+      <data key="n2">AT4G22380</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT4G22820">
+      <data key="n0">AT4G22820</data>
+      <data key="n1">AT4G22820</data>
+      <data key="n2">AT4G22820</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT4G24015">
+      <data key="n0">AT4G24015</data>
+      <data key="n1">AT4G24015</data>
+      <data key="n2">AT4G24015</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT4G24620">
+      <data key="n0">PGI1</data>
+      <data key="n1">AT4G24620</data>
+      <data key="n2">PGI1</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT4G24670">
+      <data key="n0">TAR2</data>
+      <data key="n1">AT4G24670</data>
+      <data key="n2">TAR2</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT4G25630">
+      <data key="n0">FIB2</data>
+      <data key="n1">AT4G25630</data>
+      <data key="n2">FIB2</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT4G25835">
+      <data key="n0">AT4G25835</data>
+      <data key="n1">AT4G25835</data>
+      <data key="n2">AT4G25835</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT4G26230">
+      <data key="n0">AT4G26230</data>
+      <data key="n1">AT4G26230</data>
+      <data key="n2">AT4G26230</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT4G30110">
+      <data key="n0">HMA2</data>
+      <data key="n1">AT4G30110</data>
+      <data key="n2">HMA2</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT4G32480">
+      <data key="n0">AT4G32480</data>
+      <data key="n1">AT4G32480</data>
+      <data key="n2">AT4G32480</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT4G32690">
+      <data key="n0">GLB3</data>
+      <data key="n1">AT4G32690</data>
+      <data key="n2">GLB3</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT4G33010">
+      <data key="n0">GLDP1</data>
+      <data key="n1">AT4G33010</data>
+      <data key="n2">GLDP1</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT4G34420">
+      <data key="n0">AT4G34420</data>
+      <data key="n1">AT4G34420</data>
+      <data key="n2">AT4G34420</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT4G34450">
+      <data key="n0">AT4G34450</data>
+      <data key="n1">AT4G34450</data>
+      <data key="n2">AT4G34450</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT4G34920">
+      <data key="n0">AT4G34920</data>
+      <data key="n1">AT4G34920</data>
+      <data key="n2">AT4G34920</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT4G36010">
+      <data key="n0">AT4G36010</data>
+      <data key="n1">AT4G36010</data>
+      <data key="n2">AT4G36010</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT4G36040">
+      <data key="n0">J11</data>
+      <data key="n1">AT4G36040</data>
+      <data key="n2">J11</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT4G37540">
+      <data key="n0">LBD39</data>
+      <data key="n1">AT4G37540</data>
+      <data key="n2">LBD39</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT4G38340">
+      <data key="n0">AT4G38340</data>
+      <data key="n1">AT4G38340</data>
+      <data key="n2">AT4G38340</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G01740">
+      <data key="n0">AT5G01740</data>
+      <data key="n1">AT5G01740</data>
+      <data key="n2">AT5G01740</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G03995">
+      <data key="n0">AT5G03995</data>
+      <data key="n1">AT5G03995</data>
+      <data key="n2">AT5G03995</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G04840">
+      <data key="n0">AT5G04840</data>
+      <data key="n1">AT5G04840</data>
+      <data key="n2">AT5G04840</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G05010">
+      <data key="n0">AT5G05010</data>
+      <data key="n1">AT5G05010</data>
+      <data key="n2">AT5G05010</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G05450">
+      <data key="n0">AT5G05450</data>
+      <data key="n1">AT5G05450</data>
+      <data key="n2">AT5G05450</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G06320">
+      <data key="n0">NHL3</data>
+      <data key="n1">AT5G06320</data>
+      <data key="n2">NHL3</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G06350">
+      <data key="n0">AT5G06350</data>
+      <data key="n1">AT5G06350</data>
+      <data key="n2">AT5G06350</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G07890">
+      <data key="n0">AT5G07890</data>
+      <data key="n1">AT5G07890</data>
+      <data key="n2">AT5G07890</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G10210">
+      <data key="n0">AT5G10210</data>
+      <data key="n1">AT5G10210</data>
+      <data key="n2">AT5G10210</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G11240">
+      <data key="n0">AT5G11240</data>
+      <data key="n1">AT5G11240</data>
+      <data key="n2">AT5G11240</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G11670">
+      <data key="n0">NADP-ME2</data>
+      <data key="n1">AT5G11670</data>
+      <data key="n2">NADP-ME2</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G12860">
+      <data key="n0">DiT1</data>
+      <data key="n1">AT5G12860</data>
+      <data key="n2">DiT1</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G13420">
+      <data key="n0">TRA2</data>
+      <data key="n1">AT5G13420</data>
+      <data key="n2">TRA2</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G15650">
+      <data key="n0">RGP2</data>
+      <data key="n1">AT5G15650</data>
+      <data key="n2">RGP2</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G18170">
+      <data key="n0">GDH1</data>
+      <data key="n1">AT5G18170</data>
+      <data key="n2">GDH1</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G19970">
+      <data key="n0">AT5G19970</data>
+      <data key="n1">AT5G19970</data>
+      <data key="n2">AT5G19970</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G20885">
+      <data key="n0">AT5G20885</data>
+      <data key="n1">AT5G20885</data>
+      <data key="n2">AT5G20885</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G22100">
+      <data key="n0">AT5G22100</data>
+      <data key="n1">AT5G22100</data>
+      <data key="n2">AT5G22100</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G24840">
+      <data key="n0">AT5G24840</data>
+      <data key="n1">AT5G24840</data>
+      <data key="n2">AT5G24840</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G25754">
+      <data key="n0">AT5G25754</data>
+      <data key="n1">AT5G25754</data>
+      <data key="n2">AT5G25754</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G25757">
+      <data key="n0">AT5G25757</data>
+      <data key="n1">AT5G25757</data>
+      <data key="n2">AT5G25757</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G38720">
+      <data key="n0">AT5G38720</data>
+      <data key="n1">AT5G38720</data>
+      <data key="n2">AT5G38720</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G38840">
+      <data key="n0">AT5G38840</data>
+      <data key="n1">AT5G38840</data>
+      <data key="n2">AT5G38840</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G39890">
+      <data key="n0">AT5G39890</data>
+      <data key="n1">AT5G39890</data>
+      <data key="n2">AT5G39890</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G40850">
+      <data key="n0">UPM1</data>
+      <data key="n1">AT5G40850</data>
+      <data key="n2">UPM1</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G41280">
+      <data key="n0">AT5G41280</data>
+      <data key="n1">AT5G41280</data>
+      <data key="n2">AT5G41280</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G41300">
+      <data key="n0">AT5G41300</data>
+      <data key="n1">AT5G41300</data>
+      <data key="n2">AT5G41300</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G41670">
+      <data key="n0">AT5G41670</data>
+      <data key="n1">AT5G41670</data>
+      <data key="n2">AT5G41670</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G43060">
+      <data key="n0">RD21B</data>
+      <data key="n1">AT5G43060</data>
+      <data key="n2">RD21B</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G44460">
+      <data key="n0">CML43</data>
+      <data key="n1">AT5G44460</data>
+      <data key="n2">CML43</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G45560">
+      <data key="n0">AT5G45560</data>
+      <data key="n1">AT5G45560</data>
+      <data key="n2">AT5G45560</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G46110">
+      <data key="n0">APE2</data>
+      <data key="n1">AT5G46110</data>
+      <data key="n2">APE2</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G48570">
+      <data key="n0">AT5G48570</data>
+      <data key="n1">AT5G48570</data>
+      <data key="n2">AT5G48570</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G50200">
+      <data key="n0">WR3</data>
+      <data key="n1">AT5G50200</data>
+      <data key="n2">WR3</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G51310">
+      <data key="n0">AT5G51310</data>
+      <data key="n1">AT5G51310</data>
+      <data key="n2">AT5G51310</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G52380">
+      <data key="n0">AT5G52380</data>
+      <data key="n1">AT5G52380</data>
+      <data key="n2">AT5G52380</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G52560">
+      <data key="n0">USP</data>
+      <data key="n1">AT5G52560</data>
+      <data key="n2">USP</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G54170">
+      <data key="n0">AT5G54170</data>
+      <data key="n1">AT5G54170</data>
+      <data key="n2">AT5G54170</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G54870">
+      <data key="n0">AT5G54870</data>
+      <data key="n1">AT5G54870</data>
+      <data key="n2">AT5G54870</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G55920">
+      <data key="n0">OLI2</data>
+      <data key="n1">AT5G55920</data>
+      <data key="n2">OLI2</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G57630">
+      <data key="n0">CIPK21</data>
+      <data key="n1">AT5G57630</data>
+      <data key="n2">CIPK21</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G58320">
+      <data key="n0">NET4A</data>
+      <data key="n1">AT5G58320</data>
+      <data key="n2">NET4A</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G59910">
+      <data key="n0">HTB4</data>
+      <data key="n1">AT5G59910</data>
+      <data key="n2">HTB4</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G61020">
+      <data key="n0">ECT3</data>
+      <data key="n1">AT5G61020</data>
+      <data key="n2">ECT3</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G61330">
+      <data key="n0">AT5G61330</data>
+      <data key="n1">AT5G61330</data>
+      <data key="n2">AT5G61330</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G61580">
+      <data key="n0">PFK4</data>
+      <data key="n1">AT5G61580</data>
+      <data key="n2">PFK4</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G62920">
+      <data key="n0">ARR6</data>
+      <data key="n1">AT5G62920</data>
+      <data key="n2">ARR6</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G64550">
+      <data key="n0">AT5G64550</data>
+      <data key="n1">AT5G64550</data>
+      <data key="n2">AT5G64550</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G65030">
+      <data key="n0">AT5G65030</data>
+      <data key="n1">AT5G65030</data>
+      <data key="n2">AT5G65030</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G65210">
+      <data key="n0">TGA1</data>
+      <data key="n1">AT5G65210</data>
+      <data key="n2">TGA1</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G65860">
+      <data key="n0">AT5G65860</data>
+      <data key="n1">AT5G65860</data>
+      <data key="n2">AT5G65860</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G67240">
+      <data key="n0">SDN3</data>
+      <data key="n1">AT5G67240</data>
+      <data key="n2">SDN3</data>
+      <data key="n3">false</data>
+    </node>
+    <node id="AT5G67420">
+      <data key="n0">LBD37</data>
+      <data key="n1">AT5G67420</data>
+      <data key="n2">LBD37</data>
+      <data key="n3">false</data>
+    </node>
+    <edge id="edge_1" source="AT3G60750" target="AT5G41670">
+      <data key="e0">1</data>
+      <data key="e1">5.985330653399754</data>
+      <data key="e2">true</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_2" source="AT5G41670" target="AT3G60750">
+      <data key="e0">2</data>
+      <data key="e1">5.981368474415524</data>
+      <data key="e2">true</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_3" source="AT5G41670" target="AT1G64190">
+      <data key="e0">3</data>
+      <data key="e1">5.9596195367591225</data>
+      <data key="e2">true</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_4" source="AT1G64190" target="AT5G41670">
+      <data key="e0">4</data>
+      <data key="e1">5.8856314468481274</data>
+      <data key="e2">true</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_5" source="AT5G39890" target="AT4G10270">
+      <data key="e0">5</data>
+      <data key="e1">5.825557008854427</data>
+      <data key="e2">true</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_6" source="AT5G05010" target="AT4G34450">
+      <data key="e0">6</data>
+      <data key="e1">5.771691189014649</data>
+      <data key="e2">true</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_7" source="AT2G41090" target="AT1G80130">
+      <data key="e0">7</data>
+      <data key="e1">5.760645479393484</data>
+      <data key="e2">true</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_8" source="AT5G41670" target="AT2G15620">
+      <data key="e0">8</data>
+      <data key="e1">5.721722269185917</data>
+      <data key="e2">true</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_9" source="AT2G15620" target="AT5G41670">
+      <data key="e0">9</data>
+      <data key="e1">5.706279944875274</data>
+      <data key="e2">true</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_10" source="AT5G50200" target="AT5G13420">
+      <data key="e0">10</data>
+      <data key="e1">5.605071767127649</data>
+      <data key="e2">true</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_11" source="AT5G39890" target="AT1G72360">
+      <data key="e0">11</data>
+      <data key="e1">5.604450529174105</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_12" source="AT5G13420" target="AT5G50200">
+      <data key="e0">12</data>
+      <data key="e1">5.602609353668703</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_13" source="AT3G47348" target="AT2G46192">
+      <data key="e0">13</data>
+      <data key="e1">5.595447051181292</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_14" source="AT5G64550" target="AT4G38340">
+      <data key="e0">14</data>
+      <data key="e1">5.587356377587075</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_15" source="AT5G48570" target="AT2G26150">
+      <data key="e0">15</data>
+      <data key="e1">5.567211147908452</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_16" source="AT5G67240" target="AT3G23620">
+      <data key="e0">16</data>
+      <data key="e1">5.55462722502678</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_17" source="AT5G41670" target="AT1G30510">
+      <data key="e0">17</data>
+      <data key="e1">5.548888870533833</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_18" source="AT4G36010" target="AT3G47980">
+      <data key="e0">18</data>
+      <data key="e1">5.541392538810473</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_19" source="AT1G24290" target="AT5G04840">
+      <data key="e0">19</data>
+      <data key="e1">5.5379014533722595</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_20" source="AT4G32690" target="AT1G26530">
+      <data key="e0">20</data>
+      <data key="e1">5.534211513545925</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_21" source="AT5G41670" target="AT2G27510">
+      <data key="e0">21</data>
+      <data key="e1">5.514981182433265</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_22" source="AT2G27510" target="AT5G41670">
+      <data key="e0">22</data>
+      <data key="e1">5.5121043795290605</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_23" source="AT1G30510" target="AT5G41670">
+      <data key="e0">23</data>
+      <data key="e1">5.496354504525163</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_24" source="AT4G14960" target="AT1G04820">
+      <data key="e0">24</data>
+      <data key="e1">5.4292789516156965</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_25" source="AT4G34450" target="AT5G05010">
+      <data key="e0">25</data>
+      <data key="e1">5.427453512085783</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_26" source="AT5G39890" target="AT2G14247">
+      <data key="e0">26</data>
+      <data key="e1">5.409402411679683</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_27" source="AT4G10270" target="AT5G39890">
+      <data key="e0">27</data>
+      <data key="e1">5.39594004655015</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_28" source="AT1G04820" target="AT4G14960">
+      <data key="e0">28</data>
+      <data key="e1">5.395675050903569</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_29" source="AT4G22380" target="AT2G17250">
+      <data key="e0">29</data>
+      <data key="e1">5.380845779936011</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_30" source="AT3G02230" target="AT5G15650">
+      <data key="e0">30</data>
+      <data key="e1">5.37783562324894</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_31" source="AT2G17250" target="AT4G22380">
+      <data key="e0">31</data>
+      <data key="e1">5.367270105656391</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_32" source="AT3G07050" target="AT3G18600">
+      <data key="e0">32</data>
+      <data key="e1">5.337257540581105</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_33" source="AT5G15650" target="AT3G02230">
+      <data key="e0">33</data>
+      <data key="e1">5.295984058825363</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_34" source="AT3G18600" target="AT3G07050">
+      <data key="e0">34</data>
+      <data key="e1">5.285323451073642</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_35" source="AT2G46192" target="AT3G47348">
+      <data key="e0">35</data>
+      <data key="e1">5.283831748587593</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_36" source="AT2G14247" target="AT5G39890">
+      <data key="e0">36</data>
+      <data key="e1">5.28136251507954</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_37" source="AT5G41280" target="AT5G41300">
+      <data key="e0">37</data>
+      <data key="e1">5.2719743927691765</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_38" source="AT2G26650" target="AT1G27980">
+      <data key="e0">38</data>
+      <data key="e1">5.260128013323486</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_39" source="AT1G51680" target="AT4G34920">
+      <data key="e0">39</data>
+      <data key="e1">5.258774997444671</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_40" source="AT2G26980" target="AT1G30270">
+      <data key="e0">40</data>
+      <data key="e1">5.243160518761663</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_41" source="AT2G26150" target="AT5G48570">
+      <data key="e0">41</data>
+      <data key="e1">5.240718093464477</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_42" source="AT5G22100" target="AT3G23620">
+      <data key="e0">42</data>
+      <data key="e1">5.240191679306837</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_43" source="AT1G80130" target="AT2G41090">
+      <data key="e0">43</data>
+      <data key="e1">5.238099135328124</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_44" source="AT5G19970" target="AT1G72220">
+      <data key="e0">44</data>
+      <data key="e1">5.2334407547311965</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_45" source="AT4G19520" target="AT1G73340">
+      <data key="e0">45</data>
+      <data key="e1">5.233182288454674</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_46" source="AT1G15620" target="AT1G15610">
+      <data key="e0">46</data>
+      <data key="e1">5.184531521230468</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_47" source="AT5G41280" target="AT5G44460">
+      <data key="e0">47</data>
+      <data key="e1">5.167715675666879</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_48" source="AT5G62920" target="AT3G48100">
+      <data key="e0">48</data>
+      <data key="e1">5.136630224847801</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_49" source="AT4G10340" target="AT5G46110">
+      <data key="e0">49</data>
+      <data key="e1">5.1333969845489</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_50" source="AT2G15620" target="AT1G30510">
+      <data key="e0">50</data>
+      <data key="e1">5.133163722052399</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_51" source="AT1G30510" target="AT2G15620">
+      <data key="e0">51</data>
+      <data key="e1">5.121508613691661</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_52" source="AT3G47470" target="AT4G10340">
+      <data key="e0">52</data>
+      <data key="e1">5.116108481602993</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_53" source="AT3G47980" target="AT4G36010">
+      <data key="e0">53</data>
+      <data key="e1">5.086440152252857</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_54" source="AT5G24840" target="AT3G23620">
+      <data key="e0">54</data>
+      <data key="e1">5.080440398564439</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_55" source="AT1G15610" target="AT1G15620">
+      <data key="e0">55</data>
+      <data key="e1">5.071785237844355</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_56" source="AT4G14390" target="AT3G12230">
+      <data key="e0">56</data>
+      <data key="e1">5.068552432159634</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_57" source="AT5G44460" target="AT5G41280">
+      <data key="e0">57</data>
+      <data key="e1">5.064883180933635</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_58" source="AT1G80380" target="AT5G40850">
+      <data key="e0">58</data>
+      <data key="e1">5.06478428466167</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_59" source="AT4G24015" target="AT1G45015">
+      <data key="e0">59</data>
+      <data key="e1">5.06256678855448</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_60" source="AT5G52380" target="AT5G61330">
+      <data key="e0">60</data>
+      <data key="e1">5.0602452079456555</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_61" source="AT2G14247" target="AT4G10270">
+      <data key="e0">61</data>
+      <data key="e1">5.059664292456364</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_62" source="AT3G48100" target="AT5G62920">
+      <data key="e0">62</data>
+      <data key="e1">5.057668333737352</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_63" source="AT1G56230" target="AT4G30110">
+      <data key="e0">63</data>
+      <data key="e1">5.05710854967078</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_64" source="AT5G46110" target="AT4G10340">
+      <data key="e0">64</data>
+      <data key="e1">5.0397875886238355</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_65" source="AT5G67420" target="AT3G49940">
+      <data key="e0">65</data>
+      <data key="e1">5.03958301901554</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_66" source="AT3G49940" target="AT5G67420">
+      <data key="e0">66</data>
+      <data key="e1">5.035888975261895</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_67" source="AT3G16810" target="AT4G05410">
+      <data key="e0">67</data>
+      <data key="e1">4.994539561496057</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_68" source="AT4G05410" target="AT3G16810">
+      <data key="e0">68</data>
+      <data key="e1">4.993643769503242</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_69" source="AT2G17250" target="AT1G43765">
+      <data key="e0">69</data>
+      <data key="e1">4.990905241557845</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_70" source="AT1G43765" target="AT2G17250">
+      <data key="e0">70</data>
+      <data key="e1">4.990426501298812</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_71" source="AT5G10210" target="AT5G65030">
+      <data key="e0">71</data>
+      <data key="e1">4.95089578453854</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_72" source="AT1G45015" target="AT4G24015">
+      <data key="e0">72</data>
+      <data key="e1">4.948210254109922</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_73" source="AT2G48080" target="AT1G80380">
+      <data key="e0">73</data>
+      <data key="e1">4.941415233346988</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_74" source="AT5G58320" target="AT5G54170">
+      <data key="e0">74</data>
+      <data key="e1">4.940821267865864</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_75" source="AT5G61020" target="AT3G23620">
+      <data key="e0">75</data>
+      <data key="e1">4.935268828982897</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_76" source="AT5G65210" target="AT4G24670">
+      <data key="e0">76</data>
+      <data key="e1">4.934202304017383</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_77" source="AT4G32690" target="AT4G34420">
+      <data key="e0">77</data>
+      <data key="e1">4.932148813251303</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_78" source="AT3G52930" target="AT2G36530">
+      <data key="e0">78</data>
+      <data key="e1">4.924811747672625</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_79" source="AT5G07890" target="AT2G26980">
+      <data key="e0">79</data>
+      <data key="e1">4.916247526164654</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_80" source="AT2G26980" target="AT5G07890">
+      <data key="e0">80</data>
+      <data key="e1">4.908707167221212</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_81" source="AT2G48080" target="AT2G33550">
+      <data key="e0">81</data>
+      <data key="e1">4.908597703258334</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_82" source="AT2G36530" target="AT3G52930">
+      <data key="e0">82</data>
+      <data key="e1">4.902306353128051</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_83" source="AT1G78050" target="AT1G21000">
+      <data key="e0">83</data>
+      <data key="e1">4.896841994576926</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_84" source="AT5G41300" target="AT5G41280">
+      <data key="e0">84</data>
+      <data key="e1">4.891296470490513</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_85" source="AT1G22410" target="AT3G03780">
+      <data key="e0">85</data>
+      <data key="e1">4.874325350767008</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_86" source="AT4G00416" target="AT2G21210">
+      <data key="e0">86</data>
+      <data key="e1">4.8670823593842805</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_87" source="AT1G64190" target="AT4G25835">
+      <data key="e0">87</data>
+      <data key="e1">4.862908743039131</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_88" source="AT1G32920" target="AT3G57450">
+      <data key="e0">88</data>
+      <data key="e1">4.859345313061699</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_89" source="AT5G11240" target="AT3G23620">
+      <data key="e0">89</data>
+      <data key="e1">4.8591123719573615</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_90" source="AT2G15620" target="AT1G64190">
+      <data key="e0">90</data>
+      <data key="e1">4.856401320698651</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_91" source="AT4G10270" target="AT2G14247">
+      <data key="e0">91</data>
+      <data key="e1">4.85556139532528</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_92" source="AT1G64190" target="AT2G15620">
+      <data key="e0">92</data>
+      <data key="e1">4.84847833996102</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_93" source="AT2G33550" target="AT4G05390">
+      <data key="e0">93</data>
+      <data key="e1">4.845002155377569</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_94" source="AT4G05390" target="AT2G33550">
+      <data key="e0">94</data>
+      <data key="e1">4.8422972642336255</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_95" source="AT5G59910" target="AT4G26230">
+      <data key="e0">95</data>
+      <data key="e1">4.841691282995377</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_96" source="AT4G22820" target="AT1G24290">
+      <data key="e0">96</data>
+      <data key="e1">4.836413949700067</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_97" source="AT1G72360" target="AT5G39890">
+      <data key="e0">97</data>
+      <data key="e1">4.8362217954582585</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_98" source="AT4G24015" target="AT4G18195">
+      <data key="e0">98</data>
+      <data key="e1">4.8360683844294465</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_99" source="AT1G10110" target="AT1G70290">
+      <data key="e0">99</data>
+      <data key="e1">4.835248808780869</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_100" source="AT4G09620" target="AT3G03040">
+      <data key="e0">100</data>
+      <data key="e1">4.8205217721977665</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_101" source="AT3G03040" target="AT4G09620">
+      <data key="e0">101</data>
+      <data key="e1">4.81948533263076</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_102" source="AT5G38840" target="AT5G05450">
+      <data key="e0">102</data>
+      <data key="e1">4.818973893234052</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_103" source="AT1G80380" target="AT2G33550">
+      <data key="e0">103</data>
+      <data key="e1">4.815630546607165</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_104" source="AT4G26230" target="AT5G59910">
+      <data key="e0">104</data>
+      <data key="e1">4.813352160631954</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_105" source="AT5G54870" target="AT5G52560">
+      <data key="e0">105</data>
+      <data key="e1">4.811562779696324</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_106" source="AT5G52560" target="AT5G54870">
+      <data key="e0">106</data>
+      <data key="e1">4.806275282324035</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_107" source="AT5G11670" target="AT2G01600">
+      <data key="e0">107</data>
+      <data key="e1">4.798102760765812</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_108" source="AT2G01600" target="AT5G11670">
+      <data key="e0">108</data>
+      <data key="e1">4.7971331753984305</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_109" source="AT2G17250" target="AT2G44510">
+      <data key="e0">109</data>
+      <data key="e1">4.796395836425</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_110" source="AT2G44510" target="AT2G17250">
+      <data key="e0">110</data>
+      <data key="e1">4.796272142234367</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_111" source="AT1G58320" target="AT4G05050">
+      <data key="e0">111</data>
+      <data key="e1">4.79463820540574</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_112" source="AT4G05050" target="AT1G58320">
+      <data key="e0">112</data>
+      <data key="e1">4.7944583961371245</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_113" source="AT4G38340" target="AT5G64550">
+      <data key="e0">113</data>
+      <data key="e1">4.790182562949142</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_114" source="AT3G02360" target="AT5G43060">
+      <data key="e0">114</data>
+      <data key="e1">4.784439756893021</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_115" source="AT3G48430" target="AT3G29310">
+      <data key="e0">115</data>
+      <data key="e1">4.762570979866732</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_116" source="AT3G47780" target="AT3G47730">
+      <data key="e0">116</data>
+      <data key="e1">4.762119478963974</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_117" source="AT3G49940" target="AT4G37540">
+      <data key="e0">117</data>
+      <data key="e1">4.7619848855640425</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_118" source="AT1G04945" target="AT3G23620">
+      <data key="e0">118</data>
+      <data key="e1">4.761041908093172</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_119" source="AT2G33550" target="AT1G80380">
+      <data key="e0">119</data>
+      <data key="e1">4.760737525907579</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_120" source="AT5G03995" target="AT4G14103">
+      <data key="e0">120</data>
+      <data key="e1">4.7589028144353405</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_121" source="AT5G01740" target="AT5G54170">
+      <data key="e0">121</data>
+      <data key="e1">4.758459891304037</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_122" source="AT5G43060" target="AT3G02360">
+      <data key="e0">122</data>
+      <data key="e1">4.758210880117885</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_123" source="AT5G06320" target="AT3G16870">
+      <data key="e0">123</data>
+      <data key="e1">4.757252482107838</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_124" source="AT2G42490" target="AT3G22800">
+      <data key="e0">124</data>
+      <data key="e1">4.7565125184967565</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_125" source="AT1G64065" target="AT5G18170">
+      <data key="e0">125</data>
+      <data key="e1">4.756064399387057</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_126" source="AT4G24620" target="AT1G70410">
+      <data key="e0">126</data>
+      <data key="e1">4.7559839878902865</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_127" source="AT3G50200" target="AT3G50190">
+      <data key="e0">127</data>
+      <data key="e1">4.754596238828726</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_128" source="AT4G32480" target="AT1G72360">
+      <data key="e0">128</data>
+      <data key="e1">4.754417277923519</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_129" source="AT3G47730" target="AT3G47780">
+      <data key="e0">129</data>
+      <data key="e1">4.754222024990451</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_130" source="AT5G40850" target="AT1G16170">
+      <data key="e0">130</data>
+      <data key="e1">4.746178238488364</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_131" source="AT1G72360" target="AT4G32480">
+      <data key="e0">131</data>
+      <data key="e1">4.7420759502267655</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_132" source="AT5G52560" target="AT5G61580">
+      <data key="e0">132</data>
+      <data key="e1">4.717007738479055</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_133" source="AT5G61580" target="AT5G52560">
+      <data key="e0">133</data>
+      <data key="e1">4.71401846414351</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_134" source="AT1G76650" target="AT1G33055">
+      <data key="e0">134</data>
+      <data key="e1">4.710882987173288</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_135" source="AT1G78050" target="AT5G40850">
+      <data key="e0">135</data>
+      <data key="e1">4.706804530332141</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_136" source="AT1G10510" target="AT3G23620">
+      <data key="e0">136</data>
+      <data key="e1">4.698740716266148</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_137" source="AT3G49940" target="AT1G13300">
+      <data key="e0">137</data>
+      <data key="e1">4.697018615553124</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_138" source="AT4G14103" target="AT5G03995">
+      <data key="e0">138</data>
+      <data key="e1">4.68953706124503</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_139" source="AT1G28570" target="AT2G05765">
+      <data key="e0">139</data>
+      <data key="e1">4.68907869150136</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_140" source="AT1G66140" target="AT5G20885">
+      <data key="e0">140</data>
+      <data key="e1">4.688684336966216</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_141" source="AT5G50200" target="AT1G08090">
+      <data key="e0">141</data>
+      <data key="e1">4.688445557981268</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_142" source="AT3G48990" target="AT3G09810">
+      <data key="e0">142</data>
+      <data key="e1">4.688298609678598</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_143" source="AT2G17250" target="AT5G57630">
+      <data key="e0">143</data>
+      <data key="e1">4.688137416911566</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_144" source="AT5G57630" target="AT2G17250">
+      <data key="e0">144</data>
+      <data key="e1">4.688013760379541</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_145" source="AT3G26090" target="AT1G61740">
+      <data key="e0">145</data>
+      <data key="e1">4.685481957525789</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_146" source="AT1G61740" target="AT3G26090">
+      <data key="e0">146</data>
+      <data key="e1">4.685436249037488</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_147" source="AT5G40850" target="AT1G78050">
+      <data key="e0">147</data>
+      <data key="e1">4.684889964334463</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_148" source="AT1G18850" target="AT4G01560">
+      <data key="e0">148</data>
+      <data key="e1">4.675420706397916</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_149" source="AT3G23400" target="AT2G43430">
+      <data key="e0">149</data>
+      <data key="e1">4.664563825180326</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_150" source="AT4G25630" target="AT1G48920">
+      <data key="e0">150</data>
+      <data key="e1">4.664230570198616</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_151" source="AT1G48920" target="AT4G25630">
+      <data key="e0">151</data>
+      <data key="e1">4.661295844908658</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_152" source="AT5G06350" target="AT2G17250">
+      <data key="e0">152</data>
+      <data key="e1">4.660444753528159</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_153" source="AT2G17250" target="AT5G06350">
+      <data key="e0">153</data>
+      <data key="e1">4.659930518852343</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_154" source="AT5G43060" target="AT4G13940">
+      <data key="e0">154</data>
+      <data key="e1">4.658370894798409</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_155" source="AT2G37150" target="AT4G12120">
+      <data key="e0">155</data>
+      <data key="e1">4.64905493654453</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_156" source="AT1G72440" target="AT5G55920">
+      <data key="e0">156</data>
+      <data key="e1">4.6464449829651375</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_157" source="AT2G36880" target="AT4G33010">
+      <data key="e0">157</data>
+      <data key="e1">4.6434653941848225</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_158" source="AT1G08090" target="AT5G50200">
+      <data key="e0">158</data>
+      <data key="e1">4.639593172689162</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_159" source="AT2G38860" target="AT1G17170">
+      <data key="e0">159</data>
+      <data key="e1">4.638976746203432</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_160" source="AT3G63110" target="AT2G31081">
+      <data key="e0">160</data>
+      <data key="e1">4.638501341876421</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_161" source="AT4G13940" target="AT5G43060">
+      <data key="e0">161</data>
+      <data key="e1">4.635538698195943</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_162" source="AT3G17970" target="AT3G23620">
+      <data key="e0">162</data>
+      <data key="e1">4.634777800182198</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_163" source="AT4G18195" target="AT4G24015">
+      <data key="e0">163</data>
+      <data key="e1">4.631695799057495</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_164" source="AT1G28570" target="AT3G52670">
+      <data key="e0">164</data>
+      <data key="e1">4.631073996602083</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_165" source="AT5G55920" target="AT1G72440">
+      <data key="e0">165</data>
+      <data key="e1">4.630935439352509</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_166" source="AT1G03610" target="AT1G72360">
+      <data key="e0">166</data>
+      <data key="e1">4.626229349629259</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_167" source="AT4G01560" target="AT1G18850">
+      <data key="e0">167</data>
+      <data key="e1">4.621298305053575</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_168" source="AT4G07960" target="AT5G51310">
+      <data key="e0">168</data>
+      <data key="e1">4.6210008147676715</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_169" source="AT1G60640" target="AT5G38720">
+      <data key="e0">169</data>
+      <data key="e1">4.619257336688156</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_170" source="AT3G09440" target="AT3G07090">
+      <data key="e0">170</data>
+      <data key="e1">4.611944786934247</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_171" source="AT5G25754" target="AT5G25757">
+      <data key="e0">171</data>
+      <data key="e1">4.611539337547608</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_172" source="AT2G27510" target="AT1G30510">
+      <data key="e0">172</data>
+      <data key="e1">4.609550512533737</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_173" source="AT1G72360" target="AT1G03610">
+      <data key="e0">173</data>
+      <data key="e1">4.601619905504843</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_174" source="AT3G17690" target="AT1G14480">
+      <data key="e0">174</data>
+      <data key="e1">4.596604330482071</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_175" source="AT5G54170" target="AT1G25550">
+      <data key="e0">175</data>
+      <data key="e1">4.5932857951946815</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_176" source="AT1G30510" target="AT2G27510">
+      <data key="e0">176</data>
+      <data key="e1">4.592641122945317</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_177" source="AT4G17900" target="AT3G06780">
+      <data key="e0">177</data>
+      <data key="e1">4.588570272276881</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_178" source="AT1G53542" target="AT1G32510">
+      <data key="e0">178</data>
+      <data key="e1">4.5822398466776875</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_179" source="AT3G47520" target="AT5G65210">
+      <data key="e0">179</data>
+      <data key="e1">4.581963549448029</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_180" source="AT1G70780" target="AT1G30270">
+      <data key="e0">180</data>
+      <data key="e1">4.581959156274283</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_181" source="AT2G17700" target="AT3G23620">
+      <data key="e0">181</data>
+      <data key="e1">4.581038252773849</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_182" source="AT4G32690" target="AT1G70430">
+      <data key="e0">182</data>
+      <data key="e1">4.579941417109424</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_183" source="AT4G01560" target="AT3G23620">
+      <data key="e0">183</data>
+      <data key="e1">4.57717620922801</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_184" source="AT5G58320" target="AT3G22942">
+      <data key="e0">184</data>
+      <data key="e1">4.576405099167268</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_185" source="AT3G19030" target="AT3G14260">
+      <data key="e0">185</data>
+      <data key="e1">4.575051474424226</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_186" source="AT3G15080" target="AT2G15910">
+      <data key="e0">186</data>
+      <data key="e1">4.574270948542709</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_187" source="AT5G43060" target="AT2G36880">
+      <data key="e0">187</data>
+      <data key="e1">4.570725837231169</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_188" source="AT2G36880" target="AT5G43060">
+      <data key="e0">188</data>
+      <data key="e1">4.568957906764893</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_189" source="AT3G22942" target="AT5G58320">
+      <data key="e0">189</data>
+      <data key="e1">4.5619065974892505</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_190" source="AT2G17250" target="AT3G47348">
+      <data key="e0">190</data>
+      <data key="e1">4.5596528582540286</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_191" source="AT3G47348" target="AT2G17250">
+      <data key="e0">191</data>
+      <data key="e1">4.558778736606654</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_192" source="AT2G36320" target="AT4G36040">
+      <data key="e0">192</data>
+      <data key="e1">4.558413843060059</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_193" source="AT3G57660" target="AT1G29940">
+      <data key="e0">193</data>
+      <data key="e1">4.554535840470668</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_194" source="AT5G12860" target="AT1G43710">
+      <data key="e0">194</data>
+      <data key="e1">4.552849860098458</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_195" source="AT5G65860" target="AT4G01560">
+      <data key="e0">195</data>
+      <data key="e1">4.551431689410646</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_196" source="AT5G25757" target="AT5G25754">
+      <data key="e0">196</data>
+      <data key="e1">4.5491212547047555</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_197" source="AT5G04840" target="AT4G38340">
+      <data key="e0">197</data>
+      <data key="e1">4.548109951977474</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_198" source="AT3G07090" target="AT3G09440">
+      <data key="e0">198</data>
+      <data key="e1">4.547196948316886</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_199" source="AT5G45560" target="AT1G30720">
+      <data key="e0">199</data>
+      <data key="e1">4.5436038740579106</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+    <edge id="edge_200" source="AT1G08510" target="AT3G23620">
+      <data key="e0">200</data>
+      <data key="e1">4.537333245919308</data>
+      <data key="e2">false</data>
+      <data key="e3">predicted_association</data>
+    </edge>
+  </graph>
+</graphml>

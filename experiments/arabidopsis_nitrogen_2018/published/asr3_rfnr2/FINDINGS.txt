@@ -1,0 +1,86 @@
+ASR3 -> RFNR2 public binding evidence check, 2026-12-07
+
+Verdict after checking the user-supplied Dataset S3: RFNR2 is not an
+author-assigned ASR3 target. However, a ChIP peak assigned to neighboring
+AT1G30520 overlaps our predeclared 2 kb RFNR2 upstream window. This is
+nearby occupancy evidence with ambiguous target attribution, not proof
+of ASR3 -> RFNR2 regulation. DAP overlaps remain negative.
+
+RFNR2 is AT1G30510 on TAIR10 chromosome 1, minus strand, gene coordinates
+10806930-10809188 (one-based inclusive). Canonical transcript AT1G30510.2
+has TSS 10809184. Windows were fixed before inspecting the DAP peaks:
+1 kb upstream through 100 bp downstream of the canonical TSS, a secondary
+2 kb upstream window, and the gene body. All annotated transcript TSSs
+were also checked with the 2 kb window; the conclusion is unchanged.
+
+DAP-seq:
+- GSM1925664, amplified genomic DNA (ampDAP), 8,651 supplied peaks:
+  zero overlaps with any of those RFNR2 regions.
+- GSM1925665, native genomic DNA (DAP), 377 supplied peaks:
+  zero overlaps with any of those RFNR2 regions.
+- GEO labels the amplified sample 'motif+TFBS', but native sample 'motif'.
+  The native sample therefore must not be treated as equally strong
+  negative evidence. These are different DNA preparations, not independent
+  biological replicates of the same assay.
+- Absence of a called proximal peak does not exclude distal binding,
+  condition-specific binding, cofactor-dependent occupancy or indirect regulation.
+
+ChIP-seq:
+- Wang et al., New Phytologist 2023, DOI 10.1111/nph.18562, GSE197945.
+- Two ASR3-FLAG IP tracks and two input tracks downloaded and inspected.
+  Experiment: 14-day ASR3-overexpressing seedlings, not our nitrogen-treated
+  shoot samples. The paper calls peaks using MACS2 at FDR 0.05.
+- GEO supplies coverage bigWigs, not the authors' called peak table.
+  Coverage scaling/normalization is insufficiently specified to convert
+  our locus inspection into a valid IP/input enrichment or binding test.
+- Paper targets AT4G36150 (SAA1) and AT3G25510 were examined as controls.
+  Coverage summaries are saved for transparency, not used to call RFNR2
+  positive or negative. No raw-read peak calling was performed.
+- User supplied Dataset S3 at CORGI/data/XiaoYu_2022/
+  nph18562-sup-0003-datasets3.xlsx. All 5,562 unique candidate genes were
+  checked. RFNR2/AT1G30510 is absent. Positive controls AT3G25510 and
+  AT4G36150 are present at rows 2958 and 4116, respectively.
+- IMPORTANT: checking only gene names would miss nearby binding evidence.
+  Row 731 assigns a peak at chr1:10810695-10811069 (one-based inclusive)
+  to AT1G30520, foldchange 2.82777, -log10(q) 28.20039. This overlaps
+  the fixed 2 kb RFNR2 promoter window but not its 1 kb window or body.
+  It is 1,511-1,885 bp upstream of the canonical RFNR2 transcript TSS
+  and 1,711-2,085 bp upstream of its translation start site.
+- Ensembl TAIR10 identifies AT1G30520 as AAE14, plus strand,
+  chr1:10810397-10813779. The peak lies inside that neighboring gene's
+  annotated span, not solely in the intergenic space between the genes.
+  This strengthens the need to retain AAE14 as an alternative target.
+  Annotation response is saved in at1g30520_annotation.json.
+- The spreadsheet heading defines candidate targets using 1.5 kb upstream
+  of the TRANSLATION start site. The nearby peak is outside that RFNR2
+  interval. This illustrates why a gene-list negative is not equivalent
+  to absence of all nearby ChIP binding. The sheet's definition differs
+  from the article figure caption's 2 kb upstream of transcription start;
+  neither annotation rule establishes which gene the peak regulates.
+- Exact source rows, fixed-window overlaps and workbook SHA256 are saved
+  in chip_target_table_check.json. No new peak calling was performed.
+
+Interpretation:
+Keep ASR3/RFNR2 as an unvalidated association, not a discovered direct
+regulatory interaction. The displayed CORGI shoot edge is RFNR2 -> ASR3
+(rank 83); the biologically testable reverse ASR3 -> RFNR2 is rank 125.
+Neither ranking supplies binding evidence. The existing ChIP peak is
+interesting but cannot yet be assigned to RFNR2 as a functional target.
+An ASR3 motif in this peak, if later tested, would support sequence-level
+compatibility without resolving its target gene or proving regulation.
+No promoter motif analysis, retraining, tuning or benchmark scoring was done.
+
+Primary sources:
+https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM1925664
+https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM1925665
+https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE197945
+https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.18562
+Supplement download:
+https://nph.onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1111%2Fnph.18562&file=nph18562-sup-0003-DatasetS3.xlsx
+
+Reproducibility:
+check_binding.py rechecks cached official data and writes the CSV summaries
+and manifest with SHA256 hashes. Run check_chip_supplement.py afterward
+to incorporate the user-supplied published target table. Large files remain in
+/tmp/corgi_asr3_binding; they have not been added to GitHub. No GitHub
+documentation or claims were changed during this check.

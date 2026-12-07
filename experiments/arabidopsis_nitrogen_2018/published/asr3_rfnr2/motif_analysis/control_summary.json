@@ -1,0 +1,30 @@
+[
+  {
+    "control": "SAA1",
+    "length": 241,
+    "sites_tested": 466,
+    "hits_raw_p1e4": 0,
+    "best": {
+      "start": 17104507,
+      "end": 17104515,
+      "strand": "+",
+      "matched_sequence": "AGACCTTCG",
+      "score": 4.01666666666668,
+      "pvalue": 0.003739718769291882
+    }
+  },
+  {
+    "control": "AT3G25510",
+    "length": 393,
+    "sites_tested": 770,
+    "hits_raw_p1e4": 1,
+    "best": {
+      "start": 9268985,
+      "end": 9268993,
+      "strand": "-",
+      "matched_sequence": "AGCCCTACA",
+      "score": 10.699999999999989,
+      "pvalue": 8.872576121724496e-05
+    }
+  }
+]

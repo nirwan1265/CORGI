@@ -1,0 +1,116 @@
+ASR3 motif analysis: RFNR2, neighboring AAE14, and their nearby ChIP peak
+Date: 2026-12-07
+
+VERDICT
+One nominal motif match lies inside the published ChIP peak, but it does
+not pass the fixed multiple-testing criterion. Its location does not
+uniquely support RFNR2: it lies 6-14 bp before AAE14's translation start.
+No tested site passes BH-adjusted p <= 0.05. This exploratory analysis
+does not establish ASR3 regulation of either RFNR2 or AAE14, and does not
+exclude either interaction.
+
+PRIMARY RESULTS
+Region                         Nominal p<=1e-4 hits   BH<=0.05 hits
+Exact 375-bp ChIP peak                    1                 0
+RFNR2 canonical 2-kb promoter             3                 0
+AAE14 canonical 2-kb promoter             1                 0
+
+Promoters include 2,000 bp upstream through 100 bp downstream of the
+canonical transcription start. The rows overlap; counts must not be
+added as independent sites or independent evidence. The strongest
+promoter match is the SAME shared intergenic site for both genes.
+
+Exact peak's best match:
+- Sequence: TGCCCTTCT (genomic plus strand).
+- TAIR10 chr1:10811025-10811033, one-based inclusive.
+- Nominal FIMO p = 6.92010975223112e-5.
+- BH-adjusted p = 0.12843723700140958 (does not pass 0.05).
+- 1,841-1,849 bp upstream of RFNR2 canonical TSS (minus strand).
+- 628-636 bp downstream of AAE14 canonical TSS (plus strand), and
+  6-14 bp before its translation start. For AAE14 alternative TSS
+  10810877 it lies 148-156 bp downstream.
+- This is an AAE14 5-prime-region site inside the published peak,
+  not a uniquely RFNR2-associated promoter motif.
+
+Shared intergenic promoter site's best match:
+- Sequence GGCCCTAAA, chr1:10810125-10810133, plus strand.
+- Nominal p = 4.143495246549267e-5; BH-adjusted p = 0.12843723700140958.
+- Lies 941-949 bp upstream of RFNR2 TSS and 264-272 bp upstream of AAE14
+  TSS. It is outside the published ChIP peak.
+
+BACKGROUND SENSITIVITY AND CONTROLS
+- The predeclared uniform-background sensitivity also yields zero
+  BH-significant candidate sites. The exact-peak match has nominal
+  p=0.000152587890625 and adjusted p=0.283203125 under this background.
+- Published ASR3-bound SAA1 peak: best nominal p=0.003739718769291882,
+  zero sites at p<=1e-4.
+- Published ASR3-bound AT3G25510 peak: best nominal p=8.872576121724496e-5,
+  one site at p<=1e-4.
+- Controls were scanned separately and descriptively, not used to tune
+  motif, background, thresholds or regions. The SAA1 result demonstrates
+  that this profile/threshold does not detect every known bound peak;
+  a negative scan cannot exclude real ASR3 binding.
+
+MOTIF QUALIFICATION
+Used archived JASPAR2024 ASR3 MA1733.2, width 9 bp, DAP-seq source
+PMID27203113. Current JASPAR2026 marks this profile removed. The inspected
+public changelog does not give a profile-specific removal reason;
+we do not infer one. Therefore results are exploratory and cannot be
+presented as validation using a currently accepted ASR3-specific model.
+The motif originates from DAP-seq and is not independent of that assay
+source. Related TFs may recognize similar sequences.
+
+METHOD
+- protocol.json was saved and hashed before scanning.
+- TAIR10 chr1 sequence from Ensembl Plants release 62; locus sequence
+  independently cross-checked against Ensembl REST, exact match.
+- RFNR2 and AAE14 canonical TSSs, alternative TSS windows, 1-kb nested
+  summaries, and the authors' 1.5-kb ATG-upstream regions are retained.
+- Scan the merged 2,792-bp candidate interval chr1:10808397-10811188
+  once on each strand, avoiding duplicate tests in overlapping windows.
+- 5,568 unique 9-bp start/strand tests; all included in BH correction.
+- FIMO via pymemesuite 0.1.0a4, motif pseudocount 0.1. Primary zero-order
+  background from all A/C/G/T bases in chromosome 1, strand-symmetric:
+  A=T=0.3206322393420914; C=G=0.17936776065790855.
+- FIMO match p-values are sequence-model tail probabilities, not
+  probabilities of biological binding or gene regulation. BH correction
+  is local to this prespecified locus and archived motif; it does not
+  account for the earlier post hoc choice of this biological candidate.
+- The wrapper omits the last legal sequence start; a terminal N sentinel
+  restores it. Assertions verify every real start/strand is returned
+  once, all windows have 9 actual bases, and reverse-complement scans
+  reproduce all scores/p-values with the expected genomic coordinates.
+- All scores, nominal hits, region summaries, sequences, annotations,
+  code versions, hashes and controls are saved here. No motif discovery,
+  additional motif fishing, training or benchmark tuning was performed.
+
+WHAT TO DO NEXT
+Keep the connection as a hypothesis with nearby, target-ambiguous ChIP
+occupancy. Motif evidence alone does not justify prioritizing RFNR2 over
+AAE14. A paired expression/perturbation check of BOTH genes after changing
+ASR3 activity, and locus-specific binding/functional assays, would be
+more discriminating than trying more motif cutoffs. Existing assays may
+also differ from the nitrogen-treated shoot context.
+
+SOURCES
+Archived motif:
+https://jaspar2024.elixir.no/api/v1/matrix/MA1733.2/
+https://jaspar2024.elixir.no/api/v1/matrix/MA1733.2/?format=meme
+Current removal notice:
+https://jaspar.elixir.no/matrix/MA1733.2/
+https://jaspar.elixir.no/changelog/
+Sequence:
+https://ftp.ensemblgenomes.ebi.ac.uk/pub/plants/release-62/fasta/arabidopsis_thaliana/dna/Arabidopsis_thaliana.TAIR10.dna.chromosome.1.fa.gz
+Annotation:
+https://rest.ensembl.org/lookup/id/AT1G30510?expand=1;content-type=application/json
+https://rest.ensembl.org/lookup/id/AT1G30520?expand=1;content-type=application/json
+ChIP paper: https://doi.org/10.1111/nph.18562
+User-supplied Dataset S3: CORGI/data/XiaoYu_2022/nph18562-sup-0003-datasets3.xlsx
+Control rows 2958 and 4116; candidate-peak row 731.
+FIMO: https://meme-suite.org/meme/doc/fimo.html
+
+RERUN
+With numpy and pymemesuite available and the saved input files in place:
+python scan_motifs.py
+The temporary environment used here:
+PYTHONPATH=/tmp/corgi_asr3_motif_libs /opt/anaconda3/bin/python scan_motifs.py

@@ -1,0 +1,20 @@
+{
+  "tissue": "shoots",
+  "edge_budget": 200,
+  "edges": 200,
+  "nodes": 169,
+  "source": "top1000_annotated.csv",
+  "source_sha256": "556ca90d5bf745f5dd8c5af763d4d78ab8efcae2b37f4f4d2de903c4b3f7eac8",
+  "source_summary_sha256": "77b0fa9fd631b508f196a82f9384447e60449c258b4ccbb33a4f7f391c69e536",
+  "direction_preserved": true,
+  "rank_order_preserved": true,
+  "boundary_ties": false,
+  "inference_executed": false,
+  "cutoff_tuned": false,
+  "description": "Display budget only; ACAT score is not a biological probability. Reciprocal predictions are separate edges.",
+  "script_sha256": "1bf44b8666856befe2b3314db3eb424afe29ec7874aca3009b6a53d29d0ac6da",
+  "files": {
+    "top200_edges.csv": "48e42e838c5064da89993d4023e992b24337271f8ad187a00c719cdd5eacb5d5",
+    "top200_cytoscape.graphml": "81bced0cfb38c48eb44dea99ef5abf9d63af677f66c2a4a9c0f6cd00c46a9145"
+  }
+}

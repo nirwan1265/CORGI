@@ -1,0 +1,97 @@
+{
+  "source": "data/XiaoYu_2022/nph18562-sup-0003-datasets3.xlsx",
+  "sha256": "c5c7b8733fdb85d2041ef4a3e6567260698ca2cf1506817459d5b0641f2f47dc",
+  "sheet": "ASR3 target genes",
+  "header_range": "A1:I2",
+  "data_range": "A3:I5564",
+  "candidate_gene_rows": 5562,
+  "unique_candidate_genes": 5562,
+  "target_gene": "AT1G30510",
+  "target_present": false,
+  "positive_controls": {
+    "AT3G25510": [
+      2958
+    ],
+    "AT4G36150": [
+      4116
+    ]
+  },
+  "author_scope": "Candidate binding target genes containing peaks  in the 1.5 kb region upstream of the translation start site. ",
+  "nearby_peak_overlaps": {
+    "canonical_promoter_minus1000_plus100": [],
+    "canonical_promoter_minus2000_plus100": [
+      {
+        "row": 731,
+        "assigned_gene": "AT1G30520",
+        "start_1based": 10810695,
+        "end_1based": 10811069,
+        "foldchange": 2.82777,
+        "minus_log10_qvalue": 28.20039,
+        "upstream_bp_from_rfnr2_canonical_TSS": [
+          1511,
+          1885
+        ],
+        "upstream_bp_from_rfnr2_canonical_translation_start": [
+          1711,
+          2085
+        ]
+      }
+    ],
+    "gene_body": [],
+    "AT1G30510.3_promoter_minus2000_plus100": [
+      {
+        "row": 731,
+        "assigned_gene": "AT1G30520",
+        "start_1based": 10810695,
+        "end_1based": 10811069,
+        "foldchange": 2.82777,
+        "minus_log10_qvalue": 28.20039,
+        "upstream_bp_from_rfnr2_canonical_TSS": [
+          1511,
+          1885
+        ],
+        "upstream_bp_from_rfnr2_canonical_translation_start": [
+          1711,
+          2085
+        ]
+      }
+    ],
+    "AT1G30510.1_promoter_minus2000_plus100": [
+      {
+        "row": 731,
+        "assigned_gene": "AT1G30520",
+        "start_1based": 10810695,
+        "end_1based": 10811069,
+        "foldchange": 2.82777,
+        "minus_log10_qvalue": 28.20039,
+        "upstream_bp_from_rfnr2_canonical_TSS": [
+          1511,
+          1885
+        ],
+        "upstream_bp_from_rfnr2_canonical_translation_start": [
+          1711,
+          2085
+        ]
+      }
+    ],
+    "AT1G30510.2_promoter_minus2000_plus100": [
+      {
+        "row": 731,
+        "assigned_gene": "AT1G30520",
+        "start_1based": 10810695,
+        "end_1based": 10811069,
+        "foldchange": 2.82777,
+        "minus_log10_qvalue": 28.20039,
+        "upstream_bp_from_rfnr2_canonical_TSS": [
+          1511,
+          1885
+        ],
+        "upstream_bp_from_rfnr2_canonical_translation_start": [
+          1711,
+          2085
+        ]
+      }
+    ]
+  },
+  "interpretation": "RFNR2 absent from assigned targets; a peak assigned to AT1G30520 overlaps the predeclared 2 kb RFNR2 promoter. Target attribution is ambiguous; direct regulation is unvalidated."
+}

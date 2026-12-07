@@ -11,6 +11,7 @@ Run from the repository root with your environment already active and CORGI inst
 | `05_covid.py` | Fixed positive longitudinal cohort: prepare/status/run/combine |
 | `06_arabidopsis.py` | Fixed root/shoot workflow: prepare/status/run/combine |
 | `07_compare_portia_modules.py` | Audit frozen PORTIA top-100 overlap and exact ranks for the highlighted modules |
+| `08_export_top200_networks.py` | Verify frozen root/shoot ranks and export top-200 directed GraphML/CSV networks without Cytoscape |
 
 ## New dataset
 
@@ -80,3 +81,12 @@ python experiments/arabidopsis_nitrogen_2018/publish_readme.py
 ```
 
 The comparison tables are included in the README as expandable details. The compact evidence includes both PORTIA top-100 lists and the exact ranks of all 41 displayed CORGI module edges.
+
+## Top-200 Cytoscape exports
+
+```bash
+python scripts/08_export_top200_networks.py
+python experiments/arabidopsis_nitrogen_2018/publish_readme.py
+```
+
+Import `published/shoots/top200_cytoscape.graphml` or the matching roots file from the Arabidopsis experiment with Cytoscape **File → Import → Network from File**. These exports use the frozen ranks and do not run inference or launch Cytoscape.

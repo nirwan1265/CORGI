@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-07",
+  "target": "ASR3 AT2G33550 -> RFNR2 AT1G30510",
+  "assembly": "TAIR10",
+  "windows_bed": {
+    "canonical_promoter_minus1000_plus100": [
+      "1",
+      10809083,
+      10810184
+    ],
+    "canonical_promoter_minus2000_plus100": [
+      "1",
+      10809083,
+      10811184
+    ],
+    "gene_body": [
+      "1",
+      10806929,
+      10809188
+    ],
+    "AT1G30510.3_promoter_minus2000_plus100": [
+      "1",
+      10809061,
+      10811162
+    ],
+    "AT1G30510.1_promoter_minus2000_plus100": [
+      "1",
+      10809087,
+      10811188
+    ],
+    "AT1G30510.2_promoter_minus2000_plus100": [
+      "1",
+      10809083,
+      10811184
+    ]
+  },
+  "inputs": [
+    {
+      "file": "AT3G25510.json",
+      "bytes": 475,
+      "sha256": "331bf7946da81157dd177c15f3915c72d225dd19464b64dc7d23f0eca48c3922"
+    },
+    {
+      "file": "AT4G36150.json",
+      "bytes": 468,
+      "sha256": "6092595ab89d023a0d7f656e5444c5cf524acc541fb838d195c6ec266c900d61"
+    },
+    {
+      "file": "GSM1925664.narrowPeak.gz",
+      "bytes": 140756,
+      "sha256": "65970459170eecdd38cbcf966541c1ea8553137165b68511ecaed0ccfbf68106"
+    },
+    {
+      "file": "GSM1925664.soft",
+      "bytes": 3881,
+      "sha256": "5607df49d2ef6240347b9870431972b1bf4df1c2c5c77bbfaad6123ee83fc539"
+    },
+    {
+      "file": "GSM1925665.narrowPeak.gz",
+      "bytes": 7259,
+      "sha256": "a9d359afd981424c9b328e3d236c261b2d78e3ec2a5439106b6289fae15ff929"
+    },
+    {
+      "file": "GSM1925665.soft",
+      "bytes": 3799,
+      "sha256": "654960ad9b33df2e01b3152d78b8e7117120ff33236da21833c70859b64cad59"
+    },
+    {
+      "file": "GSM5934324_INPUT_r1.bw",
+      "bytes": 29879522,
+      "sha256": "632fb462d4ca07a313e5959dbc0567fc948f8c73d6d7ff39479709b124010483"
+    },
+    {
+      "file": "GSM5934325_INPUT_r2.bw",
+      "bytes": 14381010,
+      "sha256": "8be13548c51817d12d30229daeff290d5160678a93c93c4f3791889354494fb9"
+    },
+    {
+      "file": "GSM5934326_IP_Flag_r1.bw",
+      "bytes": 74937072,
+      "sha256": "b7ead2cba45af4ed99d0323a0f36c6d70f0102c161e5ce5302bc4641f6beafdb"
+    },
+    {
+      "file": "GSM5934327_IP_Flag_r2.bw",
+      "bytes": 100705461,
+      "sha256": "5bb77e71b0cb2d574f790f0e456bb5ceaf7e406b75461413563b095985638f19"
+    },
+    {
+      "file": "chip_geo.txt",
+      "bytes": 151910,
+      "sha256": "46fa91d2ec6b4ba292433c67c0a252fa7c47d16f11fdcca2bc69f7e2ece2be8f"
+    },
+    {
+      "file": "rfnr2.json",
+      "bytes": 4965,
+      "sha256": "6aea9f90a7ebd90265126aba1ee20431e2c283f41d92c14425f08577f5be78e1"
+    }
+  ],
+  "supplementary_urls": [
+    "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1925nnn/GSM1925664/suppl/GSM1925664_DAPSeq-Trihelix_tnt-AT2G33550_colamp_a-chr1-5_GEM_events.narrowPeak.gz",
+    "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1925nnn/GSM1925665/suppl/GSM1925665_DAPSeq-Trihelix_tnt-AT2G33550_col_a-chr1-5_GEM_events.narrowPeak.gz",
+    "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5934nnn/GSM5934324/suppl/GSM5934324_INPUT_r1.bw",
+    "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5934nnn/GSM5934325/suppl/GSM5934325_INPUT_r2.bw",
+    "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5934nnn/GSM5934326/suppl/GSM5934326_IP_Flag_r1.bw",
+    "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5934nnn/GSM5934327/suppl/GSM5934327_IP_Flag_r2.bw"
+  ],
+  "annotation_url": "https://rest.ensembl.org/lookup/id/AT1G30510?expand=1;content-type=application/json",
+  "dap_result": "No overlap in either supplied peak file",
+  "chip_result": "RFNR2 absent from assigned targets; a peak assigned to AT1G30520 overlaps the predeclared 2 kb RFNR2 promoter. Target attribution is ambiguous; direct regulation is unvalidated.",
+  "motif_analysis_performed": false,
+  "chip_supplement_sha256": "c5c7b8733fdb85d2041ef4a3e6567260698ca2cf1506817459d5b0641f2f47dc"
+}

@@ -1,0 +1,118 @@
+{
+  "created_utc": "2026-12-07T14:58:59.956837+00:00",
+  "status": "fixed_before_sequence_scanning",
+  "regions": [
+    {
+      "name": "RFNR2_canonical_promoter_1000bp",
+      "chrom": "1",
+      "start": 10809084,
+      "end": 10810184,
+      "kind": "nested_summary"
+    },
+    {
+      "name": "RFNR2_canonical_promoter_2000bp",
+      "chrom": "1",
+      "start": 10809084,
+      "end": 10811184,
+      "kind": "primary"
+    },
+    {
+      "name": "RFNR2_authors_ATG_upstream_1500bp",
+      "chrom": "1",
+      "start": 10808985,
+      "end": 10810484,
+      "kind": "annotation_sensitivity"
+    },
+    {
+      "name": "AT1G30510.3_promoter_2000bp",
+      "chrom": "1",
+      "start": 10809062,
+      "end": 10811162,
+      "kind": "transcript_sensitivity"
+    },
+    {
+      "name": "AT1G30510.1_promoter_2000bp",
+      "chrom": "1",
+      "start": 10809088,
+      "end": 10811188,
+      "kind": "transcript_sensitivity"
+    },
+    {
+      "name": "AT1G30510.2_promoter_2000bp",
+      "chrom": "1",
+      "start": 10809084,
+      "end": 10811184,
+      "kind": "transcript_sensitivity"
+    },
+    {
+      "name": "AAE14_canonical_promoter_1000bp",
+      "chrom": "1",
+      "start": 10809397,
+      "end": 10810497,
+      "kind": "nested_summary"
+    },
+    {
+      "name": "AAE14_canonical_promoter_2000bp",
+      "chrom": "1",
+      "start": 10808397,
+      "end": 10810497,
+      "kind": "primary"
+    },
+    {
+      "name": "AAE14_authors_ATG_upstream_1500bp",
+      "chrom": "1",
+      "start": 10809539,
+      "end": 10811038,
+      "kind": "annotation_sensitivity"
+    },
+    {
+      "name": "AT1G30520.1_promoter_2000bp",
+      "chrom": "1",
+      "start": 10808397,
+      "end": 10810497,
+      "kind": "transcript_sensitivity"
+    },
+    {
+      "name": "AT1G30520.4_promoter_2000bp",
+      "chrom": "1",
+      "start": 10808877,
+      "end": 10810977,
+      "kind": "transcript_sensitivity"
+    },
+    {
+      "name": "AT1G30520.2_promoter_2000bp",
+      "chrom": "1",
+      "start": 10808397,
+      "end": 10810497,
+      "kind": "transcript_sensitivity"
+    },
+    {
+      "name": "AT1G30520.3_promoter_2000bp",
+      "chrom": "1",
+      "start": 10808877,
+      "end": 10810977,
+      "kind": "transcript_sensitivity"
+    },
+    {
+      "name": "exact_ChIP_peak_assigned_AAE14",
+      "chrom": "1",
+      "start": 10810695,
+      "end": 10811069,
+      "kind": "primary"
+    }
+  ],
+  "motif": "ASR3 JASPAR2024 MA1733.2 (archived; removed in 2026)",
+  "motif_source": "DAP-seq PMID27203113; not independent of previously inspected DAP assay",
+  "primary_background": "strand-symmetrized whole TAIR10 chromosome1 base frequencies, excluding non-ACGT",
+  "sensitivity_background": "uniform A=C=G=T=0.25, fixed before scanning",
+  "pseudocount": 0.1,
+  "scan": "FIMO via pymemesuite 0.1.0a4; both strands; all positions retained; no de novo motifs",
+  "multiple_testing": "Benjamini-Hochberg over unique genomic start/strand tests in merged candidate region, primary significance adjusted p <= 0.05; unadjusted p <= 1e-4 reported descriptively",
+  "controls": "published ChIP peaks SAA1 chr4:17104495-17104735 and AT3G25510 chr3:9268839-9269231; separate descriptive scans, no target-region FDR pooling",
+  "limitations": [
+    "archived motif removed from current JASPAR, specific removal reason not established",
+    "overlapping promoter windows are not independent evidence",
+    "motif strand does not establish regulatory direction",
+    "sites do not identify which nearby gene is regulated"
+  ]
+}

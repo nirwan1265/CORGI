@@ -1,0 +1,7 @@
+*.bw
+*.narrowPeak.gz
+*geo.txt
+pythonlibs/
+motif_analysis/chr1.fa.gz
+motif_analysis/*_all_sites.tsv
+motif_analysis/*_control_sites.tsv

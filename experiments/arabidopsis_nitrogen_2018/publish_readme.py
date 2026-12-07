@@ -83,7 +83,7 @@ def section(prefix):
     assert text.count('## Shoots\n') == 1
     text=text.replace('## Shoots\n', (PUBLISHED/'ROOT_MODULE.md').read_text()+'\n## Shoots\n', 1)
     assert text.count('## Interpretation limits\n') == 1
-    text=text.replace('## Interpretation limits\n', (PUBLISHED/'SHOOT_MODULE.md').read_text()+'\n'+(PUBLISHED/'PORTIA_COMPARISON.md').read_text()+'\n## Interpretation limits\n', 1)
+    text=text.replace('## Interpretation limits\n', (PUBLISHED/'SHOOT_MODULE.md').read_text()+'\n'+(PUBLISHED/'PORTIA_COMPARISON.md').read_text()+'\n'+(PUBLISHED/'ASR3_RFNR2.md').read_text()+'\n## Interpretation limits\n', 1)
     text += '\n'+NOTE+'\n\n'+(PUBLISHED/'CAVEATS.md').read_text()
     lines=text.splitlines()
     lines[0]='## Arabidopsis roots and shoots'
@@ -108,7 +108,7 @@ def section(prefix):
                     f'[Module PNG]({tissue}/nitrogen_module_cytoscape.png) · [Editable module]({tissue}/nitrogen_module_cytoscape.cyjs) · [Full top-100 PNG]({tissue}/top100_cytoscape.png) · [Editable Cytoscape network]({tissue}/top100_cytoscape.cyjs) · [Top-100 edge list]({tissue}/top100_edges.csv)']
     lines=expanded
     text='\n'.join(lines)+'\n'
-    text=re.sub(r'\]\(((?:roots|shoots|portia_comparison)/[^)]+)\)',lambda m:f']({prefix}{PREFIX}{m[1]})',text)
+    text=re.sub(r'\]\(((?:roots|shoots|portia_comparison|asr3_rfnr2)/[^)]+)\)',lambda m:f']({prefix}{PREFIX}{m[1]})',text)
     return START+'\n'+collapse_tables(text)+END+'\n\n'
 
 
