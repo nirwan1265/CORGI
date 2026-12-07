@@ -8,6 +8,28 @@ Across the **13 DREAM4 and DREAM5 datasets** below, filtered raw ACAT has the lo
 
 [Install and use](#installation-and-use) · [Reproduce results](scripts/README.md) · [Data](data/README.md)
 
+## Installation and use
+
+```bash
+git clone https://github.com/nirwan1265/CORGI.git
+cd CORGI
+python -m pip install -e ".[inference,analysis]"
+```
+
+The distribution name is **corgi-grn**; import it as `corgi`. This installs from the repository, not a published PyPI release. Python algorithms work without R; R and container algorithms need their separate runtimes. See [installation](docs/INSTALLATION.md).
+
+```python
+from corgi import run_algorithms, combine
+
+networks = run_algorithms("expression.csv", methods="fast", output_dir="runs/example")
+edges = combine(networks, method="acat", gcn=False)
+edges.to_csv("runs/example/filtered_raw_acat.csv", index=False)
+```
+
+Expression CSVs have genes in rows, samples in columns and gene IDs in the first column. Supply `time_series=` for algorithms requiring ordered trajectories and `regulators=` for a TF candidate list. Input compatibility is checked without using reference edges. The explicit `gcn=False` selects the recommended raw workflow; legacy model APIs retain their GCN behavior for reproducibility. Output scores rank candidate pairs and are not calibrated probabilities.
+
+[Numbered scripts and server commands](scripts/README.md) · [Data and provenance](data/README.md) · [Benchmark limitations](docs/BENCHMARKS.md) · [Algorithm selection](docs/DATA_TYPE_SELECTION.md)
+
 ## Results
 
 **Each cell is AUPR / AUROC. Higher is better for both.** Bold marks the best shown value for each metric in that dataset, including ties, using unrounded scores. All 13 datasets are shown individually; no dataset averages.
@@ -481,28 +503,6 @@ ACAT scores are uncalibrated rank aggregates. These results measure agreement an
 
 **These are descriptive, selected examples.** The genes were already selected for differential expression, and this module was identified after viewing the network. Functional coherence is encouraging but is not an independent validation or a formal enrichment test. AT4G25835 cannot yet be assigned a nitrogen-metabolism role or dismissed as a stress bystander from these edges alone.
 <!-- ARABIDOPSIS_RESULTS_END -->
-
-## Installation and use
-
-```bash
-git clone https://github.com/nirwan1265/CORGI.git
-cd CORGI
-python -m pip install -e ".[inference,analysis]"
-```
-
-The distribution name is **corgi-grn**; import it as `corgi`. This installs from the repository, not a published PyPI release. Python algorithms work without R; R and container algorithms need their separate runtimes. See [installation](docs/INSTALLATION.md).
-
-```python
-from corgi import run_algorithms, combine
-
-networks = run_algorithms("expression.csv", methods="fast", output_dir="runs/example")
-edges = combine(networks, method="acat", gcn=False)
-edges.to_csv("runs/example/filtered_raw_acat.csv", index=False)
-```
-
-Expression CSVs have genes in rows, samples in columns and gene IDs in the first column. Supply `time_series=` for algorithms requiring ordered trajectories and `regulators=` for a TF candidate list. Input compatibility is checked without using reference edges. The explicit `gcn=False` selects the recommended raw workflow; legacy model APIs retain their GCN behavior for reproducibility. Output scores rank candidate pairs and are not calibrated probabilities.
-
-[Numbered scripts and server commands](scripts/README.md) · [Data and provenance](data/README.md) · [Benchmark limitations](docs/BENCHMARKS.md) · [Algorithm selection](docs/DATA_TYPE_SELECTION.md)
 
 ## Repository layout
 
