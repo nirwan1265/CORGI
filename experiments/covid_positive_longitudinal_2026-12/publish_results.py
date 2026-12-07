@@ -81,6 +81,8 @@ def section(prefix=''):
     lines += ['', 'ACAT scores are uncalibrated rank-based scores. These networks are exploratory predictions within the preselected upregulated gene set; no COVID regulatory gold standard was used, and no COVID AUPR/AUROC or validated-edge claim is made.', '',
         f'[Top-10 support table]({prefix}{PREFIX}top10_algorithm_support.csv) · [Per-algorithm ranks and scores]({prefix}{PREFIX}top10_algorithm_ranks.csv) · [Top-50 edge list]({prefix}{PREFIX}top50_edges.csv) · [Run protocol]({prefix}experiments/covid_positive_longitudinal_2026-12/README.md)',
         '<!-- COVID_RESULTS_END -->', '']
+    interpretation = (ROOT / 'published/INTERFERON_MODULE.md').read_text()
+    lines.insert(lines.index('<!-- COVID_RESULTS_END -->'), '\n' + interpretation + '\n')
     return collapse_tables('\n'.join(lines))
 
 

@@ -13,6 +13,9 @@ Filtered raw ACAT combines **21 algorithms** on **1,682 genes** from COVID-posit
 
 **Support means the edge is in an algorithm’s top 10 ordered non-self pairs with a positive score. All ties at the tenth position are included, so a tied list can contain more than 10 edges.** Ranks are calculated within each algorithm, not from ACAT. A range such as 1–2 gives the exact positions occupied by equal scores; no arbitrary ordering is imposed within ties. Undirected methods contribute the same association in both directions, so their support does not establish direction. Counts are out of all 21 methods, including correlated methods.
 
+<details>
+<summary>COVID: top 10 edges and algorithm support</summary>
+
 | ACAT rank | Predicted edge | ACAT score | Algorithms with this edge in their top 10 (rank) | Total |
 |---:|---|---:|---|---:|
 | 1 | IGLL5 → IGLC1 | 6.0470 | ARACNE (1–2), C3NET (1–2), CLR (3–4), CMI2NI (9–10), DYNGENIE3 (7), ELASTICNET (1), GENIE3_ET (2), GENIE3_RF (2), GRNBOOST2 (10), INFERELATOR (1), MRNET (1–2), MRNETB (1–2), NARROMI (2), PCACMI (7–8), PEARSON (3–4), PORTIA (1) | **16/21** |
@@ -26,9 +29,15 @@ Filtered raw ACAT combines **21 algorithms** on **1,682 genes** from COVID-posit
 | 9 | RSAD2 → IFIT3 | 5.5148 | ARACNE (3–4), C3NET (3–4), CMI2NI (1–2), INFERELATOR (9), MRNET (3–4), MRNETB (3–4), PCACMI (3–4) | **7/21** |
 | 10 | AC136475.9 → AC136475.5 | 5.3936 | DYNGENIE3 (9), ELASTICNET (2), GENIE3_ET (5), GENIE3_RF (5), INFERELATOR (4), NARROMI (6), PPCOR (3–4) | **7/21** |
 
+</details>
+
+
 ### Exact ranks in every algorithm
 
 Columns refer to the ACAT edge numbers above. Lower ranks are better. Bold marks top-10 support, including boundary ties. A tied range is the first through last position for that score; average ranks are also saved in the CSV.
+
+<details>
+<summary>COVID: exact algorithm ranks</summary>
 
 | Algorithm | Edge 1 | Edge 2 | Edge 3 | Edge 4 | Edge 5 | Edge 6 | Edge 7 | Edge 8 | Edge 9 | Edge 10 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -54,7 +63,31 @@ Columns refer to the ACAT edge numbers above. Lower ranks are better. Bold marks
 | TIGRESS_LITE | 22 | 59 | 37–38 | **5** | 2425–2623 | 3814–4112 | 9514–10291 | 3062–3296 | 4129–4424 | 148–150 |
 | WGCNA | 131–132 | 131–132 | 10797–10798 | 10797–10798 | 153–154 | 153–154 | 159–160 | 181–182 | 159–160 | 276701–276702 |
 
+</details>
+
+
 ACAT scores are uncalibrated rank-based scores. These networks are exploratory predictions within the preselected upregulated gene set; no COVID regulatory gold standard was used, and no COVID AUPR/AUROC or validated-edge claim is made.
 
 [Top-10 support table](top10_algorithm_support.csv) · [Per-algorithm ranks and scores](top10_algorithm_ranks.csv) · [Top-50 edge list](top50_edges.csv) · [Run protocol](../README.md)
+
+### Recovery of a known interferon-associated module
+
+**CORGI recovered a known interferon-associated module containing RSAD2, CMPK2, IFIT1, IFIT2, IFIT3, OAS2, OAS3, HERC5 and IFI44L.** Within the frozen top-50 network, these nine genes are connected by 20 directed predictions representing 10 distinct gene pairs. This is a biologically coherent subnetwork, not a complete nine-gene clique or a newly discovered pathway.
+
+The interpretation agrees with established biology. RSAD2 (viperin) converts CTP into ddhCTP; CMPK2 can supply CTP, and their coordinated expression and biochemical coupling were described before COVID-19. IFIT1–IFIT3 interaction and IFIT2/3 cooperation in antiviral RNA recognition and translation inhibition are also established. These findings provide biological context for the recovered associations, not evidence that one effector gene transcriptionally regulates another. [Gizzi et al., 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6026066/), [Johnson et al., 2018](https://doi.org/10.1016/j.immuni.2018.01.014), [Fleith et al., 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6007307/).
+
+The source study already identified interferon-associated neutrophil states and reported persistence of the interferon signature in fatal cases. Our analysis therefore illustrates recovery of previously reported biology in the same cohort; it is not independent discovery of the COVID interferon response or its clinical association. [LaSalle et al., 2022](https://doi.org/10.1016/j.xcrm.2022.100779).
+
+<details>
+<summary>Biological interpretation and limitations</summary>
+
+- **Specific cohort and selected genes:** these are enriched-neutrophil bulk RNA-seq samples from COVID-positive patients at days 0, 3 and 7. The 1,682 input genes were already selected as upregulated in the source study's COVID-positive versus negative comparison. Recovery of an antiviral module is therefore not an unbiased genome-wide validation or proof of generalization to other tissues, cohorts or species.
+- **Shared activation can explain the edges:** coordinated interferon responses, sampling day, patient differences, treatment and residual cell-state composition can generate these associations. Most member methods use pooled expression; repeated observations are not independent patients. These factors were not adjusted away in the exploratory network.
+- **Agreement and arrows are not mechanistic evidence:** related algorithms are not independent confirmations, and symmetric methods contribute reciprocal predictions. This network does not establish protein complexes, biochemical flux, simultaneous ISGF3 binding, or the direction of transcriptional regulation. Any incoming TF edge would remain a candidate, not a demonstrated driver.
+- **Antiviral functions are context-dependent:** ddhCTP's chain-termination activity does not imply effective suppression of SARS-CoV-2 in these patients; coronavirus nsp14 can remove incorporated ddhCMP. IFI44L has also been reported to negatively regulate interferon responses, so interferon induction alone does not establish a uniformly protective effect. [SARS-CoV-2 proofreading study](https://pmc.ncbi.nlm.nih.gov/articles/PMC9415739/), [IFI44L feedback study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6803278/).
+- **No novel-biology or accuracy claim:** recognizing this module does not validate individual regulatory edges, identify the inducing interferon subtype, or establish a universal “number-one” COVID signature. No regulatory gold standard, precision/recall evaluation, causal experiment or formal enrichment test supports such claims here. Whether specific relationships persist beyond shared interferon activity would require a separate, predefined analysis and independent validation.
+
+</details>
+
+
 <!-- COVID_RESULTS_END -->
